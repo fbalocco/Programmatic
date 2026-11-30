@@ -11,6 +11,17 @@
     "summary": "Enjoy this weekly comic strip from AdExchanger.com that highlights the digital advertising ecosystem … and happy Thanksgiving, everyone! The post Comic: Wishful Thinking appeared first on AdExchanger."
   },
   {
+    "id": "dfa72fb8",
+    "title": "Can Browser Agents Detect Accessibility Issues? An Interaction-Aware Benchmark for Web Accessibility Testing",
+    "url": "https://arxiv.org/abs/2611.35506v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [],
+    "published": "2026-11-26T04:05:36.000Z",
+    "summary": "Automated checkers cover many programmatically detectable violations, but many assisted and manual checks still require rendered-state inspection, interaction, target identification, and judgment against accessibility requirements. Existing browser-agent evaluations, however, ma…"
+  },
+  {
     "id": "9ccc1700",
     "title": "U.S. and Plaintiff States v. Google LLC [2020]",
     "url": "https://www.justice.gov/atr/case/us-and-plaintiff-states-v-google-llc",
@@ -587,19 +598,6 @@
     "tags": [],
     "published": "2026-11-13T12:00:00.000Z",
     "summary": "Brussels 13 November – At its latest plenary, the EDPB adopted a statement on the use of other models of contractual clauses for onward transfers of personal data*. The statement welcomes recent updates made by the European Commission on its FAQs on the EU Standard Contractual C…"
-  },
-  {
-    "id": "bf3676cc",
-    "title": "Media Trading with Censored Auction Prices: A Stochastic Control and Reinforcement Learning Approach",
-    "url": "https://arxiv.org/abs/2611.16992v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [
-      "RTB"
-    ],
-    "published": "2026-11-12T15:56:55.000Z",
-    "summary": "In real-time bidding, marketing agencies must balance campaign performance, transaction margins and the use of a finite advertising budget. A key difficulty is that market-clearing prices are typically observed only when bids are successful, so the information available for subs…"
   },
   {
     "id": "65d35cf3",
