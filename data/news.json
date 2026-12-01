@@ -1,7 +1,80 @@
 [
   {
+    "id": "31784112",
+    "title": "WeatherBug Beat Its Revenue Forecast After Switching Its In-App Server Stack To GAM And Prebid",
+    "url": "https://www.adexchanger.com/publishers/weatherbug-beat-its-revenue-forecast-after-switching-its-in-app-server-stack-to-gam-and-prebid/",
+    "source": "AdExchanger",
+    "sourceId": "adexchanger",
+    "category": "Industry",
+    "tags": [],
+    "published": "2026-12-01T05:35:57.000Z",
+    "summary": "Switching ad servers is a tall task for any publisher, particularly when making the switch is not their choice. For the past decade, WeatherBug used Xandr’s ad server and Xandr’s Prebid Server Premium (PSP) header-bidding wrapper to monetize its mobile weather forecasting app, s…"
+  },
+  {
+    "id": "37e68c3a",
+    "title": "The Outcomes Era’s Competing Incentives; Newsletter Growth Takes A Nosedive",
+    "url": "https://www.adexchanger.com/daily-news-roundup/tuesday-01122026/",
+    "source": "AdExchanger",
+    "sourceId": "adexchanger",
+    "category": "Industry",
+    "tags": [],
+    "published": "2026-12-01T05:03:58.000Z",
+    "summary": "Advertisers and publishers don't always have the same interests; newsletter-based revenue is running dry; and why click data is so important. The post The Outcomes Era’s Competing Incentives; Newsletter Growth Takes A Nosedive appeared first on AdExchanger."
+  },
+  {
+    "id": "e9c0f0ff",
+    "title": "Ad Tech Briefing: CTV ad costs rose nearly 20% in Q3 after adjusting for quality",
+    "url": "https://digiday.com/media-buying/ad-tech-briefing-ctv-ad-costs-rose-nearly-20-in-q3-after-adjusting-for-quality/",
+    "source": "Digiday",
+    "sourceId": "digiday",
+    "category": "Industry",
+    "tags": [
+      "Measurement",
+      "CTV"
+    ],
+    "published": "2026-12-01T05:01:00.000Z",
+    "summary": "The ANA’s latest programmatic transparency benchmark highlights growing measurement gaps in streaming TV, rising ad tech fees and a widening performance divide between advertisers."
+  },
+  {
+    "id": "8bbf92de",
+    "title": "Awin Acquires Upfluence As Affiliate Marketing Converges On The Creator Economy",
+    "url": "https://www.adexchanger.com/commerce/awin-acquires-upfluence-as-affiliate-marketing-converges-on-the-creator-economy/",
+    "source": "AdExchanger",
+    "sourceId": "adexchanger",
+    "category": "Industry",
+    "tags": [],
+    "published": "2026-11-30T17:05:03.000Z",
+    "summary": "The affiliate marketing industry was built on the back of the open web. It relies on a massive distributed network of sites – from larger news, gaming and tech publishers to solo bloggers focused on niche topics – that can easily inject monetizable links into their coverage. But…"
+  },
+  {
+    "id": "bf43b91d",
+    "title": "The Live Streaming Opportunity: Insights From SBS",
+    "url": "https://www.indexexchange.com/2026/11/30/live-streaming-opportunity-insights-sbs/",
+    "source": "Index Exchange Blog",
+    "sourceId": "indexexchange",
+    "category": "Industry",
+    "tags": [
+      "CTV"
+    ],
+    "published": "2026-11-30T16:20:42.000Z",
+    "summary": "SBS’s Lee Fifoot joins Index Exchange to share lessons from streaming the 2026 FIFA World Cup, from live concurrency to programmatic PMPs."
+  },
+  {
+    "id": "96f3946b",
+    "title": "Less than half of programmatic ad spend reaches quality media: report",
+    "url": "https://www.marketingdive.com/news/less-than-half-of-programmatic-ad-spend-reaches-quality-media-report/875694/",
+    "source": "Marketing Dive",
+    "sourceId": "marketingdive",
+    "category": "Industry",
+    "tags": [
+      "CTV"
+    ],
+    "published": "2026-11-30T14:00:00.000Z",
+    "summary": "Nearly a quarter of programmatic CTV spending went to non-measurable inventory in Q3, up from 16.9% in the prior quarter, the ANA found."
+  },
+  {
     "id": "7062b0cd",
-    "title": "The Missing Link In AI-Powered CTV Buying Is The Content Signa",
+    "title": "The Missing Link In AI-Powered CTV Buying Is The Content Signals",
     "url": "https://www.adexchanger.com/content-studio/the-missing-link-in-ai-powered-ctv-buying-is-the-content-signa/",
     "source": "AdExchanger",
     "sourceId": "adexchanger",
@@ -60,6 +133,30 @@
     "tags": [],
     "published": "2026-11-30T05:03:11.000Z",
     "summary": "Meta and Amazon are discussing a potential deal that would allow Muse to connect to Amazon’s store. Plus: Google has a new transparency hub. The post Amazon Muses On A New Agentic Shopping Policy; Google Offers Some Transparency (?!) appeared first on AdExchanger."
+  },
+  {
+    "id": "d0892ccc",
+    "title": "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
+    "url": "https://arxiv.org/abs/2611.38800v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [
+      "AI"
+    ],
+    "published": "2026-11-28T12:55:42.000Z",
+    "summary": "As Large Language Models (LLMs) advance in programming, complex game generation has emerged as a challenging testbed for spatial reasoning capability. However, evaluating generated games beyond runnability remains difficult: existing benchmarks rely mainly on programmatic checks…"
+  },
+  {
+    "id": "9c739004",
+    "title": "VEDIT-Bench: A Unified Benchmark for Evaluating Coding Agents on Programmatic Video Editing from Undescribed Instructions",
+    "url": "https://arxiv.org/abs/2611.38660v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [],
+    "published": "2026-11-28T08:54:42.000Z",
+    "summary": "Programmatic dynamic visual artifacts, such as animations, simulations, and interactive visualizations, are specified by executable programs, which makes them parametric, controllable, and reproducible. In practice, coding agents are often tasked with editing these artifacts giv…"
   },
   {
     "id": "c87b1018",
@@ -235,19 +332,6 @@
     "summary": "Learning for dexterous manipulation is limited by the scarcity of high-quality demonstrations: retargeting from human video is imprecise, teleoperation gives no force feedback to the operator, and exoskeleton-based collection is hard to scale up. We present PyRUA-Dex, a framewor…"
   },
   {
-    "id": "c5ee59f6",
-    "title": "Healthcare Ads Are Coming To ChatGPT",
-    "url": "https://www.adexchanger.com/marketers/healthcare-ads-are-coming-to-chatgpt/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-11-24T14:00:01.000Z",
-    "summary": "As AI discoverability becomes a priority for more medical providers, WebMD Ignite's new offering will help them launch ads in ChatGPT. The post Healthcare Ads Are Coming To ChatGPT appeared first on AdExchanger."
-  },
-  {
     "id": "b343dd19",
     "title": "Decision Models: An Introduction and Capability Evaluation",
     "url": "https://arxiv.org/abs/2611.32368v1",
@@ -268,28 +352,6 @@
     "tags": [],
     "published": "2026-11-24T06:21:42.000Z",
     "summary": "Programmatic verifiers provide scalable reward signals for training coding agents with reinforcement learning, yet subtle harness defects and incomplete unit tests allow policies to earn full credit without solving the intended task. Existing training-time defenses intervene eit…"
-  },
-  {
-    "id": "f3960fbd",
-    "title": "Principal Media Or Unprincipled Media?",
-    "url": "https://www.adexchanger.com/adexchanger-talks/principled-media-or-unprincipled-media/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [],
-    "published": "2026-11-24T06:00:30.000Z",
-    "summary": "According to the ANA, nine in 10 marketers worry that principal media isn’t serving their best interests – and yet more than half of them bought it last year. “Why we accept this is mind-boggling to me,” says Kamran Asghar, global CEO of indie media agency Crossmedia. The post P…"
-  },
-  {
-    "id": "fb3f8306",
-    "title": "OpenAI’s New Shopping Strategy; What Advertisers Are Thankful For",
-    "url": "https://www.adexchanger.com/daily-news-roundup/tuesday-24112026/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [],
-    "published": "2026-11-24T05:03:46.000Z",
-    "summary": "OpenAI's new changes to ChatGPT shopping; why Thanksgiving weekend is so big for advertisers; and ad dollars are still getting lost in the programmatic abyss The post OpenAI’s New Shopping Strategy; What Advertisers Are Thankful For appeared first on AdExchanger."
   },
   {
     "id": "d5679eee",
@@ -544,17 +606,6 @@
     "summary": "Background information Date of final decision: 13/11/2026 National case Controller: MTCH Technology Services Limited (“MTCH”) Legal References: Article 15 (Right to access by the data subject) Decision: Administrative fine, Compliance order Key words: GDPR enforcement, Technolog…"
   },
   {
-    "id": "561fc4ea",
-    "title": "MAVE: Reconstructing Editable 3D Blockouts from Film Shots",
-    "url": "https://arxiv.org/abs/2611.22464v2",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [],
-    "published": "2026-11-17T09:25:47.000Z",
-    "summary": "Animated 3D blockouts support previsualization and provide structural conditions for video generation, but manually reconstructing them from reference videos is costly. This limits both their use by creators and the production of paired training data. We introduce MAVEBench, a b…"
-  },
-  {
     "id": "0877f60f",
     "title": "Digital Competition and Data Security Are Critical Complements, Not Rivals",
     "url": "https://techpolicy.press/digital-competition-and-data-security-are-critical-complements-not-rivals",
@@ -566,17 +617,6 @@
     ],
     "published": "2026-11-16T17:30:55.000Z",
     "summary": ""
-  },
-  {
-    "id": "5b044bd2",
-    "title": "Discovering Programmatic Policies from Reinforcement Learning-Based Traffic Signal Controllers",
-    "url": "https://arxiv.org/abs/2611.19951v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [],
-    "published": "2026-11-15T11:47:08.000Z",
-    "summary": "Traffic signal control (TSC) is critical for mitigating urban congestion. Deep reinforcement learning (DRL) has achieved strong performance by learning adaptive policies from traffic observations, but learned neural controllers are often opaque, structurally complex, and difficu…"
   },
   {
     "id": "ae894c85",
@@ -1282,17 +1322,6 @@
     ],
     "published": "2026-08-07T12:00:00.000Z",
     "summary": "The Justice Department’s Antitrust Division, joined by the Attorney General of Tennessee, announced today that they will require CRH and its subsidiary APAC-Tennessee to divest two hot-mix asphalt plants as part of its acquisition of Standard Construction to address antitrust co…"
-  },
-  {
-    "id": "5e711e0a",
-    "title": "Powering Smarter Political Advertising: Q&A With DSPolitical",
-    "url": "https://www.indexexchange.com/2026/08/06/powering-smarter-political-advertising-qa-with-dspolitical/",
-    "source": "Index Exchange Blog",
-    "sourceId": "indexexchange",
-    "category": "Industry",
-    "tags": [],
-    "published": "2026-08-06T13:12:58.000Z",
-    "summary": "DSPolitical brings smarter targeting and sell-side decisioning to political advertising, so campaigns reach voters faster and with more precision."
   },
   {
     "id": "53f0cae4",
