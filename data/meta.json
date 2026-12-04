@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-04T14:42:09.861Z",
+  "generatedAt": "2026-12-04T22:27:44.328Z",
   "feedCount": 17,
-  "itemCount": 200,
+  "itemCount": 181,
   "errors": [
     {
       "id": "ftc-press",
@@ -20,6 +20,12 @@
       "name": "FTC - Competition Matters (Blog)",
       "url": "https://www.ftc.gov/feeds/blog-competition-matters.xml",
       "error": "HTTP 404 Not Found — <html> <head> <!-- Latest compiled and minified CSS --> <link rel=\"stylesheet\" href=\"https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css\" integrity=\"sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+"
+    },
+    {
+      "id": "doj-atr-press",
+      "name": "DOJ Antitrust Division Press Releases",
+      "url": "https://www.justice.gov/news/rss?field_component=376&require_all=0&search_api_language=en&show_public_archived=0&type%5B0%5D=image_gallery&type%5B1%5D=press_release&type%5B2%5D=speech&type%5B3%5D=youtube_video",
+      "error": "HTTP 403 Forbidden — <HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1> You don't have permission to access \"http&#58;&#47;&#47;www&#46;justice&#46;gov&#47;news&#47;rss&#63;\" on this server.<P> Reference&#32;&#3"
     }
   ],
   "stats": [
@@ -91,7 +97,7 @@
       "id": "techpolicypress",
       "name": "Tech Policy Press",
       "category": "Regulation",
-      "fetched": 4210,
+      "fetched": 4212,
       "kept": 3,
       "error": null
     },
@@ -131,9 +137,9 @@
       "id": "doj-atr-press",
       "name": "DOJ Antitrust Division Press Releases",
       "category": "Court & Enforcement",
-      "fetched": 25,
-      "kept": 19,
-      "error": null
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTP 403 Forbidden — <HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1> You don't have permission to access \"http&#58;&#47;&#47;www&#46;justice&#46;gov&#47;news&#47;rss&#63;\" on this server.<P> Reference&#32;&#3"
     },
     {
       "id": "doj-atr-civil-filings",
