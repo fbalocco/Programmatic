@@ -1,5 +1,80 @@
 [
   {
+    "id": "257913f9",
+    "title": "Zeta Global’s Shopping Spree Continues With Tealium",
+    "url": "https://www.adexchanger.com/platforms/zeta-globals-shopping-spree-continues-with-tealium/",
+    "source": "AdExchanger",
+    "sourceId": "adexchanger",
+    "category": "Industry",
+    "tags": [],
+    "published": "2026-12-03T19:51:07.000Z",
+    "summary": "Zeta Global, a cloud marketing technology and data company, has acquired Tealium, the companies announced Wednesday. Tealium was an early ad tech startup that began as one of many tag manager platforms before pivoting into the CDP category once customer data platforms became a t…"
+  },
+  {
+    "id": "ae02b159",
+    "title": "Is Replacing Banner Ads With Social Experiences The Future Of Publishing? Genuin Thinks So",
+    "url": "https://www.adexchanger.com/publishers/is-replacing-banner-ads-with-social-experiences-the-future-of-publishing-genuin-thinks-so/",
+    "source": "AdExchanger",
+    "sourceId": "adexchanger",
+    "category": "Industry",
+    "tags": [
+      "AI"
+    ],
+    "published": "2026-12-03T15:50:34.000Z",
+    "summary": "Referral traffic to websites is dwindling as AI search takes hold. So publishers are looking for new ways to keep the audiences that still do come to their properties engaged. Genuin is one of the emerging startups helping publishers boost their engagement in the AI era. It does…"
+  },
+  {
+    "id": "b3a9b717",
+    "title": "Agentic Buying Can Solve Streaming’s Complexity Problem If We Build It With Intention",
+    "url": "https://www.adexchanger.com/content-studio/agentic-buying-can-solve-streamings-complexity-problem-if-we-build-it-with-intention/",
+    "source": "AdExchanger",
+    "sourceId": "adexchanger",
+    "category": "Industry",
+    "tags": [
+      "CTV",
+      "AI"
+    ],
+    "published": "2026-12-03T13:00:04.000Z",
+    "summary": "The premise of agentic AI in premium video buying is enticing: fewer manual hand-offs, more direct connections, faster campaign activation, better optimization and quicker changes to live campaigns. But will it be better than what we have today, or will it just create another co…"
+  },
+  {
+    "id": "91370332",
+    "title": "Beyond Pointwise Calibration: How Relative CTR Errors Shape Ad Auction Outcomes",
+    "url": "https://arxiv.org/abs/2612.05056v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [
+      "RTB"
+    ],
+    "published": "2026-12-03T06:01:11.000Z",
+    "summary": "Calibrated click-through-rate (CTR) predictions enter ad auctions through bid-weighted scores, so global probability accuracy gives an incomplete view of ranking and pricing performance. Organizing elementary ranking and second-price cost-per-click (CPC) identities around differ…"
+  },
+  {
+    "id": "f84ecf64",
+    "title": "10 Predictions For 2027, Knowing AI Could Upend Them All",
+    "url": "https://www.adexchanger.com/data-driven-thinking/10-predictions-for-2027-knowing-ai-could-upend-them-all/",
+    "source": "AdExchanger",
+    "sourceId": "adexchanger",
+    "category": "Industry",
+    "tags": [
+      "AI"
+    ],
+    "published": "2026-12-03T05:35:53.000Z",
+    "summary": "It’s that time again. Industry insiders are predicting next year’s ad tech trends. But this time around, it feels particularly hard to predict the future. AI models are improving fast. Anthropic says that, in 2027, AI systems could be capable of tasks that take a person weeks. G…"
+  },
+  {
+    "id": "470f72cb",
+    "title": "A Slice Of Cake And Tealium; Siri Is Listening",
+    "url": "https://www.adexchanger.com/daily-news-roundup/thursday-03122026/",
+    "source": "AdExchanger",
+    "sourceId": "adexchanger",
+    "category": "Industry",
+    "tags": [],
+    "published": "2026-12-03T05:03:22.000Z",
+    "summary": "Zeta announced that it’s buying Tealium for $725 million in cash and stock incentives. Plus: Siri Recap, records conversations in real time. The post A Slice Of Cake And Tealium; Siri Is Listening appeared first on AdExchanger."
+  },
+  {
     "id": "542bc784",
     "title": "WebKit Is Switching To A Secret Vendor Blocklist In The Latest Version Of iOS 27",
     "url": "https://www.adexchanger.com/platforms/webkit-is-switching-to-a-secret-vendor-blocklist-in-the-latest-version-of-ios-27/",
@@ -9,6 +84,19 @@
     "tags": [],
     "published": "2026-12-02T17:31:13.000Z",
     "summary": "Hundreds of ad tech vendors may – or may not – be on Apple’s new secret blocklist. They can’t be sure, and Apple isn’t saying. On Tuesday, Apple released the public beta iOS 27.3, which, unlike previous versions, no longer relies on a hard-coded list of names. Instead of blockin…"
+  },
+  {
+    "id": "8aefdc86",
+    "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+    "url": "https://arxiv.org/abs/2612.04464v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [
+      "AI"
+    ],
+    "published": "2026-12-02T17:29:39.000Z",
+    "summary": "Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate with colleagues under time constraints. Existing agent benchmarks provide limi…"
   },
   {
     "id": "3ace949d",
@@ -69,6 +157,30 @@
     "summary": "Railu's goal is to build neutral infrastructure for agentic buys to run on, alongside pricing transparency for buyers and sellers. The post Former PubMatic Execs Launch A Startup To Connect Buying And Selling Agents appeared first on AdExchanger."
   },
   {
+    "id": "c9fa6cd1",
+    "title": "USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation",
+    "url": "https://arxiv.org/abs/2612.03411v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [],
+    "published": "2026-12-02T08:43:31.000Z",
+    "summary": "Simulation-ready everyday objects are essential for robot learning in simulation, where policies must handle objects that combine physically different parts. Existing generators cannot give every part of an object its own physical model. Even with the right physical models, an a…"
+  },
+  {
+    "id": "57451c2b",
+    "title": "Articulating Static Splats: Skill-Evolving Agents for Parameterized 3DGS via Replay-based Policy Improvement",
+    "url": "https://arxiv.org/abs/2612.03233v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [
+      "AI"
+    ],
+    "published": "2026-12-02T06:10:52.000Z",
+    "summary": "Articulating a static 3D Gaussian Splatting (3DGS) asset enables controllable interaction with visual reconstructions, supporting interactive digital twins and virtual environments. LLM agents offer a promising route by combining semantic priors of object functionality with prog…"
+  },
+  {
     "id": "0fc505c6",
     "title": "Choose Your Own Ad-venture, With Amazon Ads",
     "url": "https://www.adexchanger.com/adexchanger-talks/choose-your-own-ad-venture-with-amazon-ads/",
@@ -80,19 +192,6 @@
     "summary": "Amazon has so many different ad products that, by Amazon’s own admission, advertisers aren’t always sure which one to use. Its ads business grew in a lot of different directions over the years and, at a certain point, “it becomes confusing who should be using which tools when an…"
   },
   {
-    "id": "0d2b96f1",
-    "title": "M&A For The Holidays; Mars Is A Pet Care Brand Now",
-    "url": "https://www.adexchanger.com/daily-news-roundup/wednesday-01122026/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [
-      "CTV"
-    ],
-    "published": "2026-12-02T05:03:22.000Z",
-    "summary": "Merry M&A M&A does not seem to be winding down for the winter holidays. The streaming and entertainment sector is rife with M&A. Latino-owned entertainment company Fuse Media announced on Tuesday that it acquired mitú, a digital and social media company that caters to English-fi…"
-  },
-  {
     "id": "21f002cc",
     "title": "Why ad exchanges are making room for bidders",
     "url": "https://digiday.com/media-buying/why-ad-exchanges-are-making-room-for-bidders/",
@@ -102,6 +201,39 @@
     "tags": [],
     "published": "2026-12-02T05:01:00.000Z",
     "summary": "PubMatic preps a charm offensive on niche DSPs, touting Decision Fabric's ability to lower CPMs."
+  },
+  {
+    "id": "85380d09",
+    "title": "EnterCity: Observation-Grounded Generation of Enterable Cities with Shared BIM Interfaces",
+    "url": "https://arxiv.org/abs/2612.02984v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [],
+    "published": "2026-12-02T01:48:12.000Z",
+    "summary": "Existing 3D city generators typically produce sealed shells, while indoor methods generate isolated rooms or rely on scene switching. Consequently, these methods struggle to support continuous navigation and physical simulation across indoor-outdoor boundaries. We present EnterC…"
+  },
+  {
+    "id": "340f4bce",
+    "title": "ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation",
+    "url": "https://arxiv.org/abs/2612.02981v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [],
+    "published": "2026-12-02T01:43:36.000Z",
+    "summary": "End-to-end vision-language-action (VLA) policies entangle high-level semantic reasoning with embodiment-specific motor control, leading to severe performance drops under scene layout or robot morphology shifts. Modular tool-calling agents decouple low-level control, yet still re…"
+  },
+  {
+    "id": "8844291e",
+    "title": "CUAnything: Turning Programmatic Workflows into Computer-Use Environments",
+    "url": "https://arxiv.org/abs/2612.02927v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [],
+    "published": "2026-12-02T00:26:04.000Z",
+    "summary": "Programmatic benchmarks provide executable tasks for agents that use APIs or structured tools. Evaluating screenshot-based agents on these tasks requires graphical interfaces that preserve their original success criteria. We introduce CUAnything, a pipeline that builds reusable…"
   },
   {
     "id": "68ec9c16",
@@ -117,41 +249,17 @@
     "summary": "Documents filed on December 1, 2026 Competitive Impact Statement Proposed Final Judgment Complaint"
   },
   {
-    "id": "52096ce3",
-    "title": "Acast Acquires Libsyn To Offer Greater Scale For US Podcast Advertisers",
-    "url": "https://www.adexchanger.com/audio/acast-acquires-libsyn-to-offer-greater-scale-for-us-podcast-advertisers/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [],
-    "published": "2026-12-01T22:11:45.000Z",
-    "summary": "The US podcasting market just got a little bit less fragmented. Podcasting platform Acast acquired fellow podcasting platform Libsyn for $106 million, the companies announced on Tuesday. The deal placed Libsyn’s enterprise value at about $103 million. The acquisition is all abou…"
-  },
-  {
-    "id": "420aa83c",
-    "title": "The Case For Supply-Side Intelligence And Buying Upstream",
-    "url": "https://www.adexchanger.com/inside-the-stack/openx/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
+    "id": "b207f5dc",
+    "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+    "url": "https://arxiv.org/abs/2612.02428v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
     "tags": [
-      "CTV"
+      "AI"
     ],
-    "published": "2026-12-01T19:08:55.000Z",
-    "summary": "OpenX’s Tyler Romasco on why supply-side targeted spend doubled last year, how CTV is leading the way and why SSPs and DSPs are not at war, despite the headlines. Most of the ad opportunities that publishers send out never reach a buy-side platform. Buyers have noticed, and now…"
-  },
-  {
-    "id": "2a83922f",
-    "title": "The Trade Desk Wants To Challenge Walled Gardens With An Easy Button For Attribution",
-    "url": "https://www.adexchanger.com/programmatic/the-trade-desk-wants-to-challenge-walled-gardens-with-an-easy-button-for-attribution/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [
-      "Measurement"
-    ],
-    "published": "2026-12-01T14:21:29.000Z",
-    "summary": "Inside of Google, Meta and Amazon, attribution is a one-click setup. The Trade Desk is betting that advertisers want the same thing outside of the walled gardens. On Tuesday, The Trade Desk released Open Measurement, a new attribution initiative the company hopes will spur philo…"
+    "published": "2026-12-01T18:57:01.000Z",
+    "summary": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a video contains and how it unfolds are increasingly specified upstream -- through…"
   },
   {
     "id": "7d639dac",
@@ -180,32 +288,43 @@
     "summary": "The Antitrust Division announced today that it will require General Technologies Inc. (GTI) to refrain from conduct that would preserve its monopoly in products used in reinforcing concrete structures and to disclaim intellectual property acquired from a former competitor. These…"
   },
   {
-    "id": "257c0f28",
-    "title": "Koddi Buys Subjective To Expand Into CTV – And Fix CTV’s Data Gap",
-    "url": "https://www.adexchanger.com/streamlined/koddi-buys-subjective-to-expand-into-ctv-and-fix-ctvs-data-gap/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
+    "id": "f272472d",
+    "title": "Verified Numerics from Natural Language: Teaching a Small Language Model to Write Groundwater-Flow Solvers",
+    "url": "https://arxiv.org/abs/2612.01303v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
     "tags": [
-      "CTV",
       "AI"
     ],
-    "published": "2026-12-01T10:00:40.000Z",
-    "summary": "Koddi announced plans to acquire Subjective, an AI-based advertising startup that specializes in connected TV. Koddi wants to capitalize on three of the fastest-growing trends in ad tech: CTV, commerce media and, of course, agentic AI. The post Koddi Buys Subjective To Expand In…"
+    "published": "2026-12-01T08:59:26.000Z",
+    "summary": "Large language models (LLMs) can write simulation code, yet a solver that runs may still converge at the wrong rate or to the wrong answer. We show that a small open model learns to write correct solvers from plain-English problem statements when it is trained on cheap, programm…"
   },
   {
-    "id": "e9c0f0ff",
-    "title": "Ad Tech Briefing: CTV ad costs rose nearly 20% in Q3 after adjusting for quality",
-    "url": "https://digiday.com/media-buying/ad-tech-briefing-ctv-ad-costs-rose-nearly-20-in-q3-after-adjusting-for-quality/",
-    "source": "Digiday",
-    "sourceId": "digiday",
-    "category": "Industry",
+    "id": "d61b246a",
+    "title": "FormalClaw: Reliable Agent Communication through Verification-Grounded Protocol",
+    "url": "https://arxiv.org/abs/2612.00411v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
     "tags": [
-      "Measurement",
-      "CTV"
+      "Policy"
     ],
-    "published": "2026-12-01T05:01:00.000Z",
-    "summary": "The ANA’s latest programmatic transparency benchmark highlights growing measurement gaps in streaming TV, rising ad tech fees and a widening performance divide between advertisers."
+    "published": "2026-11-30T21:45:50.000Z",
+    "summary": "Large language model agents are increasingly deployed in domains with real-world consequences, where they operate through complex reasoning processes involving tool use, environment interaction, and multi-agent coordination. This expansion creates a reliability concern beyond ex…"
+  },
+  {
+    "id": "94c89f75",
+    "title": "FrontierCowork: Benchmarking LLM Agents at the Frontier of Real-World Professional Work",
+    "url": "https://arxiv.org/abs/2611.41685v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [
+      "AI"
+    ],
+    "published": "2026-11-30T17:26:47.000Z",
+    "summary": "LLM agents are increasingly asked to carry out professional work rather than answer questions about it. Real assignments often require agents to continue existing work under evolving requirements and coordinate information across heterogeneous resources. Existing benchmarks capt…"
   },
   {
     "id": "bf43b91d",
@@ -221,17 +340,107 @@
     "summary": "SBS’s Lee Fifoot joins Index Exchange to share lessons from streaming the 2026 FIFA World Cup, from live concurrency to programmatic PMPs."
   },
   {
-    "id": "96f3946b",
-    "title": "Less than half of programmatic ad spend reaches quality media: report",
-    "url": "https://www.marketingdive.com/news/less-than-half-of-programmatic-ad-spend-reaches-quality-media-report/875694/",
-    "source": "Marketing Dive",
-    "sourceId": "marketingdive",
-    "category": "Industry",
+    "id": "5ea0cd1c",
+    "title": "Programmatic Multimodal Memory: Learning to Read Long Videos with Code",
+    "url": "https://arxiv.org/abs/2611.41408v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [],
+    "published": "2026-11-30T15:32:38.000Z",
+    "summary": "Answering questions about hours- or days-long videos requires finding a few seconds of evidence in recordings far longer than any model can read at once. Most memory systems decide what matters at write time. Before any question arrives, they consolidate the video into compresse…"
+  },
+  {
+    "id": "d6368383",
+    "title": "AVCodeEdit: Benchmarking Coding Agents on Audio-Video Editing",
+    "url": "https://arxiv.org/abs/2611.41298v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [],
+    "published": "2026-11-30T14:38:36.000Z",
+    "summary": "Code-based audio-video editing offers precise control over visual and audio content, enabling flexible modifications across extended timelines. Advances in multimodal agents have made such editing increasingly practical, requiring the integration of multimodal understanding, ins…"
+  },
+  {
+    "id": "d0892ccc",
+    "title": "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
+    "url": "https://arxiv.org/abs/2611.38800v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
     "tags": [
-      "CTV"
+      "AI"
     ],
-    "published": "2026-11-30T14:00:00.000Z",
-    "summary": "Nearly a quarter of programmatic CTV spending went to nonmeasurable inventory in Q3, up from 16.9% in the prior quarter, the ANA found."
+    "published": "2026-11-28T12:55:42.000Z",
+    "summary": "As Large Language Models (LLMs) advance in programming, complex game generation has emerged as a challenging testbed for spatial reasoning capability. However, evaluating generated games beyond runnability remains difficult: existing benchmarks rely mainly on programmatic checks…"
+  },
+  {
+    "id": "9c739004",
+    "title": "VEDIT-Bench: A Unified Benchmark for Evaluating Coding Agents on Programmatic Video Editing from Undescribed Instructions",
+    "url": "https://arxiv.org/abs/2611.38660v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [],
+    "published": "2026-11-28T08:54:42.000Z",
+    "summary": "Programmatic dynamic visual artifacts, such as animations, simulations, and interactive visualizations, are specified by executable programs, which makes them parametric, controllable, and reproducible. In practice, coding agents are often tasked with editing these artifacts giv…"
+  },
+  {
+    "id": "cb7b14d1",
+    "title": "Apprentice: Teaching Visual Game Agents to Play with Programmatic Experts as Demonstrators and Step-Level Judges",
+    "url": "https://arxiv.org/abs/2611.37849v2",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [],
+    "published": "2026-11-27T18:10:08.000Z",
+    "summary": "Training visual game agents that map multimodal observations directly to native keyboard-and-mouse actions is challenging: offline imitation suffers from costly data collection, diluted action supervision, and poor generalization to unseen states, whereas online reinforcement le…"
+  },
+  {
+    "id": "e58dd36f",
+    "title": "ProCAP: Decomposing Credit Assignment for Long-Horizon Agentic Reinforcement Learning",
+    "url": "https://arxiv.org/abs/2611.37624v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [],
+    "published": "2026-11-27T15:38:27.000Z",
+    "summary": "Long-horizon language-model agents must coordinate dozens of local decisions toward a single delayed outcome. While the recent de facto method, Group Relative Policy Optimization (GRPO), avoids a learned critic, it broadcasts one episode-level advantage uniformly across every tu…"
+  },
+  {
+    "id": "510f72d0",
+    "title": "CAD-from-Code: A Programmatic Data Engine for CAD Synthesis and Deterministic Evaluation",
+    "url": "https://arxiv.org/abs/2611.37262v2",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [],
+    "published": "2026-11-27T11:04:16.000Z",
+    "summary": "High-quality data for 3D computer-aided design (CAD) are difficult to scale because geometry, engineering drawings, annotations, and assembly semantics are often created separately. We introduce CAD-from-Code, a programmatic data engine that compiles shared executable recipes an…"
+  },
+  {
+    "id": "eb4a3798",
+    "title": "WeaveMX: Zero-Code Orchestration of Structured Multi-Agent Systems for Asset Generation",
+    "url": "https://arxiv.org/abs/2611.35783v2",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [
+      "AI"
+    ],
+    "published": "2026-11-26T08:59:16.000Z",
+    "summary": "Single-prompt Large Language Model (LLM) inference works well for self-contained queries, but generating complex, multi-part digital assets requires coordinated multi-agent systems (MAS). Existing tools pull in two directions. Code-centric state graphs demand heavy engineering a…"
+  },
+  {
+    "id": "dfa72fb8",
+    "title": "Can Browser Agents Detect Accessibility Issues? An Interaction-Aware Benchmark for Web Accessibility Testing",
+    "url": "https://arxiv.org/abs/2611.35506v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [],
+    "published": "2026-11-26T04:05:36.000Z",
+    "summary": "Automated checkers cover many programmatically detectable violations, but many assisted and manual checks still require rendered-state inspection, interaction, target identification, and judgment against accessibility requirements. Existing browser-agent evaluations, however, ma…"
   },
   {
     "id": "9ccc1700",
@@ -258,6 +467,61 @@
     ],
     "published": "2026-11-25T12:00:00.000Z",
     "summary": "Background information Date of final decision: 05/10/2026 National case Controller: TELEPERFORMANCE GREECE Legal References: Articles 5 (Principles relating to processing of personal data), 12 (Transparent information, communication and modalities for the exercise of the rights…"
+  },
+  {
+    "id": "d2431bfa",
+    "title": "SEEK: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation",
+    "url": "https://arxiv.org/abs/2611.33915v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [],
+    "published": "2026-11-25T07:37:06.000Z",
+    "summary": "General-purpose multimodal foundation models enable robots to adapt during deployment from observations and execution feedback, without task-specific demonstrations or training. However, the robot retains what it learns only in the model's working context. Once the task ends, it…"
+  },
+  {
+    "id": "ef8f6fed",
+    "title": "RelPRM: Grounding Visual Process Reward Models in Relational Evidence",
+    "url": "https://arxiv.org/abs/2611.33903v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [],
+    "published": "2026-11-25T07:24:09.000Z",
+    "summary": "Visual process reward models (PRMs) can detect calculation errors yet assign high scores to steps that misread visual relations. Supervision based on subsequent answer success does not directly establish whether a step's relational claim holds. To strengthen visual-relation veri…"
+  },
+  {
+    "id": "1cea2280",
+    "title": "ExtractBench Pro: The Long Tail of Document Extraction",
+    "url": "https://arxiv.org/abs/2611.33791v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [],
+    "published": "2026-11-25T05:15:48.000Z",
+    "summary": "We present ExtractBench Pro, a schema-guided document extraction benchmark that tests six challenging modes of extraction underrepresented in existing datasets. It is created following a framework for synthetic document generation, in which deterministic document generators asse…"
+  },
+  {
+    "id": "ecebecb8",
+    "title": "PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents",
+    "url": "https://arxiv.org/abs/2611.33144v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [],
+    "published": "2026-11-24T18:56:44.000Z",
+    "summary": "Learning for dexterous manipulation is limited by the scarcity of high-quality demonstrations: retargeting from human video is imprecise, teleoperation gives no force feedback to the operator, and exoskeleton-based collection is hard to scale up. We present PyRUA-Dex, a framewor…"
+  },
+  {
+    "id": "b343dd19",
+    "title": "Decision Models: An Introduction and Capability Evaluation",
+    "url": "https://arxiv.org/abs/2611.32368v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [],
+    "published": "2026-11-24T10:38:36.000Z",
+    "summary": "Applications such as ticket routing and incident triage need decisions that software can act on. Decision models provide these outputs through explicit types for choices, binary judgments, and policy scores. We evaluate the accuracy, output validity, and request latency of eleve…"
   },
   {
     "id": "d900f31b",
