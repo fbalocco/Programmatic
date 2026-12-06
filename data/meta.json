@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-06T07:21:39.666Z",
+  "generatedAt": "2026-12-06T17:49:17.437Z",
   "feedCount": 17,
-  "itemCount": 198,
+  "itemCount": 199,
   "errors": [
     {
       "id": "ftc-press",
@@ -91,7 +91,7 @@
       "id": "techpolicypress",
       "name": "Tech Policy Press",
       "category": "Regulation",
-      "fetched": 4212,
+      "fetched": 4214,
       "kept": 3,
       "error": null
     },
@@ -132,7 +132,7 @@
       "name": "DOJ Antitrust Division Press Releases",
       "category": "Court & Enforcement",
       "fetched": 25,
-      "kept": 17,
+      "kept": 18,
       "error": null
     },
     {
