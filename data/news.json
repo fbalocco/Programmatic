@@ -1,5 +1,31 @@
 [
   {
+    "id": "e9f6098f",
+    "title": "Don’t Get Used To An Ad-Free Gemini; Only The Nobody Survive",
+    "url": "https://www.adexchanger.com/daily-news-roundup/tuesday-08122026/",
+    "source": "AdExchanger",
+    "sourceId": "adexchanger",
+    "category": "Industry",
+    "tags": [
+      "AI"
+    ],
+    "published": "2026-12-08T05:03:46.000Z",
+    "summary": "Google's plans to bring ads to Gemini; search engine Brave sues Google for damages; and Nielsen has a new, AI-focused structure. The post Don’t Get Used To An Ad-Free Gemini; Only The Nobody Survive appeared first on AdExchanger."
+  },
+  {
+    "id": "4c4559a5",
+    "title": "Ad Tech Briefing: How Amazon and Google will rewrite the rules of ad impression counting in 2027",
+    "url": "https://digiday.com/media-buying/ad-tech-briefing-how-amazon-and-google-will-rewrite-the-rules-of-ad-impression-counting-in-2027/",
+    "source": "Digiday",
+    "sourceId": "digiday",
+    "category": "Industry",
+    "tags": [
+      "Measurement"
+    ],
+    "published": "2026-12-08T05:01:00.000Z",
+    "summary": "Nearly a decade after industry measurement standards changed, two of of the industry's largest platforms are overhauling accounting practices, promising better ROAS and viewability."
+  },
+  {
     "id": "68ec9c16",
     "title": "U.S. and State of Texas v. General Technologies, Inc., et al.",
     "url": "https://www.justice.gov/atr/case/us-and-state-texas-v-general-technologies-inc-et-al",
@@ -14,6 +40,17 @@
     "summary": "Documents filed on December 1, 2026 Competitive Impact Statement United States' Explanation of Procedures Under the Antitrust Procedures and Penalties Act Stipulation and Order Proposed Final Judgment Complaint"
   },
   {
+    "id": "715a7952",
+    "title": "PartBloom: Structure First, Detail Blooms",
+    "url": "https://arxiv.org/abs/2612.11570v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [],
+    "published": "2026-12-07T17:51:03.000Z",
+    "summary": "Generating high-quality 3D assets with explicit part structure from a single image remains challenging. Existing part-aware generation and decomposition methods often require subsequent completion to recover hidden part geometry or exhibit limited generalization across diverse o…"
+  },
+  {
     "id": "345b22d1",
     "title": "How Bentley Motors Redefined What A Luxury Audience Could Be",
     "url": "https://www.adexchanger.com/marketers/how-bentley-motors-redefined-what-a-luxury-consumer-could-be/",
@@ -25,6 +62,20 @@
     ],
     "published": "2026-12-07T15:48:58.000Z",
     "summary": "Building brand awareness and a community of fans can be just as important as driving conversions. Bentley Motors is striving to do just that. The post How Bentley Motors Redefined What A Luxury Audience Could Be appeared first on AdExchanger."
+  },
+  {
+    "id": "51f3214c",
+    "title": "Programmatic Discovery of Physical Dynamics",
+    "url": "https://arxiv.org/abs/2612.11280v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [
+      "Measurement",
+      "AI"
+    ],
+    "published": "2026-12-07T15:17:47.000Z",
+    "summary": "Science often advances when theory and measurement disagree. That theory, as a mathematical model or a computer simulation, has historically been written by hand. Machine learning can now fit data automatically, but the result is often a black box that predicts without providing…"
   },
   {
     "id": "a6a5c81e",
@@ -88,9 +139,20 @@
     "summary": "WPP’s end-of-year forecast, released on Monday, now projects that global advertising revenue will have grown 11% this year, up from the 8.9% the holdco expected in its earlier report. The post WPP: Strap In For ‘Radical Uncertainty’ And A Decline In Ad Revenue Growth appeared fi…"
   },
   {
-    "id": "abda4abe",
+    "id": "00e627d5",
+    "title": "Programmatic Inference: Compiling Language-Model Requests into Self-Verifying Programs",
+    "url": "https://arxiv.org/abs/2612.08326v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [],
+    "published": "2026-12-04T21:18:48.000Z",
+    "summary": "Conventional language-model inference treats each request as a single answer-generation task, making it difficult to verify individual requirements, localize failures, or repair only the part that failed. We introduce \\emph{Programmatic Inference} (ProgInf), an inference paradig…"
+  },
+  {
+    "id": "aada492b",
     "title": "Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks",
-    "url": "https://arxiv.org/abs/2612.07814v1",
+    "url": "https://arxiv.org/abs/2612.07814v2",
     "source": "arXiv (ad auctions / RTB / programmatic)",
     "sourceId": "arxiv-ad-auctions",
     "category": "Research",
@@ -236,20 +298,6 @@
     "summary": "Referral traffic to websites is dwindling as AI search takes hold. So publishers are looking for new ways to keep the audiences that still do come to their properties engaged. Genuin is one of the emerging startups helping publishers boost their engagement in the AI era. It does…"
   },
   {
-    "id": "b3a9b717",
-    "title": "Agentic Buying Can Solve Streaming’s Complexity Problem If We Build It With Intention",
-    "url": "https://www.adexchanger.com/content-studio/agentic-buying-can-solve-streamings-complexity-problem-if-we-build-it-with-intention/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [
-      "CTV",
-      "AI"
-    ],
-    "published": "2026-12-03T13:00:04.000Z",
-    "summary": "The premise of agentic AI in premium video buying is enticing: fewer manual hand-offs, more direct connections, faster campaign activation, better optimization and quicker changes to live campaigns. But will it be better than what we have today, or will it just create another co…"
-  },
-  {
     "id": "91370332",
     "title": "Beyond Pointwise Calibration: How Relative CTR Errors Shape Ad Auction Outcomes",
     "url": "https://arxiv.org/abs/2612.05056v1",
@@ -360,6 +408,19 @@
     "summary": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a video contains and how it unfolds are increasingly specified upstream -- through…"
   },
   {
+    "id": "85806ae5",
+    "title": "Justice Department Obtains Remedies to Restore Competition in Critical Construction Products",
+    "url": "https://www.justice.gov/opa/pr/justice-department-obtains-remedies-restore-competition-critical-construction-products",
+    "source": "DOJ Antitrust Division Press Releases",
+    "sourceId": "doj-atr-press",
+    "category": "Court & Enforcement",
+    "tags": [
+      "Antitrust"
+    ],
+    "published": "2026-12-01T12:00:00.000Z",
+    "summary": "The Antitrust Division announced today that it will require General Technologies Inc. (GTI) to refrain from conduct that would preserve its monopoly in products used in reinforcing concrete structures and to disclaim intellectual property acquired from a former competitor. These…"
+  },
+  {
     "id": "f272472d",
     "title": "Verified Numerics from Natural Language: Teaching a Small Language Model to Write Groundwater-Flow Solvers",
     "url": "https://arxiv.org/abs/2612.01303v1",
@@ -384,6 +445,17 @@
     ],
     "published": "2026-11-30T21:45:50.000Z",
     "summary": "Large language model agents are increasingly deployed in domains with real-world consequences, where they operate through complex reasoning processes involving tool use, environment interaction, and multi-agent coordination. This expansion creates a reliability concern beyond ex…"
+  },
+  {
+    "id": "d66f0747",
+    "title": "Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering",
+    "url": "https://arxiv.org/abs/2611.41729v4",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [],
+    "published": "2026-11-30T17:44:56.000Z",
+    "summary": "Language-guided mobile navigation benefits from world models that forecast future egocentric views before acting. However, mode collapse and weak cross-domain generalization persist in navigation video world models built on pixel or latent representations. Rethinking world model…"
   },
   {
     "id": "94c89f75",
@@ -458,52 +530,6 @@
     "summary": "Programmatic dynamic visual artifacts, such as animations, simulations, and interactive visualizations, are specified by executable programs, which makes them parametric, controllable, and reproducible. In practice, coding agents are often tasked with editing these artifacts giv…"
   },
   {
-    "id": "cb7b14d1",
-    "title": "Apprentice: Teaching Visual Game Agents to Play with Programmatic Experts as Demonstrators and Step-Level Judges",
-    "url": "https://arxiv.org/abs/2611.37849v2",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [],
-    "published": "2026-11-27T18:10:08.000Z",
-    "summary": "Training visual game agents that map multimodal observations directly to native keyboard-and-mouse actions is challenging: offline imitation suffers from costly data collection, diluted action supervision, and poor generalization to unseen states, whereas online reinforcement le…"
-  },
-  {
-    "id": "e58dd36f",
-    "title": "ProCAP: Decomposing Credit Assignment for Long-Horizon Agentic Reinforcement Learning",
-    "url": "https://arxiv.org/abs/2611.37624v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [],
-    "published": "2026-11-27T15:38:27.000Z",
-    "summary": "Long-horizon language-model agents must coordinate dozens of local decisions toward a single delayed outcome. While the recent de facto method, Group Relative Policy Optimization (GRPO), avoids a learned critic, it broadcasts one episode-level advantage uniformly across every tu…"
-  },
-  {
-    "id": "510f72d0",
-    "title": "CAD-from-Code: A Programmatic Data Engine for CAD Synthesis and Deterministic Evaluation",
-    "url": "https://arxiv.org/abs/2611.37262v2",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [],
-    "published": "2026-11-27T11:04:16.000Z",
-    "summary": "High-quality data for 3D computer-aided design (CAD) are difficult to scale because geometry, engineering drawings, annotations, and assembly semantics are often created separately. We introduce CAD-from-Code, a programmatic data engine that compiles shared executable recipes an…"
-  },
-  {
-    "id": "eb4a3798",
-    "title": "WeaveMX: Zero-Code Orchestration of Structured Multi-Agent Systems for Asset Generation",
-    "url": "https://arxiv.org/abs/2611.35783v2",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-11-26T08:59:16.000Z",
-    "summary": "Single-prompt Large Language Model (LLM) inference works well for self-contained queries, but generating complex, multi-part digital assets requires coordinated multi-agent systems (MAS). Existing tools pull in two directions. Code-centric state graphs demand heavy engineering a…"
-  },
-  {
     "id": "9ccc1700",
     "title": "U.S. and Plaintiff States v. Google LLC [2020]",
     "url": "https://www.justice.gov/atr/case/us-and-plaintiff-states-v-google-llc",
@@ -566,6 +592,19 @@
     ],
     "published": "2026-11-19T12:00:00.000Z",
     "summary": "Background information Date of final decision: 13/11/2026 Cross-border case One-Stop-Shop Procedure: the decision was taken by national supervisory authorities following the One-Stop-Shop cooperation procedure (OSS) If cross-border, LSA: Norway and CSAs: Sweden, Denmark Controll…"
+  },
+  {
+    "id": "e694c6a7",
+    "title": "Justice Department’s Statement on the Closing of Its Investigation of NextEra’s Acquisition of Dominion",
+    "url": "https://www.justice.gov/opa/pr/justice-departments-statement-closing-its-investigation-nexteras-acquisition-dominion",
+    "source": "DOJ Antitrust Division Press Releases",
+    "sourceId": "doj-atr-press",
+    "category": "Court & Enforcement",
+    "tags": [
+      "Antitrust"
+    ],
+    "published": "2026-11-19T12:00:00.000Z",
+    "summary": "The U.S. Department of Justice issued the following statement today in connection with the closing of the Antitrust Division’s investigation into the acquisition of Dominion Energy Inc. (Dominion) by NextEra Energy Inc. (NextEra) (together, “the Parties”):"
   },
   {
     "id": "de0f8e1a",
@@ -680,6 +719,19 @@
     "summary": "Today we’re announcing the move of the Google Ads Developer Blog from Blogger to the Google for Developers platform, where it will be joining the Google Advertising and Measurement Developers Hub and be known as the Google Advertising and Measurement Developer Blog. You’re proba…"
   },
   {
+    "id": "f91eb75f",
+    "title": "Statement of the Department of Justice Antitrust Division on the Closing of Its Investigation of the Merger of FOX and Roku",
+    "url": "https://www.justice.gov/opa/pr/statement-department-justice-antitrust-division-closing-its-investigation-merger-fox-and",
+    "source": "DOJ Antitrust Division Press Releases",
+    "sourceId": "doj-atr-press",
+    "category": "Court & Enforcement",
+    "tags": [
+      "Antitrust"
+    ],
+    "published": "2026-11-06T12:00:00.000Z",
+    "summary": "The U.S. Department of Justice issued the following statement today in connection with the closing of the Antitrust Division’s investigation into the proposed acquisition of Roku Inc. (Roku) by FOX Corporation (FOX) (together, the “Parties”)."
+  },
+  {
     "id": "fea52a19",
     "title": "U.S. v. Robert Manning",
     "url": "https://www.justice.gov/atr/case/us-v-robert-manning",
@@ -741,6 +793,45 @@
     "summary": "Document filed on October 27, 2026 Plea Agreement Document filed on September 11, 2026 Information"
   },
   {
+    "id": "ffd3fcad",
+    "title": "Justice Department’s Statement on Its Investigation of Vistra’s Acquisition of Cogentrix",
+    "url": "https://www.justice.gov/opa/pr/justice-departments-statement-its-investigation-vistras-acquisition-cogentrix",
+    "source": "DOJ Antitrust Division Press Releases",
+    "sourceId": "doj-atr-press",
+    "category": "Court & Enforcement",
+    "tags": [
+      "Antitrust"
+    ],
+    "published": "2026-10-30T12:00:00.000Z",
+    "summary": "Associate Attorney General Stanley E. Woodward, Jr. of the U.S. Department of Justice issued the following statement today in connection with the Antitrust Division’s investigation into the acquisition of Cogentrix Energy (Cogentrix) by Vistra Corp. (Vistra) (together, the “Part…"
+  },
+  {
+    "id": "bc92f436",
+    "title": "Justice Department Provides Update on Collaboration with State Attorneys General on Review of Local Mergers",
+    "url": "https://www.justice.gov/opa/pr/justice-department-provides-update-collaboration-state-attorneys-general-review-local",
+    "source": "DOJ Antitrust Division Press Releases",
+    "sourceId": "doj-atr-press",
+    "category": "Court & Enforcement",
+    "tags": [
+      "Antitrust"
+    ],
+    "published": "2026-10-29T12:00:00.000Z",
+    "summary": "The Department of Justice provided the following update on the Antitrust Division’s collaboration with state Attorneys General regarding investigations of mergers with predominantly intrastate effects."
+  },
+  {
+    "id": "bc0adb78",
+    "title": "Antitrust Division Announces Successful Referrals in Two Local Asphalt Merger Investigations to State Attorneys General",
+    "url": "https://www.justice.gov/opa/pr/antitrust-division-announces-successful-referrals-two-local-asphalt-merger-investigations",
+    "source": "DOJ Antitrust Division Press Releases",
+    "sourceId": "doj-atr-press",
+    "category": "Court & Enforcement",
+    "tags": [
+      "Antitrust"
+    ],
+    "published": "2026-10-29T12:00:00.000Z",
+    "summary": "The Justice Department’s Antitrust Division provided the following statement on the closing of its investigations into two transactions that presented competition issues in local asphalt markets: (1) the acquisition of Suit-Kote Corporation by Colas Inc., a subsidiary of Bouygue…"
+  },
+  {
     "id": "59cf9d47",
     "title": "Intelligence, Meet Impression: What Sell-Side Decisioning Means for Programmatic Advertising",
     "url": "https://www.indexexchange.com/2026/10/23/intelligence-meet-impression/",
@@ -787,6 +878,20 @@
     "summary": "Starting December 4, 2026, image extraction (GENERATE_IMAGE_EXTRACTION) will be enabled by default (OPTED_IN) for newly created Performance Max campaigns across Google Ads interfaces, including the the Google Ads API, Google Ads UI, and Google Ads Editor. Crucially, this new cam…"
   },
   {
+    "id": "b1497ba0",
+    "title": "Deputy Assistant Attorney General Stephanie A. Greco Delivers Remarks at the 2026 Antitrust Tech Summit",
+    "url": "https://www.justice.gov/opa/speech/deputy-assistant-attorney-general-stephanie-greco-delivers-remarks-2026-antitrust-tech",
+    "source": "DOJ Antitrust Division Press Releases",
+    "sourceId": "doj-atr-press",
+    "category": "Court & Enforcement",
+    "tags": [
+      "Antitrust",
+      "Policy"
+    ],
+    "published": "2026-10-15T12:00:00.000Z",
+    "summary": "Remarks as Prepared for Delivery, “Will We See You in Court? Antitrust Enforcement in the Trump Administration”Thank you. It is a pleasure to be in the Bay Area today — the heart of so much of the innovation that has made America the leader in technological innovation. The Bay A…"
+  },
+  {
     "id": "c82d87ed",
     "title": "Announcing v26 of the Google Ads API",
     "url": "http://ads-developers.googleblog.com/2026/10/announcing-v26-of-google-ads-api.html",
@@ -831,6 +936,19 @@
     "summary": "Today we’re announcing the general availability of Structured Data Files v11. All users can now use v11 when downloading and uploading SDFs in the Display & Video 360 interface. SDF v11 includes the following changes: Expanded the availability of Lookalike audience inclusion and…"
   },
   {
+    "id": "744f6146",
+    "title": "Statement of the Department of Justice Antitrust Division on the Closing of Its Investigation of Arrive AS’s Proposed Acquisition of Passport Labs Inc.",
+    "url": "https://www.justice.gov/opa/pr/statement-department-justice-antitrust-division-closing-its-investigation-arrive-ass",
+    "source": "DOJ Antitrust Division Press Releases",
+    "sourceId": "doj-atr-press",
+    "category": "Court & Enforcement",
+    "tags": [
+      "Antitrust"
+    ],
+    "published": "2026-10-08T12:00:00.000Z",
+    "summary": "The U.S. Department of Justice issued the following statement today in connection with the closing of the Antitrust Division’s investigation into Arrive AS’s (Arrive) proposed acquisition of Passport Labs Inc. (Passport):"
+  },
+  {
     "id": "4c7306d5",
     "title": "How a Global Hotel Brand Cut Cost per Booking by 41% With dentsu, Chalice AI, and Index Cloud",
     "url": "https://www.indexexchange.com/2026/10/06/hotel-brand-dentsu-chalice-ai-index-cloud/",
@@ -842,6 +960,19 @@
     ],
     "published": "2026-10-06T13:00:00.000Z",
     "summary": "To turn media quality into a buying signal, dentsu activated Chalice's CurateAI technology through Index Marketplaces."
+  },
+  {
+    "id": "49ea2ae5",
+    "title": "Justice Department and USDA Reaffirm and Expand their Partnership to Protect Competition in Agricultural Inputs",
+    "url": "https://www.justice.gov/opa/pr/justice-department-and-usda-reaffirm-and-expand-their-partnership-protect-competition",
+    "source": "DOJ Antitrust Division Press Releases",
+    "sourceId": "doj-atr-press",
+    "category": "Court & Enforcement",
+    "tags": [
+      "Antitrust"
+    ],
+    "published": "2026-10-06T12:00:00.000Z",
+    "summary": "Attorney General Todd Blanche and Secretary of Agriculture Brooke L. Rollins have agreed to a Memorandum of Understanding (MOU), building on the joint progress of the Department of Justice and Department of Agriculture to strengthen competition for agricultural inputs. Under the…"
   },
   {
     "id": "1bdc8599",
@@ -934,6 +1065,33 @@
     "summary": "Today we are announcing the release of v25.2 of the Google Ads API. To use the new capabilities, you must upgrade your client libraries and client code. All the updated client libraries and code examples have been published. Come join us for a live walkthrough of this release in…"
   },
   {
+    "id": "99306d06",
+    "title": "Justice Department Issues Statements on the U.S. District Court for the Western District of Michigan’s Decision in People of the State of Michigan vs. BP, P.L.C., et al.",
+    "url": "https://www.justice.gov/opa/pr/justice-department-issues-statements-us-district-court-western-district-michigans-decision",
+    "source": "DOJ Antitrust Division Press Releases",
+    "sourceId": "doj-atr-press",
+    "category": "Court & Enforcement",
+    "tags": [
+      "Antitrust",
+      "Policy"
+    ],
+    "published": "2026-09-23T12:00:00.000Z",
+    "summary": "The Justice Department issued the following statements regarding the U.S. District Court for the Western District of Michigan’s decision in People of the State of Michigan vs. BP, P.L.C., et al., which was an antitrust lawsuit brought by the state against energy companies. The J…"
+  },
+  {
+    "id": "c3aa078c",
+    "title": "Deputy Assistant Attorney General Daniel Glad Delivers Remarks at the 2026 Women’s White Collar Defense Association Conference",
+    "url": "https://www.justice.gov/opa/speech/deputy-assistant-attorney-general-daniel-glad-delivers-remarks-2026-womens-white-collar",
+    "source": "DOJ Antitrust Division Press Releases",
+    "sourceId": "doj-atr-press",
+    "category": "Court & Enforcement",
+    "tags": [
+      "Antitrust"
+    ],
+    "published": "2026-09-22T12:00:00.000Z",
+    "summary": "Remarks as Prepared for DeliveryIt is always good for me to be back in Chicago. This is home. I grew up here. I started my career here. I worked in city government and I prosecuted cases here. The Antitrust Division has an office here, just a few blocks away, where I got my star…"
+  },
+  {
     "id": "291cef65",
     "title": "New in DevTools - October 2026",
     "url": "https://developer.chrome.com/blog/new-in-devtools-october-2026?hl=en",
@@ -945,6 +1103,34 @@
     ],
     "published": "2026-09-22T07:00:00.000Z",
     "summary": "DevTools MCP server updates, Ad script tracking in the Ads section in Application, and Full soft navigation support in Performance."
+  },
+  {
+    "id": "627a1b7a",
+    "title": "Associate Attorney General Stanley E. Woodward Jr. Delivers Remarks at the 53rd Annual Conference on International Antitrust Law and Policy, and Antitrust Economics Workshop at Fordham Law School",
+    "url": "https://www.justice.gov/opa/speech/associate-attorney-general-stanley-e-woodward-jr-delivers-remarks-53rd-annual-conference",
+    "source": "DOJ Antitrust Division Press Releases",
+    "sourceId": "doj-atr-press",
+    "category": "Court & Enforcement",
+    "tags": [
+      "Antitrust",
+      "Policy"
+    ],
+    "published": "2026-09-17T12:00:00.000Z",
+    "summary": "Remarks as Prepared for Delivery, “Antitrust Federalism”Thank you, Maureen. I am grateful to Fordham Law School and the Competition Law Institute for the invitation to be here today."
+  },
+  {
+    "id": "afc8a01b",
+    "title": "Department of Justice Again Wins Substantial Relief Against Google",
+    "url": "https://www.justice.gov/opa/pr/department-justice-again-wins-substantial-relief-against-google",
+    "source": "DOJ Antitrust Division Press Releases",
+    "sourceId": "doj-atr-press",
+    "category": "Court & Enforcement",
+    "tags": [
+      "Antitrust",
+      "Policy"
+    ],
+    "published": "2026-09-16T12:00:00.000Z",
+    "summary": "The Justice Department’s Antitrust Division won substantial relief in its monopolization case against Google in advertising technology markets. In United States et al. v. Google LLC, the U.S. District Court for the Eastern District of Virginia ordered significant behavioral reli…"
   },
   {
     "id": "b27d25df",
@@ -996,6 +1182,21 @@
     ],
     "published": "2026-09-04T23:54:58.000Z",
     "summary": "Documents Filed on September 4, 2026 Competitive Impact Statement [Pinnacle Property Management Services, LLC] United States' Explanation of Procedures Under the Antitrust Procedures and Penalties Act [Pinnacle Property Management Services, LLC]&nbsp; Stipulation and Proposed Or…"
+  },
+  {
+    "id": "06123223",
+    "title": "Justice Department Reaches Proposed Consent Decree with Pinnacle, One of America’s Largest Landlords, to Resolve Information Sharing and Algorithmic Coordination Claims",
+    "url": "https://www.justice.gov/opa/pr/justice-department-reaches-proposed-consent-decree-pinnacle-one-americas-largest-landlords",
+    "source": "DOJ Antitrust Division Press Releases",
+    "sourceId": "doj-atr-press",
+    "category": "Court & Enforcement",
+    "tags": [
+      "Privacy",
+      "Antitrust",
+      "Policy"
+    ],
+    "published": "2026-09-04T12:00:00.000Z",
+    "summary": "The Justice Department’s Antitrust Division filed a proposed consent decree today to resolve the United States’ claims against Pinnacle Property Management Services LLC, as part of its ongoing enforcement action in the Middle District of North Carolina against algorithmic coordi…"
   },
   {
     "id": "7aa4da3e",
@@ -1058,6 +1259,20 @@
     "summary": "Today we’re announcing three unversioned changes to the Display & Video 360 API and Structured Data Files that will take effect in October 2026 and may impact your existing integrations. These changes will take place on the following dates and have been fully detailed on our Ann…"
   },
   {
+    "id": "7bbd87d7",
+    "title": "KKR Agrees to Pay Record $250M Penalty for Serial Violations of Federal Premerger Review Law",
+    "url": "https://www.justice.gov/opa/pr/kkr-agrees-pay-record-250m-penalty-serial-violations-federal-premerger-review-law",
+    "source": "DOJ Antitrust Division Press Releases",
+    "sourceId": "doj-atr-press",
+    "category": "Court & Enforcement",
+    "tags": [
+      "Antitrust",
+      "Policy"
+    ],
+    "published": "2026-08-26T12:00:00.000Z",
+    "summary": "The Justice Department filed a proposed settlement today requiring KKR & Co. GP LLC to pay a civil penalty of $250,000,000 to resolve allegations that KKR repeatedly flouted the premerger antitrust review process. The United States’ Complaint alleged KKR evaded antitrust scrutin…"
+  },
+  {
     "id": "5985256d",
     "title": "Google Ads API Developer Assistant v4.0.0",
     "url": "http://ads-developers.googleblog.com/2026/08/google-ads-api-developer-assistant-v400.html",
@@ -1106,6 +1321,19 @@
     "summary": "Today we are announcing the release of v25.1 of the Google Ads API. To use the new capabilities, you must upgrade your client libraries and client code. All the updated client libraries and code examples have been published. Come join us for a live walkthrough of this release in…"
   },
   {
+    "id": "f3ef145d",
+    "title": "Statement of the Department of Justice Antitrust Division on the Closing of Its Investigation of the Merger of Seismic Software Inc. and Highspot Inc.",
+    "url": "https://www.justice.gov/opa/pr/statement-department-justice-antitrust-division-closing-its-investigation-merger-seismic",
+    "source": "DOJ Antitrust Division Press Releases",
+    "sourceId": "doj-atr-press",
+    "category": "Court & Enforcement",
+    "tags": [
+      "Antitrust"
+    ],
+    "published": "2026-08-19T12:00:00.000Z",
+    "summary": "Associate Attorney General Stanley E. Woodward Jr. of the U.S. Department of Justice issued the following statement today in connection with the closing of the Antitrust Division’s investigation into the proposed merger between Seismic Software, Inc. (Seismic) and Highspot Inc.…"
+  },
+  {
     "id": "e7bdf714",
     "title": "Google Ads language targeting changes starting September 2026",
     "url": "http://ads-developers.googleblog.com/2026/08/google-ads-language-targeting-changes.html",
@@ -1144,6 +1372,32 @@
     ],
     "published": "2026-08-07T19:05:32.000Z",
     "summary": "Documents filed on August 7, 2026 Competitive Impact Statement United States&rsquo; Explanation of Procedures Under the Antitrust Procedures and Penalties Act Asset Preservation Stipulation and Order Proposed Final Judgment Complaint"
+  },
+  {
+    "id": "fae9a976",
+    "title": "Justice Department Partners with Tennessee Attorney General to Preserve Competition for Asphalt in Western Tennessee",
+    "url": "https://www.justice.gov/opa/pr/justice-department-partners-tennessee-attorney-general-preserve-competition-asphalt-western",
+    "source": "DOJ Antitrust Division Press Releases",
+    "sourceId": "doj-atr-press",
+    "category": "Court & Enforcement",
+    "tags": [
+      "Antitrust"
+    ],
+    "published": "2026-08-07T12:00:00.000Z",
+    "summary": "The Justice Department’s Antitrust Division, joined by the Attorney General of Tennessee, announced today that they will require CRH and its subsidiary APAC-Tennessee to divest two hot-mix asphalt plants as part of its acquisition of Standard Construction to address antitrust co…"
+  },
+  {
+    "id": "53f0cae4",
+    "title": "Justice Department Withdraws Business Review Letter Issued to Proxy Advisory Firm",
+    "url": "https://www.justice.gov/opa/pr/justice-department-withdraws-business-review-letter-issued-proxy-advisory-firm",
+    "source": "DOJ Antitrust Division Press Releases",
+    "sourceId": "doj-atr-press",
+    "category": "Court & Enforcement",
+    "tags": [
+      "Antitrust"
+    ],
+    "published": "2026-08-05T12:00:00.000Z",
+    "summary": "Today, the Justice Department’s Antitrust Division (“Antitrust Division”) is withdrawing a 1987 Business Review Letter (the “1987 BRL” or the “Letter”) issued to Institutional Shareholder Services (“ISS”). ISS is a foreign-owned proxy advisory firm that advises its clients on ho…"
   },
   {
     "id": "b59d9bc5",
