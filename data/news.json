@@ -1,5 +1,71 @@
 [
   {
+    "id": "cb5ff05c",
+    "title": "Magnite Buys Yospace To Bring Better Programmatic Ads To Live Sports",
+    "url": "https://www.adexchanger.com/tv/magnite-buys-yospace-to-bring-better-programmatic-ads-to-live-sports/",
+    "source": "AdExchanger",
+    "sourceId": "adexchanger",
+    "category": "Industry",
+    "tags": [
+      "CTV"
+    ],
+    "published": "2026-12-08T21:15:18.000Z",
+    "summary": "Sell-side ad platform Magnite announced on Tuesday it’s acquiring Yospace, a UK-based server-side ad insertion company. Magnite expects to close the deal in January. Yospace specializes in dynamic ad insertion technology for streaming TV environments, including live events, mean…"
+  },
+  {
+    "id": "16d71feb",
+    "title": "Syncing Audiences, With Dentsu X’s Chief Experience Officer Maggie Summers",
+    "url": "https://www.adexchanger.com/adexchanger-talks/syncing-audiences-with-dentsu-xs-chief-experience-officer-maggie-summers/",
+    "source": "AdExchanger",
+    "sourceId": "adexchanger",
+    "category": "Industry",
+    "tags": [
+      "Privacy"
+    ],
+    "published": "2026-12-08T16:58:50.000Z",
+    "summary": "Every time cookies sync, about 30% of the audience is lost. Agency teams face a similar loss when they translate a client’s vision to reality. The audiences envisioned by a strategy team can lose fidelity as they move to the planning team and then to the activation team. That’s…"
+  },
+  {
+    "id": "0a47a40c",
+    "title": "Inside Stagwell’s Evolving Owned Media Strategy As AI Reshapes Agency-Media Relations",
+    "url": "https://www.adexchanger.com/agencies/inside-stagwells-evolving-owned-media-strategy-as-ai-reshapes-agency-media-relations/",
+    "source": "AdExchanger",
+    "sourceId": "adexchanger",
+    "category": "Industry",
+    "tags": [
+      "AI"
+    ],
+    "published": "2026-12-08T16:02:55.000Z",
+    "summary": "Following two major publisher-side acquisitions in the past three months, it’s safe to say Stagwell is getting serious about its owned media strategy. The ad agency holding company acquired the B2B portfolio of publishing conglomerate Future PLC last Thursday for $74 million. An…"
+  },
+  {
+    "id": "2b4e1249",
+    "title": "Local Doesn’t Mean Small: Premion’s Jay Donovan on Winning Streaming TV in 2027",
+    "url": "https://www.adexchanger.com/inside-the-stack/premions-jay-donovan-on-winning-streaming-tv-in-2027/",
+    "source": "AdExchanger",
+    "sourceId": "adexchanger",
+    "category": "Industry",
+    "tags": [
+      "CTV",
+      "AI"
+    ],
+    "published": "2026-12-08T15:51:59.000Z",
+    "summary": "Premion’s VP of Digital Sales, Jay Donovan, on why 73% of advertisers are increasing streaming TV spend in 2027, why local targeting still depends on scale, and why AI optimization needs human strategy. If you hear “local TV” and picture small budgets, Premion’s Jay Donovan has…"
+  },
+  {
+    "id": "9c0942b2",
+    "title": "AWS and Azure Face Scrutiny as EU Extends DMA Oversight to Cloud Markets",
+    "url": "https://techpolicy.press/aws-and-azure-face-scrutiny-as-eu-extends-dma-oversight-to-cloud-markets",
+    "source": "Tech Policy Press",
+    "sourceId": "techpolicypress",
+    "category": "Regulation",
+    "tags": [
+      "Privacy"
+    ],
+    "published": "2026-12-08T13:57:00.000Z",
+    "summary": ""
+  },
+  {
     "id": "e9f6098f",
     "title": "Don’t Get Used To An Ad-Free Gemini; Only The Nobody Survive",
     "url": "https://www.adexchanger.com/daily-news-roundup/tuesday-08122026/",
@@ -212,19 +278,6 @@
     "summary": "Visual generative models produce realistic images but often struggle with precise spatial and quantitative reasoning. Executable code offers complementary structural control but remains less suited to rendering photorealistic details. We investigate the potential and limitations…"
   },
   {
-    "id": "5e30fd1b",
-    "title": "AI Models Don’t Care About Your Brand, Your Views Or Your Production Budget",
-    "url": "https://www.adexchanger.com/streamlined/ai-models-dont-care-about-your-brand-your-views-or-your-production-budget/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-12-04T06:00:09.000Z",
-    "summary": "When someone asks Gemini about the Audi Q7, one of the videos it sometimes recommends is a more than 2-year-old clip with 12,000 views from a Tanzanian content farm. Really. And it’s not a glitch, according to Ben Jones, CEO and co-founder of Sundogs, a startup that scores video…"
-  },
-  {
     "id": "278b89b1",
     "title": "NeuroLoom: Modeling Cortical Microcircuits with Spiking Neural Networks",
     "url": "https://arxiv.org/abs/2612.06896v1",
@@ -249,20 +302,6 @@
     "summary": "A multi-agent assistant must repeatedly decide which agent acts next. Continuous reasoning (ReAct) makes this decision with an LLM at every step, which is flexible but costly; upfront planning makes it once, which is cheap but commits to a plan before the runtime is observed. We…"
   },
   {
-    "id": "f9d42099",
-    "title": "Stagwell Buys Future’s B2B Biz; AI Brings New Challenges To Attribution",
-    "url": "https://www.adexchanger.com/daily-news-roundup/friday-04122026/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [
-      "Measurement",
-      "AI"
-    ],
-    "published": "2026-12-04T05:03:09.000Z",
-    "summary": "Stagwell's latest B2B acquisition; the impact of AI discovery on attribution; and brands are advertising on TV earlier in the marketing trajectory. The post Stagwell Buys Future’s B2B Biz; AI Brings New Challenges To Attribution appeared first on AdExchanger."
-  },
-  {
     "id": "37111690",
     "title": "SpecMotion: Toward Open-Ended Robot Motion Control",
     "url": "https://arxiv.org/abs/2612.06860v1",
@@ -272,30 +311,6 @@
     "tags": [],
     "published": "2026-12-04T04:42:36.000Z",
     "summary": "Open-ended applications involve tasks and scenarios that cannot be exhaustively specified in advance. Robots must therefore autonomously formulate and jointly execute new motion requirements. Existing vision-language-action (VLA) and world-action models (WAMs) struggle to genera…"
-  },
-  {
-    "id": "257913f9",
-    "title": "Zeta Global’s Shopping Spree Continues With Tealium",
-    "url": "https://www.adexchanger.com/platforms/zeta-globals-shopping-spree-continues-with-tealium/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [],
-    "published": "2026-12-03T19:51:07.000Z",
-    "summary": "Zeta Global, a cloud marketing technology and data company, has acquired Tealium, the companies announced Wednesday. Tealium was an early ad tech startup that began as one of many tag manager platforms before pivoting into the CDP category once customer data platforms became a t…"
-  },
-  {
-    "id": "ae02b159",
-    "title": "Is Replacing Banner Ads With Social Experiences The Future Of Publishing? Genuin Thinks So",
-    "url": "https://www.adexchanger.com/publishers/is-replacing-banner-ads-with-social-experiences-the-future-of-publishing-genuin-thinks-so/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-12-03T15:50:34.000Z",
-    "summary": "Referral traffic to websites is dwindling as AI search takes hold. So publishers are looking for new ways to keep the audiences that still do come to their properties engaged. Genuin is one of the emerging startups helping publishers boost their engagement in the AI era. It does…"
   },
   {
     "id": "91370332",
@@ -878,20 +893,6 @@
     "summary": "Starting December 4, 2026, image extraction (GENERATE_IMAGE_EXTRACTION) will be enabled by default (OPTED_IN) for newly created Performance Max campaigns across Google Ads interfaces, including the the Google Ads API, Google Ads UI, and Google Ads Editor. Crucially, this new cam…"
   },
   {
-    "id": "b1497ba0",
-    "title": "Deputy Assistant Attorney General Stephanie A. Greco Delivers Remarks at the 2026 Antitrust Tech Summit",
-    "url": "https://www.justice.gov/opa/speech/deputy-assistant-attorney-general-stephanie-greco-delivers-remarks-2026-antitrust-tech",
-    "source": "DOJ Antitrust Division Press Releases",
-    "sourceId": "doj-atr-press",
-    "category": "Court & Enforcement",
-    "tags": [
-      "Antitrust",
-      "Policy"
-    ],
-    "published": "2026-10-15T12:00:00.000Z",
-    "summary": "Remarks as Prepared for Delivery, “Will We See You in Court? Antitrust Enforcement in the Trump Administration”Thank you. It is a pleasure to be in the Bay Area today — the heart of so much of the innovation that has made America the leader in technological innovation. The Bay A…"
-  },
-  {
     "id": "c82d87ed",
     "title": "Announcing v26 of the Google Ads API",
     "url": "http://ads-developers.googleblog.com/2026/10/announcing-v26-of-google-ads-api.html",
@@ -1079,19 +1080,6 @@
     "summary": "The Justice Department issued the following statements regarding the U.S. District Court for the Western District of Michigan’s decision in People of the State of Michigan vs. BP, P.L.C., et al., which was an antitrust lawsuit brought by the state against energy companies. The J…"
   },
   {
-    "id": "c3aa078c",
-    "title": "Deputy Assistant Attorney General Daniel Glad Delivers Remarks at the 2026 Women’s White Collar Defense Association Conference",
-    "url": "https://www.justice.gov/opa/speech/deputy-assistant-attorney-general-daniel-glad-delivers-remarks-2026-womens-white-collar",
-    "source": "DOJ Antitrust Division Press Releases",
-    "sourceId": "doj-atr-press",
-    "category": "Court & Enforcement",
-    "tags": [
-      "Antitrust"
-    ],
-    "published": "2026-09-22T12:00:00.000Z",
-    "summary": "Remarks as Prepared for DeliveryIt is always good for me to be back in Chicago. This is home. I grew up here. I started my career here. I worked in city government and I prosecuted cases here. The Antitrust Division has an office here, just a few blocks away, where I got my star…"
-  },
-  {
     "id": "291cef65",
     "title": "New in DevTools - October 2026",
     "url": "https://developer.chrome.com/blog/new-in-devtools-october-2026?hl=en",
@@ -1103,20 +1091,6 @@
     ],
     "published": "2026-09-22T07:00:00.000Z",
     "summary": "DevTools MCP server updates, Ad script tracking in the Ads section in Application, and Full soft navigation support in Performance."
-  },
-  {
-    "id": "627a1b7a",
-    "title": "Associate Attorney General Stanley E. Woodward Jr. Delivers Remarks at the 53rd Annual Conference on International Antitrust Law and Policy, and Antitrust Economics Workshop at Fordham Law School",
-    "url": "https://www.justice.gov/opa/speech/associate-attorney-general-stanley-e-woodward-jr-delivers-remarks-53rd-annual-conference",
-    "source": "DOJ Antitrust Division Press Releases",
-    "sourceId": "doj-atr-press",
-    "category": "Court & Enforcement",
-    "tags": [
-      "Antitrust",
-      "Policy"
-    ],
-    "published": "2026-09-17T12:00:00.000Z",
-    "summary": "Remarks as Prepared for Delivery, “Antitrust Federalism”Thank you, Maureen. I am grateful to Fordham Law School and the Competition Law Institute for the invitation to be here today."
   },
   {
     "id": "afc8a01b",
@@ -1470,6 +1444,33 @@
     "tags": [],
     "published": "2026-07-27T15:59:03.183Z",
     "summary": "As part of improving security for Google Ads accounts, the Google Ads API will start requiring passkeys for Google Ads API users. This is part of a broader change in Google Ads that requires passkeys to authorize sensitive actions in your Google Ads account. These important secu…"
+  },
+  {
+    "id": "663e7075",
+    "title": "Justice Department Resumes Targeted HSR Merger Review Process",
+    "url": "https://www.justice.gov/opa/pr/justice-department-resumes-targeted-hsr-merger-review-process",
+    "source": "DOJ Antitrust Division Press Releases",
+    "sourceId": "doj-atr-press",
+    "category": "Court & Enforcement",
+    "tags": [
+      "Antitrust"
+    ],
+    "published": "2026-07-23T12:00:00.000Z",
+    "summary": "The Justice Department’s Antitrust Division announced today that it has returned to implementing targeted Second Request investigations to expedite merger review. The Division is also publishing a model timing agreement in connection with this release."
+  },
+  {
+    "id": "165f2f57",
+    "title": "Justice Department Reaches Proposed Settlement with Willow Bridge, One of America’s Largest Landlords, to Resolve Information Sharing and Algorithmic Coordination Claims",
+    "url": "https://www.justice.gov/opa/pr/justice-department-reaches-proposed-settlement-willow-bridge-one-americas-largest-landlords",
+    "source": "DOJ Antitrust Division Press Releases",
+    "sourceId": "doj-atr-press",
+    "category": "Court & Enforcement",
+    "tags": [
+      "Antitrust",
+      "Policy"
+    ],
+    "published": "2026-07-06T12:00:00.000Z",
+    "summary": "The Justice Department’s Antitrust Division filed a proposed settlement today to resolve the United States’ claims against Willow Bridge Property Company LLC, as part of its ongoing enforcement action in the Middle District of North Carolina against algorithmic coordination, the…"
   },
   {
     "id": "57eaf726",
