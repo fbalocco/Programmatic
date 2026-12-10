@@ -1,5 +1,82 @@
 [
   {
+    "id": "a7c2de62",
+    "title": "Beyond Traffic: How Publishers Can Grow Audience Value in 2027",
+    "url": "https://www.indexexchange.com/2026/12/10/beyond-traffic-how-publishers-can-grow-audience-value-2027/",
+    "source": "Index Exchange Blog",
+    "sourceId": "indexexchange",
+    "category": "Industry",
+    "tags": [],
+    "published": "2026-12-10T16:03:54.000Z",
+    "summary": "As organic search traffic declines, learn how publishers can plan for a successful 2027, from first-party data strategies to sell-side decisioning."
+  },
+  {
+    "id": "46223dd1",
+    "title": "Profound Wants Software Companies To Market To Coding Agents, Not Just Humans",
+    "url": "https://www.adexchanger.com/ai/profound-wants-software-companies-to-market-to-coding-agents-not-just-humans/",
+    "source": "AdExchanger",
+    "sourceId": "adexchanger",
+    "category": "Industry",
+    "tags": [],
+    "published": "2026-12-10T14:00:16.000Z",
+    "summary": "Coding agents are autonomously selecting software tools. Vendors need to understand why agents are – or aren’t – selecting their products. The post Profound Wants Software Companies To Market To Coding Agents, Not Just Humans appeared first on AdExchanger."
+  },
+  {
+    "id": "d0424596",
+    "title": "Why The Old Rules Of Media Optimization No Longer Work",
+    "url": "https://www.adexchanger.com/content-studio/why-the-old-rules-of-media-optimization-no-longer-work/",
+    "source": "AdExchanger",
+    "sourceId": "adexchanger",
+    "category": "Industry",
+    "tags": [],
+    "published": "2026-12-10T13:00:49.000Z",
+    "summary": "Performance marketers have traditionally relied on a familiar approach for allocating media spend: Calculate your returns on each channel, then move money from the low-return channels to those with the highest returns. But what happens if the channels with the strongest metrics…"
+  },
+  {
+    "id": "3e8d0c61",
+    "title": "2027 Will Be Full Of Curveballs",
+    "url": "https://www.adexchanger.com/the-big-story/2027-will-be-full-of-curveballs/",
+    "source": "AdExchanger",
+    "sourceId": "adexchanger",
+    "category": "Industry",
+    "tags": [],
+    "published": "2026-12-10T10:00:28.000Z",
+    "summary": "Ad revenue could grow 8.5% next year. Or brands will spend time fending off cyberattacks, El Niño, digital blackouts and supply chain breakdowns. Welcome to the age of “radical uncertainty.” Plus: Stagwell buyers B2B publications as it plots a future where agencies not only buy…"
+  },
+  {
+    "id": "8d3f986f",
+    "title": "The Growth-Driving Man Gets Beat By The Machine; OpenAI’s Incentives For Bigger Ad Budgets",
+    "url": "https://www.adexchanger.com/daily-news-roundup/thursday-10122026/",
+    "source": "AdExchanger",
+    "sourceId": "adexchanger",
+    "category": "Industry",
+    "tags": [],
+    "published": "2026-12-10T05:03:04.000Z",
+    "summary": "Anthropic has a blog post touting Claude Code’s proficiency as a growth marketer. And: OpenAI wants brands to buy ChatGPT ads for the holidays. The post The Growth-Driving Man Gets Beat By The Machine; OpenAI’s Incentives For Bigger Ad Budgets appeared first on AdExchanger."
+  },
+  {
+    "id": "961a5d00",
+    "title": "Watch every session from the Digiday Programmatic Marketing Summit, December 2026",
+    "url": "https://digiday.com/media-buying/watch-every-session-from-the-digiday-programmatic-marketing-summit-december-2026/",
+    "source": "Digiday",
+    "sourceId": "digiday",
+    "category": "Industry",
+    "tags": [],
+    "published": "2026-12-10T05:01:00.000Z",
+    "summary": "Agency executives detailed how they are pulling back control from demand-side platforms, what their agentic ad buying tests have actually shown and how they are writing programmatic roles for the agentic era."
+  },
+  {
+    "id": "bb8bcaad",
+    "title": "Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider Study of Code Mode",
+    "url": "https://arxiv.org/abs/2612.15434v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [],
+    "published": "2026-12-09T18:33:26.000Z",
+    "summary": "Agent benchmarks now report dollars beside accuracy, but cost is usually estimated from token counts and one provider's price list, on one task suite, in one run and one execution order. We compared code mode (programmatic tool calling) against native tool calling across six mod…"
+  },
+  {
     "id": "695d3f44",
     "title": "What agencies should look for when buying AVOD streaming",
     "url": "https://digiday.com/sponsored/what-agencies-should-look-for-when-buying-avod-streaming/",
@@ -40,6 +117,19 @@
     ],
     "published": "2026-12-09T13:00:40.000Z",
     "summary": "As retail and commerce media take on a bigger role in advertisers’ media plans, it’s time to prove incremental business value. That was a central theme at the inaugural Retail + Commerce Media upfront in September – and it starts with standardization. As explored in a previous A…"
+  },
+  {
+    "id": "5761750e",
+    "title": "A Human in the Loop LLM Expert Pipeline for Formulating Operations Research Problems",
+    "url": "https://arxiv.org/abs/2612.14832v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [
+      "AI"
+    ],
+    "published": "2026-12-09T11:48:46.000Z",
+    "summary": "Large Language Models (LLMs) can now automate part of the formulation of Operations Research problems, but a structural limitation remains: a plausible, executable output does not guarantee that the mathematical model represents the original problem. We design and evaluate a hyb…"
   },
   {
     "id": "cb433a3c",
@@ -106,30 +196,15 @@
     "summary": "Something New Under The Sun Bad news for advertisers with Privacy Sandbox PTSD: Google is experimenting with changes to its ad platform again. This time, it’s “reinventing the advertising experience” within Google Search, Nick Fox, Google’s SVP of knowledge and information, tell…"
   },
   {
-    "id": "cb5ff05c",
-    "title": "Magnite Buys Yospace To Bring Better Programmatic Ads To Live Sports",
-    "url": "https://www.adexchanger.com/tv/magnite-buys-yospace-to-bring-better-programmatic-ads-to-live-sports/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [
-      "CTV"
-    ],
-    "published": "2026-12-08T21:15:18.000Z",
-    "summary": "Sell-side ad platform Magnite announced on Tuesday it’s acquiring Yospace, a UK-based server-side ad insertion company. Magnite expects to close the deal in January. Yospace specializes in dynamic ad insertion technology for streaming TV environments, including live events, mean…"
-  },
-  {
-    "id": "16d71feb",
-    "title": "Syncing Audiences, With Dentsu X’s Chief Experience Officer Maggie Summers",
-    "url": "https://www.adexchanger.com/adexchanger-talks/syncing-audiences-with-dentsu-xs-chief-experience-officer-maggie-summers/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [
-      "Privacy"
-    ],
-    "published": "2026-12-08T16:58:50.000Z",
-    "summary": "Every time cookies sync, about 30% of the audience is lost. Agency teams face a similar loss when they translate a client’s vision to reality. The audiences envisioned by a strategy team can lose fidelity as they move to the planning team and then to the activation team. That’s…"
+    "id": "f08bfc53",
+    "title": "SpireNet: Search-Free Reinforcement Learning across Six Characters in Slay the Spire 2",
+    "url": "https://arxiv.org/abs/2612.14299v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [],
+    "published": "2026-12-09T04:18:39.000Z",
+    "summary": "A deck-building agent selects cards long before it knows which enemies and rewards it will encounter. We describe SpireNet, a family of six character-specific policies trained by asynchronous reinforcement learning and deployed greedily in the original game engine. On build 0.11…"
   },
   {
     "id": "3b092873",
@@ -141,33 +216,6 @@
     "tags": [],
     "published": "2026-12-08T16:33:14.000Z",
     "summary": "Pretrained vision-language-action (VLA) policies often fail to recover once compounding errors push them into out-of-distribution states. DAgger addresses this distribution shift through expert interventions, but online human takeover is hard to scale. Replacing humans with agen…"
-  },
-  {
-    "id": "0a47a40c",
-    "title": "Inside Stagwell’s Evolving Owned Media Strategy As AI Reshapes Agency-Media Relations",
-    "url": "https://www.adexchanger.com/agencies/inside-stagwells-evolving-owned-media-strategy-as-ai-reshapes-agency-media-relations/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-12-08T16:02:55.000Z",
-    "summary": "Following two major publisher-side acquisitions in the past three months, it’s safe to say Stagwell is getting serious about its owned media strategy. The ad agency holding company acquired the B2B portfolio of publishing conglomerate Future PLC last Thursday for $74 million. An…"
-  },
-  {
-    "id": "2b4e1249",
-    "title": "Local Doesn’t Mean Small: Premion’s Jay Donovan on Winning Streaming TV in 2027",
-    "url": "https://www.adexchanger.com/inside-the-stack/premions-jay-donovan-on-winning-streaming-tv-in-2027/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [
-      "CTV",
-      "AI"
-    ],
-    "published": "2026-12-08T15:51:59.000Z",
-    "summary": "Premion’s VP of Digital Sales, Jay Donovan, on why 73% of advertisers are increasing streaming TV spend in 2027, why local targeting still depends on scale, and why AI optimization needs human strategy. If you hear “local TV” and picture small budgets, Premion’s Jay Donovan has…"
   },
   {
     "id": "9c0942b2",
@@ -248,32 +296,6 @@
     "summary": "Science often advances when theory and measurement disagree. That theory, as a mathematical model or a computer simulation, has historically been written by hand. Machine learning can now fit data automatically, but the result is often a black box that predicts without providing…"
   },
   {
-    "id": "a6a5c81e",
-    "title": "Advertisers undervalued creator media by $50B in 2026: Comscore",
-    "url": "https://www.marketingdive.com/news/advertisers-undervalued-creator-media-by-50b-in-2026-comscore/876519/",
-    "source": "Marketing Dive",
-    "sourceId": "marketingdive",
-    "category": "Industry",
-    "tags": [
-      "Measurement"
-    ],
-    "published": "2026-12-07T14:30:00.000Z",
-    "summary": "An analysis from the measurement platform underscores the value creators offer over traditional advertising around loyalty, attention and exposure."
-  },
-  {
-    "id": "9ae66262",
-    "title": "‘Performance CTV is bullshit’: Overheard at the Digiday Programmatic Marketing Summit",
-    "url": "https://digiday.com/media-buying/performance-ctv-is-bullshit-overheard-at-the-digiday-programmatic-marketing-summit/",
-    "source": "Digiday",
-    "sourceId": "digiday",
-    "category": "Industry",
-    "tags": [
-      "CTV"
-    ],
-    "published": "2026-12-07T05:01:00.000Z",
-    "summary": "Return on ad spend has been great for platforms like Google and Facebook, but it’s become a problem for programmatic marketers."
-  },
-  {
     "id": "00e627d5",
     "title": "Programmatic Inference: Compiling Language-Model Requests into Self-Verifying Programs",
     "url": "https://arxiv.org/abs/2612.08326v1",
@@ -296,9 +318,9 @@
     "summary": "Reinforcement learning (RL) is widely used to train coding and terminal agents. In science, however, published RL work mostly trains on single-turn questions, or trains agents on one task domain and tests them on that domain alone. Whether gains from agentic RL on research tasks…"
   },
   {
-    "id": "1c37b264",
+    "id": "1f37b71d",
     "title": "Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its Stability Limits",
-    "url": "https://arxiv.org/abs/2612.07676v1",
+    "url": "https://arxiv.org/abs/2612.07676v2",
     "source": "arXiv (ad auctions / RTB / programmatic)",
     "sourceId": "arxiv-ad-auctions",
     "category": "Research",
@@ -529,19 +551,6 @@
     "summary": "Language-guided mobile navigation benefits from world models that forecast future egocentric views before acting. However, mode collapse and weak cross-domain generalization persist in navigation video world models built on pixel or latent representations. Rethinking world model…"
   },
   {
-    "id": "94c89f75",
-    "title": "FrontierCowork: Benchmarking LLM Agents at the Frontier of Real-World Professional Work",
-    "url": "https://arxiv.org/abs/2611.41685v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-11-30T17:26:47.000Z",
-    "summary": "LLM agents are increasingly asked to carry out professional work rather than answer questions about it. Real assignments often require agents to continue existing work under evolving requirements and coordinate information across heterogeneous resources. Existing benchmarks capt…"
-  },
-  {
     "id": "bf43b91d",
     "title": "The Live Streaming Opportunity: Insights From SBS",
     "url": "https://www.indexexchange.com/2026/11/30/live-streaming-opportunity-insights-sbs/",
@@ -553,28 +562,6 @@
     ],
     "published": "2026-11-30T16:20:42.000Z",
     "summary": "SBS’s Lee Fifoot joins Index Exchange to share lessons from streaming the 2026 FIFA World Cup, from live concurrency to programmatic PMPs."
-  },
-  {
-    "id": "5ea0cd1c",
-    "title": "Programmatic Multimodal Memory: Learning to Read Long Videos with Code",
-    "url": "https://arxiv.org/abs/2611.41408v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [],
-    "published": "2026-11-30T15:32:38.000Z",
-    "summary": "Answering questions about hours- or days-long videos requires finding a few seconds of evidence in recordings far longer than any model can read at once. Most memory systems decide what matters at write time. Before any question arrives, they consolidate the video into compresse…"
-  },
-  {
-    "id": "d6368383",
-    "title": "AVCodeEdit: Benchmarking Coding Agents on Audio-Video Editing",
-    "url": "https://arxiv.org/abs/2611.41298v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [],
-    "published": "2026-11-30T14:38:36.000Z",
-    "summary": "Code-based audio-video editing offers precise control over visual and audio content, enabling flexible modifications across extended timelines. Advances in multimodal agents have made such editing increasingly practical, requiring the integration of multimodal understanding, ins…"
   },
   {
     "id": "9ccc1700",
@@ -714,19 +701,6 @@
     ],
     "published": "2026-11-17T12:00:00.000Z",
     "summary": "Background information Date of final decision: 13/11/2026 National case Controller: MTCH Technology Services Limited (“MTCH”) Legal References: Article 15 (Right to access by the data subject) Decision: Administrative fine, Compliance order Key words: GDPR enforcement, Technolog…"
-  },
-  {
-    "id": "0877f60f",
-    "title": "Digital Competition and Data Security Are Critical Complements, Not Rivals",
-    "url": "https://techpolicy.press/digital-competition-and-data-security-are-critical-complements-not-rivals",
-    "source": "Tech Policy Press",
-    "sourceId": "techpolicypress",
-    "category": "Regulation",
-    "tags": [
-      "Antitrust"
-    ],
-    "published": "2026-11-16T17:30:55.000Z",
-    "summary": ""
   },
   {
     "id": "ae894c85",
@@ -1392,19 +1366,6 @@
     ],
     "published": "2026-08-14T02:42:05.501Z",
     "summary": "We're making changes to language targeting for Search, AI Max for Search, and Performance Max campaigns in Google Ads, simplifying campaign management while maintaining a high-quality ad experience. Effective late September 2026: For Search and AI Max for Search campaigns, the c…"
-  },
-  {
-    "id": "86edbdc5",
-    "title": "Innovators Unscripted With NBCUniversal",
-    "url": "https://www.indexexchange.com/2026/08/11/innovators-unscripted-with-nbcuniversal/",
-    "source": "Index Exchange Blog",
-    "sourceId": "indexexchange",
-    "category": "Industry",
-    "tags": [
-      "CTV"
-    ],
-    "published": "2026-08-11T13:32:00.000Z",
-    "summary": "NBCUniversal's Kristina Shepard explains how live sports advertising and programmatic streaming TV are proving performance at scale."
   },
   {
     "id": "e12a564e",

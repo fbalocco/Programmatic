@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-10T02:55:12.539Z",
+  "generatedAt": "2026-12-10T17:59:13.929Z",
   "feedCount": 17,
-  "itemCount": 204,
+  "itemCount": 202,
   "errors": [
     {
       "id": "ftc-press",
@@ -44,7 +44,7 @@
       "name": "Marketing Dive",
       "category": "Industry",
       "fetched": 10,
-      "kept": 1,
+      "kept": 0,
       "error": null
     },
     {
@@ -91,8 +91,8 @@
       "id": "techpolicypress",
       "name": "Tech Policy Press",
       "category": "Regulation",
-      "fetched": 4235,
-      "kept": 5,
+      "fetched": 4239,
+      "kept": 4,
       "error": null
     },
     {
