@@ -1,5 +1,60 @@
 [
   {
+    "id": "695d3f44",
+    "title": "What agencies should look for when buying AVOD streaming",
+    "url": "https://digiday.com/sponsored/what-agencies-should-look-for-when-buying-avod-streaming/",
+    "source": "Digiday",
+    "sourceId": "digiday",
+    "category": "Industry",
+    "tags": [
+      "Measurement",
+      "CTV"
+    ],
+    "published": "2026-12-09T18:24:55.000Z",
+    "summary": "Cierra Prince, vp of ads measurement, Tubi Sometime during every agency’s next quarterly business review, a client will ask what the streaming budget actually delivered. Not the reach, not the impressions, but what it actually did for the business. The DSP report will say one th…"
+  },
+  {
+    "id": "b6774d55",
+    "title": "How Monique Priestley Won An Unlikely Vermont State Senate Race As A Privacy Lawmaker",
+    "url": "https://www.adexchanger.com/privacy/how-monique-priestley-won-an-unlikely-vermont-state-senate-race-as-a-privacy-lawmaker/",
+    "source": "AdExchanger",
+    "sourceId": "adexchanger",
+    "category": "Industry",
+    "tags": [
+      "Privacy",
+      "Measurement",
+      "Policy"
+    ],
+    "published": "2026-12-09T15:45:18.000Z",
+    "summary": "The LinkedIn ad tech scene may be the butt of many a joke. But it has proven real-world attribution. At least for Monique Priestley, a legislator in the Vermont statehouse for the past four years who, last month, won a state senate race. Priestley is among a growing cohort of st…"
+  },
+  {
+    "id": "dd05a08c",
+    "title": "Is Your Measurement Model Undervaluing Commerce Media?",
+    "url": "https://www.adexchanger.com/content-studio/is-your-measurement-model-undervaluing-commerce-media/",
+    "source": "AdExchanger",
+    "sourceId": "adexchanger",
+    "category": "Industry",
+    "tags": [
+      "Measurement"
+    ],
+    "published": "2026-12-09T13:00:40.000Z",
+    "summary": "As retail and commerce media take on a bigger role in advertisers’ media plans, it’s time to prove incremental business value. That was a central theme at the inaugural Retail + Commerce Media upfront in September – and it starts with standardization. As explored in a previous A…"
+  },
+  {
+    "id": "cb433a3c",
+    "title": "EU’s Six-Week DSA Review Risks Becoming a Box-Ticking Exercise",
+    "url": "https://techpolicy.press/eus-sixweek-dsa-review-risks-becoming-a-boxticking-exercise",
+    "source": "Tech Policy Press",
+    "sourceId": "techpolicypress",
+    "category": "Regulation",
+    "tags": [
+      "Privacy"
+    ],
+    "published": "2026-12-09T11:44:43.000Z",
+    "summary": ""
+  },
+  {
     "id": "1910a76d",
     "title": "AI Startup Bigged Thinks Brands Need Better Creative On Meta",
     "url": "https://www.adexchanger.com/ai/ai-startup-bigged-thinks-brands-need-better-creative-on-meta/",
@@ -128,19 +183,6 @@
     "summary": ""
   },
   {
-    "id": "e9f6098f",
-    "title": "Don’t Get Used To An Ad-Free Gemini; Only The Nobody Survive",
-    "url": "https://www.adexchanger.com/daily-news-roundup/tuesday-08122026/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-12-08T05:03:46.000Z",
-    "summary": "Google's plans to bring ads to Gemini; search engine Brave sues Google for damages; and Nielsen has a new, AI-focused structure. The post Don’t Get Used To An Ad-Free Gemini; Only The Nobody Survive appeared first on AdExchanger."
-  },
-  {
     "id": "4c4559a5",
     "title": "Ad Tech Briefing: How Amazon and Google will rewrite the rules of ad impression counting in 2027",
     "url": "https://digiday.com/media-buying/ad-tech-briefing-how-amazon-and-google-will-rewrite-the-rules-of-ad-impression-counting-in-2027/",
@@ -192,22 +234,9 @@
     "summary": "Generating high-quality 3D assets with explicit part structure from a single image remains challenging. Existing part-aware generation and decomposition methods often require subsequent completion to recover hidden part geometry or exhibit limited generalization across diverse o…"
   },
   {
-    "id": "345b22d1",
-    "title": "How Bentley Motors Redefined What A Luxury Audience Could Be",
-    "url": "https://www.adexchanger.com/marketers/how-bentley-motors-redefined-what-a-luxury-consumer-could-be/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [
-      "Measurement"
-    ],
-    "published": "2026-12-07T15:48:58.000Z",
-    "summary": "Building brand awareness and a community of fans can be just as important as driving conversions. Bentley Motors is striving to do just that. The post How Bentley Motors Redefined What A Luxury Audience Could Be appeared first on AdExchanger."
-  },
-  {
-    "id": "51f3214c",
+    "id": "54f32605",
     "title": "Programmatic Discovery of Physical Dynamics",
-    "url": "https://arxiv.org/abs/2612.11280v1",
+    "url": "https://arxiv.org/abs/2612.11280v2",
     "source": "arXiv (ad auctions / RTB / programmatic)",
     "sourceId": "arxiv-ad-auctions",
     "category": "Research",
