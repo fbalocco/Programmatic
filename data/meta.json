@@ -1,8 +1,14 @@
 {
-  "generatedAt": "2026-12-12T17:59:31.556Z",
+  "generatedAt": "2026-12-13T07:30:13.442Z",
   "feedCount": 17,
-  "itemCount": 203,
+  "itemCount": 192,
   "errors": [
+    {
+      "id": "adexchanger",
+      "name": "AdExchanger",
+      "url": "https://adexchanger.com/feed/",
+      "error": "HTTP 404 Not Found — <!doctype html> <html lang=\"en-US\"> <head> <meta charset=\"UTF-8\" /> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" /> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\" /> <script src=\"https://w"
+    },
     {
       "id": "ftc-press",
       "name": "U.S. FTC Press Releases",
@@ -27,9 +33,9 @@
       "id": "adexchanger",
       "name": "AdExchanger",
       "category": "Industry",
-      "fetched": 10,
-      "kept": 10,
-      "error": null
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTP 404 Not Found — <!doctype html> <html lang=\"en-US\"> <head> <meta charset=\"UTF-8\" /> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" /> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\" /> <script src=\"https://w"
     },
     {
       "id": "digiday",
@@ -132,7 +138,7 @@
       "name": "DOJ Antitrust Division Press Releases",
       "category": "Court & Enforcement",
       "fetched": 25,
-      "kept": 18,
+      "kept": 17,
       "error": null
     },
     {
