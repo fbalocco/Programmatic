@@ -1,5 +1,54 @@
 [
   {
+    "id": "4a32b9ca",
+    "title": "Why AI Startup Veylan Sees Marketing Tech Becoming The New Enterprise Harness (Whatever That Means)",
+    "url": "https://www.adexchanger.com/ai/why-ai-startup-veylan-sees-marketing-tech-becoming-the-new-enterprise-harness-whatever-that-means/",
+    "source": "AdExchanger",
+    "sourceId": "adexchanger",
+    "category": "Industry",
+    "tags": [
+      "AI"
+    ],
+    "published": "2026-12-11T19:06:10.000Z",
+    "summary": "When personal computers became a de facto part of people’s work lives, the metaphors of adoption were all about modern workaday experiences. You have a “desktop,” you do your work in an “office” and you check a “mail inbox.” But the agentic future, with its emphasis on intellige…"
+  },
+  {
+    "id": "071a5e96",
+    "title": "Idomoo And Samsung Aim To Make Pricey Video Ad Production A Thing Of The Past",
+    "url": "https://www.adexchanger.com/ai/idomoo-and-samsung-want-to-make-pricey-video-ad-production-a-thing-of-the-past/",
+    "source": "AdExchanger",
+    "sourceId": "adexchanger",
+    "category": "Industry",
+    "tags": [
+      "CTV",
+      "AI"
+    ],
+    "published": "2026-12-11T05:35:45.000Z",
+    "summary": "If you have a social feed, you’ve probably been noticing more AI-generated posts and video ads. Maybe you’ve even seen AI-generated streaming TV spots or placements on digital out-of-home (DOOH) screens. The reason why is that advertisers now have a multitude of cheap and easy A…"
+  },
+  {
+    "id": "51fa6949",
+    "title": "Comic: Agentic Shopping",
+    "url": "https://www.adexchanger.com/comic-strip/comic-agentic-shopping/",
+    "source": "AdExchanger",
+    "sourceId": "adexchanger",
+    "category": "Industry",
+    "tags": [],
+    "published": "2026-12-11T05:15:15.000Z",
+    "summary": "Enjoy this weekly comic strip from AdExchanger.com that highlights the digital advertising ecosystem … The post Comic: Agentic Shopping appeared first on AdExchanger."
+  },
+  {
+    "id": "92493fc7",
+    "title": "Creator Marketing’s $50 Billion Blind Spot; Food And Beverage Brands Are Cookin’ Up Agentic Offerings",
+    "url": "https://www.adexchanger.com/daily-news-roundup/friday-11122026/",
+    "source": "AdExchanger",
+    "sourceId": "adexchanger",
+    "category": "Industry",
+    "tags": [],
+    "published": "2026-12-11T05:03:39.000Z",
+    "summary": "Why creator marketing is undervalued; CPG brands lean into agentic commerce; and Google is bringing UCP-powered checkout to YouTube ads. The post Creator Marketing’s $50 Billion Blind Spot; Food And Beverage Brands Are Cookin’ Up Agentic Offerings appeared first on AdExchanger."
+  },
+  {
     "id": "580ab604",
     "title": "‘The stuff works’: WPP’s CTO says agentic buying is now a commercial problem, not a tech one",
     "url": "https://digiday.com/media-buying/the-stuff-works-wpps-cto-says-agentic-buying-is-now-a-commercial-problem-not-a-tech-one/",
@@ -63,6 +112,17 @@
     "summary": "As organic search traffic declines, learn how publishers can plan for a successful 2027, from first-party data strategies to sell-side decisioning."
   },
   {
+    "id": "46223dd1",
+    "title": "Profound Wants Software Companies To Market To Coding Agents, Not Just Humans",
+    "url": "https://www.adexchanger.com/ai/profound-wants-software-companies-to-market-to-coding-agents-not-just-humans/",
+    "source": "AdExchanger",
+    "sourceId": "adexchanger",
+    "category": "Industry",
+    "tags": [],
+    "published": "2026-12-10T14:00:16.000Z",
+    "summary": "Coding agents are autonomously selecting software tools. Vendors need to understand why agents are – or aren’t – selecting their products. The post Profound Wants Software Companies To Market To Coding Agents, Not Just Humans appeared first on AdExchanger."
+  },
+  {
     "id": "0d88f5d6",
     "title": "When the Gain Is in the Ruler: Criteria, Sampling, and Models: Quantifying Measurement Sensitivity in Post-Training and Agent Evaluation",
     "url": "https://arxiv.org/abs/2612.16742v1",
@@ -77,6 +137,28 @@
     "summary": "In industrial post-training, evaluation scores directly govern operational decisions: whether to collect data, revise a recipe, or deploy a checkpoint. We analyze four recurring measurement failure modes in a production multi-document audit agent and its post-training stack, whe…"
   },
   {
+    "id": "d0424596",
+    "title": "Why The Old Rules Of Media Optimization No Longer Work",
+    "url": "https://www.adexchanger.com/content-studio/why-the-old-rules-of-media-optimization-no-longer-work/",
+    "source": "AdExchanger",
+    "sourceId": "adexchanger",
+    "category": "Industry",
+    "tags": [],
+    "published": "2026-12-10T13:00:49.000Z",
+    "summary": "Performance marketers have traditionally relied on a familiar approach for allocating media spend: Calculate your returns on each channel, then move money from the low-return channels to those with the highest returns. But what happens if the channels with the strongest metrics…"
+  },
+  {
+    "id": "3e8d0c61",
+    "title": "2027 Will Be Full Of Curveballs",
+    "url": "https://www.adexchanger.com/the-big-story/2027-will-be-full-of-curveballs/",
+    "source": "AdExchanger",
+    "sourceId": "adexchanger",
+    "category": "Industry",
+    "tags": [],
+    "published": "2026-12-10T10:00:28.000Z",
+    "summary": "Ad revenue could grow 8.5% next year. Or brands will spend time fending off cyberattacks, El Niño, digital blackouts and supply chain breakdowns. Welcome to the age of “radical uncertainty.” Plus: Stagwell buyers B2B publications as it plots a future where agencies not only buy…"
+  },
+  {
     "id": "c629af5f",
     "title": "AutoMind-DCAD: Precise Geometric Question Answering on Engineering Drawings with DXF-Native Geometric Understanding",
     "url": "https://arxiv.org/abs/2612.16158v1",
@@ -86,6 +168,17 @@
     "tags": [],
     "published": "2026-12-10T05:44:55.000Z",
     "summary": "Vision-language models struggle to recover precise geometry from rasterized engineering drawings. We introduce AutoMind-DCAD, which combines rendered drawings with their native Drawing Exchange Format (DXF) representations for geometric question answering. DXF entities are seria…"
+  },
+  {
+    "id": "8d3f986f",
+    "title": "The Growth-Driving Man Gets Beat By The Machine; OpenAI’s Incentives For Bigger Ad Budgets",
+    "url": "https://www.adexchanger.com/daily-news-roundup/thursday-10122026/",
+    "source": "AdExchanger",
+    "sourceId": "adexchanger",
+    "category": "Industry",
+    "tags": [],
+    "published": "2026-12-10T05:03:04.000Z",
+    "summary": "Anthropic has a blog post touting Claude Code’s proficiency as a growth marketer. And: OpenAI wants brands to buy ChatGPT ads for the holidays. The post The Growth-Driving Man Gets Beat By The Machine; OpenAI’s Incentives For Bigger Ad Budgets appeared first on AdExchanger."
   },
   {
     "id": "961a5d00",
@@ -133,6 +226,34 @@
     ],
     "published": "2026-12-09T18:24:55.000Z",
     "summary": "Cierra Prince, vp of ads measurement, Tubi Sometime during every agency’s next quarterly business review, a client will ask what the streaming budget actually delivered. Not the reach, not the impressions, but what it actually did for the business. The DSP report will say one th…"
+  },
+  {
+    "id": "b6774d55",
+    "title": "How Monique Priestley Won An Unlikely Vermont State Senate Race As A Privacy Lawmaker",
+    "url": "https://www.adexchanger.com/privacy/how-monique-priestley-won-an-unlikely-vermont-state-senate-race-as-a-privacy-lawmaker/",
+    "source": "AdExchanger",
+    "sourceId": "adexchanger",
+    "category": "Industry",
+    "tags": [
+      "Privacy",
+      "Measurement",
+      "Policy"
+    ],
+    "published": "2026-12-09T15:45:18.000Z",
+    "summary": "The LinkedIn ad tech scene may be the butt of many a joke. But it has proven real-world attribution. At least for Monique Priestley, a legislator in the Vermont statehouse for the past four years who, last month, won a state senate race. Priestley is among a growing cohort of st…"
+  },
+  {
+    "id": "dd05a08c",
+    "title": "Is Your Measurement Model Undervaluing Commerce Media?",
+    "url": "https://www.adexchanger.com/content-studio/is-your-measurement-model-undervaluing-commerce-media/",
+    "source": "AdExchanger",
+    "sourceId": "adexchanger",
+    "category": "Industry",
+    "tags": [
+      "Measurement"
+    ],
+    "published": "2026-12-09T13:00:40.000Z",
+    "summary": "As retail and commerce media take on a bigger role in advertisers’ media plans, it’s time to prove incremental business value. That was a central theme at the inaugural Retail + Commerce Media upfront in September – and it starts with standardization. As explored in a previous A…"
   },
   {
     "id": "5761750e",
@@ -801,6 +922,20 @@
     "summary": "Starting December 4, 2026, image extraction (GENERATE_IMAGE_EXTRACTION) will be enabled by default (OPTED_IN) for newly created Performance Max campaigns across Google Ads interfaces, including the the Google Ads API, Google Ads UI, and Google Ads Editor. Crucially, this new cam…"
   },
   {
+    "id": "b1497ba0",
+    "title": "Deputy Assistant Attorney General Stephanie A. Greco Delivers Remarks at the 2026 Antitrust Tech Summit",
+    "url": "https://www.justice.gov/opa/speech/deputy-assistant-attorney-general-stephanie-greco-delivers-remarks-2026-antitrust-tech",
+    "source": "DOJ Antitrust Division Press Releases",
+    "sourceId": "doj-atr-press",
+    "category": "Court & Enforcement",
+    "tags": [
+      "Antitrust",
+      "Policy"
+    ],
+    "published": "2026-10-15T12:00:00.000Z",
+    "summary": "Remarks as Prepared for Delivery, “Will We See You in Court? Antitrust Enforcement in the Trump Administration”Thank you. It is a pleasure to be in the Bay Area today — the heart of so much of the innovation that has made America the leader in technological innovation. The Bay A…"
+  },
+  {
     "id": "c82d87ed",
     "title": "Announcing v26 of the Google Ads API",
     "url": "http://ads-developers.googleblog.com/2026/10/announcing-v26-of-google-ads-api.html",
@@ -988,6 +1123,19 @@
     "summary": "The Justice Department issued the following statements regarding the U.S. District Court for the Western District of Michigan’s decision in People of the State of Michigan vs. BP, P.L.C., et al., which was an antitrust lawsuit brought by the state against energy companies. The J…"
   },
   {
+    "id": "c3aa078c",
+    "title": "Deputy Assistant Attorney General Daniel Glad Delivers Remarks at the 2026 Women’s White Collar Defense Association Conference",
+    "url": "https://www.justice.gov/opa/speech/deputy-assistant-attorney-general-daniel-glad-delivers-remarks-2026-womens-white-collar",
+    "source": "DOJ Antitrust Division Press Releases",
+    "sourceId": "doj-atr-press",
+    "category": "Court & Enforcement",
+    "tags": [
+      "Antitrust"
+    ],
+    "published": "2026-09-22T12:00:00.000Z",
+    "summary": "Remarks as Prepared for DeliveryIt is always good for me to be back in Chicago. This is home. I grew up here. I started my career here. I worked in city government and I prosecuted cases here. The Antitrust Division has an office here, just a few blocks away, where I got my star…"
+  },
+  {
     "id": "291cef65",
     "title": "New in DevTools - October 2026",
     "url": "https://developer.chrome.com/blog/new-in-devtools-october-2026?hl=en",
@@ -999,6 +1147,20 @@
     ],
     "published": "2026-09-22T07:00:00.000Z",
     "summary": "DevTools MCP server updates, Ad script tracking in the Ads section in Application, and Full soft navigation support in Performance."
+  },
+  {
+    "id": "627a1b7a",
+    "title": "Associate Attorney General Stanley E. Woodward Jr. Delivers Remarks at the 53rd Annual Conference on International Antitrust Law and Policy, and Antitrust Economics Workshop at Fordham Law School",
+    "url": "https://www.justice.gov/opa/speech/associate-attorney-general-stanley-e-woodward-jr-delivers-remarks-53rd-annual-conference",
+    "source": "DOJ Antitrust Division Press Releases",
+    "sourceId": "doj-atr-press",
+    "category": "Court & Enforcement",
+    "tags": [
+      "Antitrust",
+      "Policy"
+    ],
+    "published": "2026-09-17T12:00:00.000Z",
+    "summary": "Remarks as Prepared for Delivery, “Antitrust Federalism”Thank you, Maureen. I am grateful to Fordham Law School and the Competition Law Institute for the invitation to be here today."
   },
   {
     "id": "afc8a01b",
@@ -1326,33 +1488,6 @@
     "tags": [],
     "published": "2026-07-27T15:59:03.183Z",
     "summary": "As part of improving security for Google Ads accounts, the Google Ads API will start requiring passkeys for Google Ads API users. This is part of a broader change in Google Ads that requires passkeys to authorize sensitive actions in your Google Ads account. These important secu…"
-  },
-  {
-    "id": "663e7075",
-    "title": "Justice Department Resumes Targeted HSR Merger Review Process",
-    "url": "https://www.justice.gov/opa/pr/justice-department-resumes-targeted-hsr-merger-review-process",
-    "source": "DOJ Antitrust Division Press Releases",
-    "sourceId": "doj-atr-press",
-    "category": "Court & Enforcement",
-    "tags": [
-      "Antitrust"
-    ],
-    "published": "2026-07-23T12:00:00.000Z",
-    "summary": "The Justice Department’s Antitrust Division announced today that it has returned to implementing targeted Second Request investigations to expedite merger review. The Division is also publishing a model timing agreement in connection with this release."
-  },
-  {
-    "id": "165f2f57",
-    "title": "Justice Department Reaches Proposed Settlement with Willow Bridge, One of America’s Largest Landlords, to Resolve Information Sharing and Algorithmic Coordination Claims",
-    "url": "https://www.justice.gov/opa/pr/justice-department-reaches-proposed-settlement-willow-bridge-one-americas-largest-landlords",
-    "source": "DOJ Antitrust Division Press Releases",
-    "sourceId": "doj-atr-press",
-    "category": "Court & Enforcement",
-    "tags": [
-      "Antitrust",
-      "Policy"
-    ],
-    "published": "2026-07-06T12:00:00.000Z",
-    "summary": "The Justice Department’s Antitrust Division filed a proposed settlement today to resolve the United States’ claims against Willow Bridge Property Company LLC, as part of its ongoing enforcement action in the Middle District of North Carolina against algorithmic coordination, the…"
   },
   {
     "id": "57eaf726",
