@@ -1,5 +1,38 @@
 [
   {
+    "id": "4507367f",
+    "title": "ChatGPT Has A Business Directory. How Much Can Brands Control What It Says?",
+    "url": "https://www.adexchanger.com/data-driven-thinking/chatgpt-has-a-business-directory-how-much-can-brands-control-what-it-says/",
+    "source": "AdExchanger",
+    "sourceId": "adexchanger",
+    "category": "Industry",
+    "tags": [],
+    "published": "2026-12-16T05:35:04.000Z",
+    "summary": "In November, OpenAI started letting eligible companies claim a verified business profile in ChatGPT. These companies can update their details, connect product feeds and see aggregated data on how people find them. If you submitted websites to Yahoo! in the late 1990s, you have s…"
+  },
+  {
+    "id": "f342af61",
+    "title": "They See Me Pre-Rollin‘ (They Hatin‘); Meta’s Agentic Shopping Subsidies",
+    "url": "https://www.adexchanger.com/daily-news-roundup/wednesday-16122026/",
+    "source": "AdExchanger",
+    "sourceId": "adexchanger",
+    "category": "Industry",
+    "tags": [],
+    "published": "2026-12-16T05:03:33.000Z",
+    "summary": "Nobody Wants This Roblox is rolling out pre-roll ads, and developers are rolling their eyes. Earlier this week, the online gaming platform announced that it was introducing pre-roll ads, initially just to a small number of users playing free-to-play games. The ads will be skippa…"
+  },
+  {
+    "id": "b009284e",
+    "title": "Why Dentsu’s iProspect sees PMPs taking 70% of programmatic spend for some clients",
+    "url": "https://digiday.com/media-buying/why-dentsus-iprospect-sees-pmps-taking-70-of-programmatic-spend-for-some-clients/",
+    "source": "Digiday",
+    "sourceId": "digiday",
+    "category": "Industry",
+    "tags": [],
+    "published": "2026-12-16T05:01:00.000Z",
+    "summary": "Sell-side decisioning is starting to speed things up and Dentsu’s iProspect plans to go a lot further on it next year,"
+  },
+  {
     "id": "eaa8e2f5",
     "title": "As CTV Investment Grows, The Stakes Are Getting Higher For Local Advertisers",
     "url": "https://www.adexchanger.com/content-studio/as-ctv-investment-grows-the-stakes-are-getting-higher-for-local-advertisers/",
@@ -52,6 +85,17 @@
     "summary": "Going into 2027, more connected TV publishers, including TelevisaUnivision, are saying hello (or hola) to agentic advertising. The post Last Names Are A Bad Way To Find Hispanic TV Viewers appeared first on AdExchanger."
   },
   {
+    "id": "63f2a64f",
+    "title": "RuleZero: Rule-First Self-Play for Visual Reasoning",
+    "url": "https://arxiv.org/abs/2612.23921v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [],
+    "published": "2026-12-15T07:29:33.000Z",
+    "summary": "Self-play has emerged as a key paradigm for large language models to achieve recursive self-improvement through self-generated reasoning tasks. However, existing self-play methods for vision-language models rely on external image collections or pseudo-labels. The reliance on pre…"
+  },
+  {
     "id": "c70dcc2a",
     "title": "When Ads Enter The Chat",
     "url": "https://www.adexchanger.com/adexchanger-talks/when-ads-enter-the-chat/",
@@ -98,6 +142,19 @@
     ],
     "published": "2026-12-15T05:01:00.000Z",
     "summary": "Magnite’s acquisition of Yospace and Zeta Global’s purchase of Tealium offer indications of where strategic buyers see value, as margin pressure and AI accelerate the need for consolidation."
+  },
+  {
+    "id": "a824d272",
+    "title": "TradingTeam: Programmatic Multi-Agent Orchestration for Financial Decision Making",
+    "url": "https://arxiv.org/abs/2612.23566v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [
+      "AI"
+    ],
+    "published": "2026-12-15T01:56:22.000Z",
+    "summary": "Autonomous financial trading aims to make market-informed decisions that generate returns, imposing two competing requirements on large language model (LLM)-based agents: adapting to the external market dynamism of each trading day while preserving internal logic fidelity in how…"
   },
   {
     "id": "5ff34524",
@@ -258,19 +315,6 @@
     "summary": "Decision models provide an alternative to generative language models for tasks whose answers come from a fixed set of options. Their ability to perform new tasks without task-specific fine-tuning makes them particularly appealing for languages such as Brazilian Portuguese, where…"
   },
   {
-    "id": "4a32b9ca",
-    "title": "Why AI Startup Veylan Sees Marketing Tech Becoming The New Enterprise Harness (Whatever That Means)",
-    "url": "https://www.adexchanger.com/ai/why-ai-startup-veylan-sees-marketing-tech-becoming-the-new-enterprise-harness-whatever-that-means/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-12-11T19:06:10.000Z",
-    "summary": "When personal computers became a de facto part of people’s work lives, the metaphors of adoption were all about modern workaday experiences. You have a “desktop,” you do your work in an “office” and you check a “mail inbox.” But the agentic future, with its emphasis on intellige…"
-  },
-  {
     "id": "ba1ee093",
     "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
     "url": "https://arxiv.org/abs/2612.18501v1",
@@ -293,46 +337,6 @@
     "tags": [],
     "published": "2026-12-11T08:22:32.000Z",
     "summary": "Recent work has explored the potential of coding agents for programmatic image generation with an inspectable creation process. However, prior benchmarks for programmatic drawing focus on structured graphics (e.g., icons, diagrams, charts, and 3D scenes) and assess them with for…"
-  },
-  {
-    "id": "071a5e96",
-    "title": "Idomoo And Samsung Aim To Make Pricey Video Ad Production A Thing Of The Past",
-    "url": "https://www.adexchanger.com/ai/idomoo-and-samsung-want-to-make-pricey-video-ad-production-a-thing-of-the-past/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [
-      "CTV",
-      "AI"
-    ],
-    "published": "2026-12-11T05:35:45.000Z",
-    "summary": "If you have a social feed, you’ve probably been noticing more AI-generated posts and video ads. Maybe you’ve even seen AI-generated streaming TV spots or placements on digital out-of-home (DOOH) screens. The reason why is that advertisers now have a multitude of cheap and easy A…"
-  },
-  {
-    "id": "580ab604",
-    "title": "‘The stuff works’: WPP’s CTO says agentic buying is now a commercial problem, not a tech one",
-    "url": "https://digiday.com/media-buying/the-stuff-works-wpps-cto-says-agentic-buying-is-now-a-commercial-problem-not-a-tech-one/",
-    "source": "Digiday",
-    "sourceId": "digiday",
-    "category": "Industry",
-    "tags": [
-      "RTB"
-    ],
-    "published": "2026-12-11T05:01:00.000Z",
-    "summary": "Why WPP is pointing its buying agent at the IP not the auction."
-  },
-  {
-    "id": "e73ace34",
-    "title": "Are agencies retaking control of programmatic just to hand it to AI agents?",
-    "url": "https://digiday.com/media-buying/are-agencies-retaking-control-of-programmatic-just-to-hand-it-to-ai-agents/",
-    "source": "Digiday",
-    "sourceId": "digiday",
-    "category": "Industry",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-12-11T05:01:00.000Z",
-    "summary": "At the same time as brands and agencies are working to retake the reins of the programmatic marketplace from ad tech intermediaries, they are handing over work to AI agents."
   },
   {
     "id": "fd598252",
@@ -570,9 +574,9 @@
     "summary": "Science often advances when theory and measurement disagree. That theory, as a mathematical model or a computer simulation, has historically been written by hand. Machine learning can now fit data automatically, but the result is often a black box that predicts without providing…"
   },
   {
-    "id": "00e627d5",
+    "id": "fde6231c",
     "title": "Programmatic Inference: Compiling Language-Model Requests into Self-Verifying Programs",
-    "url": "https://arxiv.org/abs/2612.08326v1",
+    "url": "https://arxiv.org/abs/2612.08326v2",
     "source": "arXiv (ad auctions / RTB / programmatic)",
     "sourceId": "arxiv-ad-auctions",
     "category": "Research",
@@ -592,17 +596,6 @@
     "summary": "Reinforcement learning (RL) is widely used to train coding and terminal agents. In science, however, published RL work mostly trains on single-turn questions, or trains agents on one task domain and tests them on that domain alone. Whether gains from agentic RL on research tasks…"
   },
   {
-    "id": "1f37b71d",
-    "title": "Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its Stability Limits",
-    "url": "https://arxiv.org/abs/2612.07676v2",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [],
-    "published": "2026-12-04T15:41:47.000Z",
-    "summary": "Does sustained reasoning improvement require greater complexity in training design, training compute, and inference compute? We study Qwen2.5-Math-1.5B on a fixed, predominantly K12 mathematics corpus. Scaffolded supervised self-training (ScafRSI) improves over 22 generations bu…"
-  },
-  {
     "id": "c95376d7",
     "title": "Europe Can Open Phones to Rival AI Without Closing the Door on Privacy",
     "url": "https://techpolicy.press/europe-can-open-phones-to-rival-ai-without-closing-the-door-on-privacy",
@@ -615,19 +608,6 @@
     ],
     "published": "2026-12-04T12:35:03.000Z",
     "summary": ""
-  },
-  {
-    "id": "9eecac95",
-    "title": "Code-As-Policy Towards Agentic Generative Intelligence",
-    "url": "https://arxiv.org/abs/2612.06940v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-12-04T06:26:20.000Z",
-    "summary": "Visual generative models produce realistic images but often struggle with precise spatial and quantitative reasoning. Executable code offers complementary structural control but remains less suited to rendering photorealistic details. We investigate the potential and limitations…"
   },
   {
     "id": "8b05d431",
