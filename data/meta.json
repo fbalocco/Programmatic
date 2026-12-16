@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T08:28:41.809Z",
+  "generatedAt": "2026-12-16T19:24:52.634Z",
   "feedCount": 17,
   "itemCount": 204,
   "errors": [
@@ -44,7 +44,7 @@
       "name": "Marketing Dive",
       "category": "Industry",
       "fetched": 10,
-      "kept": 1,
+      "kept": 2,
       "error": null
     },
     {
@@ -91,7 +91,7 @@
       "id": "techpolicypress",
       "name": "Tech Policy Press",
       "category": "Regulation",
-      "fetched": 4254,
+      "fetched": 4257,
       "kept": 6,
       "error": null
     },
@@ -132,7 +132,7 @@
       "name": "DOJ Antitrust Division Press Releases",
       "category": "Court & Enforcement",
       "fetched": 25,
-      "kept": 18,
+      "kept": 17,
       "error": null
     },
     {
