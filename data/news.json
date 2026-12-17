@@ -1,5 +1,16 @@
 [
   {
+    "id": "9eb657e4",
+    "title": "Do You Know An fCMO?; Agencies Get Mixed Reviews",
+    "url": "https://www.adexchanger.com/daily-news-roundup/thursday-17122026/",
+    "source": "AdExchanger",
+    "sourceId": "adexchanger",
+    "category": "Industry",
+    "tags": [],
+    "published": "2026-12-17T05:03:54.000Z",
+    "summary": "The fractional CMO role has become commonplace in recent years. Plus: Business leaders recognize the value of their \"primary agency.\" The post Do You Know An fCMO?; Agencies Get Mixed Reviews appeared first on AdExchanger."
+  },
+  {
     "id": "bf207a14",
     "title": "The Hidden Cost of New Revenue: WideOrbit on Agentic Media Workflows",
     "url": "https://www.adexchanger.com/inside-the-stack/the-hidden-cost-of-new-revenue-wideorbit-on-agentic-media-workflows/",
@@ -57,6 +68,17 @@
     ],
     "published": "2026-12-16T12:00:00.000Z",
     "summary": "That type of short-term thinking will cause businesses to lose customers in the future, when competition increases and regulators crack down, experts say."
+  },
+  {
+    "id": "b0a3effd",
+    "title": "OpenMAPP Analysis Summary: a unified overview of analysis coverage in LHC reinterpretation tools",
+    "url": "https://arxiv.org/abs/2612.26379v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [],
+    "published": "2026-12-16T11:16:08.000Z",
+    "summary": "We present the OpenMAPP Analysis Summary, a tool for identifying the experimental analyses implemented in particle-physics reinterpretation frameworks. It aggregates the analysis lists published by the individual frameworks into a common database, supplemented with bibliographic…"
   },
   {
     "id": "4507367f",
@@ -153,19 +175,6 @@
     "summary": "Sam Cox was fixing a car when he realized the purchase funnel was dead. He’d gone to a chatbot to figure out what was wrong with the car. He wasn’t there to shop, just to troubleshoot his problem. After some back and forth, it became clear he couldn’t fix it, so he asked what hi…"
   },
   {
-    "id": "7adb24bd",
-    "title": "Shrinkflation Frustration Hits Google Search; An Ill-Timed Drop In The Bucket",
-    "url": "https://www.adexchanger.com/daily-news-roundup/tuesday-15122026/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [
-      "CTV"
-    ],
-    "published": "2026-12-15T05:03:08.000Z",
-    "summary": "Advertisers are getting fed up with Google; one bucket's journey to social media fame; and streaming subscriptions now earn more than pay TV. The post Shrinkflation Frustration Hits Google Search; An Ill-Timed Drop In The Bucket appeared first on AdExchanger."
-  },
-  {
     "id": "882e9e01",
     "title": "Programmatic’s supply chain falls short of buyers’ demands as agencies seek to tighten control",
     "url": "https://digiday.com/media-buying/programmatics-supply-chain-falls-short-of-buyers-demands-as-agencies-seek-to-tighten-control/",
@@ -201,20 +210,6 @@
     ],
     "published": "2026-12-15T01:56:22.000Z",
     "summary": "Autonomous financial trading aims to make market-informed decisions that generate returns, imposing two competing requirements on large language model (LLM)-based agents: adapting to the external market dynamism of each trading day while preserving internal logic fidelity in how…"
-  },
-  {
-    "id": "5ff34524",
-    "title": "The case for independent buying as more ad platforms control media and measurement",
-    "url": "https://digiday.com/sponsored/the-case-for-independent-buying-as-more-ad-platforms-control-media-and-measurement/",
-    "source": "Digiday",
-    "sourceId": "digiday",
-    "category": "Industry",
-    "tags": [
-      "Antitrust",
-      "Measurement"
-    ],
-    "published": "2026-12-14T18:22:41.000Z",
-    "summary": "Luca Filardo, Chief Revenue Officer, Adlook A platform cannot referee a game it is also playing in. The September 2026 ruling in Google’s ad tech antitrust case brought that into focus, with measures ordered to curb preferential treatment within Google’s advertising technology a…"
   },
   {
     "id": "456d747a",
@@ -575,17 +570,6 @@
     "tags": [],
     "published": "2026-12-04T21:18:48.000Z",
     "summary": "Conventional language-model inference treats each request as a single answer-generation task, making it difficult to verify individual requirements, localize failures, or repair only the part that failed. We introduce \\emph{Programmatic Inference} (ProgInf), an inference paradig…"
-  },
-  {
-    "id": "a9da4798",
-    "title": "Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks",
-    "url": "https://arxiv.org/abs/2612.07814v3",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [],
-    "published": "2026-12-04T17:00:55.000Z",
-    "summary": "Reinforcement learning (RL) is widely used to train coding and terminal agents. In science, however, published RL work mostly trains on single-turn questions, or trains agents on one task domain and tests them on that domain alone. Whether gains from agentic RL on research tasks…"
   },
   {
     "id": "c95376d7",
