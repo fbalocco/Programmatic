@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T09:40:00.489Z",
+  "generatedAt": "2026-12-17T17:53:24.637Z",
   "feedCount": 17,
-  "itemCount": 194,
+  "itemCount": 195,
   "errors": [
     {
       "id": "edpb-news",
@@ -50,7 +50,7 @@
       "name": "Marketing Dive",
       "category": "Industry",
       "fetched": 10,
-      "kept": 2,
+      "kept": 1,
       "error": null
     },
     {
@@ -90,15 +90,15 @@
       "name": "Chrome for Developers Blog",
       "category": "Platforms",
       "fetched": 10,
-      "kept": 0,
+      "kept": 1,
       "error": null
     },
     {
       "id": "techpolicypress",
       "name": "Tech Policy Press",
       "category": "Regulation",
-      "fetched": 4259,
-      "kept": 6,
+      "fetched": 4262,
+      "kept": 7,
       "error": null
     },
     {
