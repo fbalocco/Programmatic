@@ -1,14 +1,8 @@
 {
-  "generatedAt": "2026-12-17T17:53:24.637Z",
+  "generatedAt": "2026-12-17T21:59:03.687Z",
   "feedCount": 17,
-  "itemCount": 195,
+  "itemCount": 206,
   "errors": [
-    {
-      "id": "edpb-news",
-      "name": "European Data Protection Board (News)",
-      "url": "https://edpb.europa.eu/feed/news_en",
-      "error": "fetch failed"
-    },
     {
       "id": "ftc-press",
       "name": "U.S. FTC Press Releases",
@@ -97,7 +91,7 @@
       "id": "techpolicypress",
       "name": "Tech Policy Press",
       "category": "Regulation",
-      "fetched": 4262,
+      "fetched": 4264,
       "kept": 7,
       "error": null
     },
@@ -105,9 +99,9 @@
       "id": "edpb-news",
       "name": "European Data Protection Board (News)",
       "category": "Regulation",
-      "fetched": 0,
-      "kept": 0,
-      "error": "fetch failed"
+      "fetched": 10,
+      "kept": 10,
+      "error": null
     },
     {
       "id": "ftc-press",
@@ -138,7 +132,7 @@
       "name": "DOJ Antitrust Division Press Releases",
       "category": "Court & Enforcement",
       "fetched": 25,
-      "kept": 18,
+      "kept": 19,
       "error": null
     },
     {
