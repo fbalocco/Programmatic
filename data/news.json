@@ -1,5 +1,51 @@
 [
   {
+    "id": "2f485e64",
+    "title": "End of year message from EDPB Chair Anu Talus",
+    "url": "https://www.edpb.europa.eu/news/end-of-year-message-from-edpb-chair-anu-talus_en",
+    "source": "European Data Protection Board (News)",
+    "sourceId": "edpb-news",
+    "category": "Regulation",
+    "tags": [],
+    "published": "2026-12-18T12:00:00.000Z",
+    "summary": "When I look back on the year that has just gone by, the first thing that comes to mind is how the interplay between digital innovation and fundamental rights has grown ever more critical. The rapid evolution of technology, coupled with geopolitical changes, underscores the need…"
+  },
+  {
+    "id": "8a2bfe90",
+    "title": "Brand Sponsors In My Microdrama? It’s More Likely Than You Think",
+    "url": "https://www.adexchanger.com/streamlined/brand-sponsors-in-my-microdrama-its-more-likely-than-you-think/",
+    "source": "AdExchanger",
+    "sourceId": "adexchanger",
+    "category": "Industry",
+    "tags": [],
+    "published": "2026-12-18T06:00:24.000Z",
+    "summary": "Hollywood seems particularly enamored with microdramas and other forms of vertical content right now. But increasingly, so are brands and advertisers, who have started experimenting with their own content production as a way to promote themselves and their products on social med…"
+  },
+  {
+    "id": "5d5939fb",
+    "title": "Comic: Santa Claude Is Coming To Town",
+    "url": "https://www.adexchanger.com/comic-strip/comic-santa-claude-is-coming-to-town/",
+    "source": "AdExchanger",
+    "sourceId": "adexchanger",
+    "category": "Industry",
+    "tags": [],
+    "published": "2026-12-18T05:15:20.000Z",
+    "summary": "Enjoy this weekly comic strip from AdExchanger.com that highlights the digital advertising ecosystem … and happy holidays! The post Comic: Santa Claude Is Coming To Town appeared first on AdExchanger."
+  },
+  {
+    "id": "859d30c2",
+    "title": "The Hunt For Copyrighted Treasure; Sales And Marketing, Part Of A Balanced Breakfast",
+    "url": "https://www.adexchanger.com/daily-news-roundup/friday-18122026/",
+    "source": "AdExchanger",
+    "sourceId": "adexchanger",
+    "category": "Industry",
+    "tags": [
+      "AI"
+    ],
+    "published": "2026-12-18T05:03:01.000Z",
+    "summary": "How do AI companies keep getting away with copyright infringement? Plus: General Mills unifies its sales and marketing. The post The Hunt For Copyrighted Treasure; Sales And Marketing, Part Of A Balanced Breakfast appeared first on AdExchanger."
+  },
+  {
     "id": "7a00ea4b",
     "title": "AppLovin And Criteo Have A Deal, But Can They Make It Happen?",
     "url": "https://www.adexchanger.com/mobile/applovin-and-criteo-have-a-deal-but-can-they-make-it-happen/",
@@ -255,28 +301,6 @@
     "summary": "Launchpoint, a programmatic creator marketing platform, wants to automate content review and the process of matching creators with brands. The post What Happens When Creator Marketing Goes Programmatic? appeared first on AdExchanger."
   },
   {
-    "id": "8522b112",
-    "title": "NBCUniversal Touts New Social Connections Ahead Of CES",
-    "url": "https://www.adexchanger.com/tv/nbcuniversal-touts-new-social-connections-ahead-of-ces/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [],
-    "published": "2026-12-16T16:00:07.000Z",
-    "summary": "NBCUniversal is embracing social media’s influence. NBCU shared details during a pre-CES preview event on Tuesday about its plans to capitalize on online reach by extending its ad serving capabilities to include buys on YouTube and social platforms. The post NBCUniversal Touts N…"
-  },
-  {
-    "id": "32730e4f",
-    "title": "AppLovin To Acquire Criteo For $1.5 Billion",
-    "url": "https://www.adexchanger.com/commerce/applovin-to-acquire-criteo-for-1-5-billion/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [],
-    "published": "2026-12-16T15:52:02.000Z",
-    "summary": "The closing two weeks of the year often bring climactic acquisitions, and 2026 is no outlier. This year’s biggest M&A news (so far, at least) came Wednesday, when AppLovin agreed to acquire Criteo for roughly $1.5 billion, a handsome 50% premium over Criteo’s recent market cap.…"
-  },
-  {
     "id": "b8ea2936",
     "title": "When brands think consumers don’t have options, customer experience suffers",
     "url": "https://www.marketingdive.com/news/when-brands-think-consumers-dont-have-options-customer-experience-suffers/886022/",
@@ -325,17 +349,6 @@
     ],
     "published": "2026-12-16T08:00:00.000Z",
     "summary": "Explore the latest Chrome Web Store updates, including API v2 expansion, Editors' choice, dark mode, privacy changes, and expanded country support."
-  },
-  {
-    "id": "4507367f",
-    "title": "ChatGPT Has A Business Directory. How Much Can Brands Control What It Says?",
-    "url": "https://www.adexchanger.com/data-driven-thinking/chatgpt-has-a-business-directory-how-much-can-brands-control-what-it-says/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [],
-    "published": "2026-12-16T05:35:04.000Z",
-    "summary": "In November, OpenAI started letting eligible companies claim a verified business profile in ChatGPT. These companies can update their details, connect product feeds and see aggregated data on how people find them. If you submitted websites to Yahoo! in the late 1990s, you have s…"
   },
   {
     "id": "b009284e",
@@ -778,19 +791,6 @@
     "tags": [],
     "published": "2026-11-19T12:00:00.000Z",
     "summary": "Brussels, 19 November - The EDPB met on 17 November with Commissioners and representatives of the Data Protection Authorities (DPAs) from the countries and the international organisation with an EU adequacy decision. This gathering marked the third of its kind, following the fir…"
-  },
-  {
-    "id": "56cc51c1",
-    "title": "The Norwegian Data Protection Authority fines Social Garden AS for publishing personal data without a lawful basis",
-    "url": "https://www.edpb.europa.eu/news/the-norwegian-data-protection-authority-fines-social-garden-as-for-publishing-personal-data_en",
-    "source": "European Data Protection Board (News)",
-    "sourceId": "edpb-news",
-    "category": "Regulation",
-    "tags": [
-      "Policy"
-    ],
-    "published": "2026-11-19T12:00:00.000Z",
-    "summary": "Background information Date of final decision: 13/11/2026 Cross-border case One-Stop-Shop Procedure: the decision was taken by national supervisory authorities following the One-Stop-Shop cooperation procedure (OSS) If cross-border, LSA: Norway and CSAs: Sweden, Denmark Controll…"
   },
   {
     "id": "e694c6a7",
