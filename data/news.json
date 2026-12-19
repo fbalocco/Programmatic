@@ -70,32 +70,6 @@
     "summary": "AppLovin gave a major end-of-year shake-up to the ecommerce advertising world yesterday when it announced it had a deal to acquire the French-founded ad tech company Criteo. The “contemplated acquisition,” as AppLovin is calling it, would value Criteo at about $1.5 billion. The…"
   },
   {
-    "id": "c0b0f99d",
-    "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
-    "url": "https://arxiv.org/abs/2612.29424v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-12-17T18:58:00.000Z",
-    "summary": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxie…"
-  },
-  {
-    "id": "144ae100",
-    "title": "PluribusBench: Can AI Agents Competently Represent Your Interests in Multi-Party Negotiations?",
-    "url": "https://arxiv.org/abs/2612.29306v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-12-17T18:15:06.000Z",
-    "summary": "LM agents will soon be tasked with advancing their user's interests against those of others, such as in scheduling, sales, or even diplomacy. However, most existing evaluations of agents in mixed-motive environments focus on collective outcomes or involve at most a few parties.…"
-  },
-  {
     "id": "98e36983",
     "title": "DSA Risk Reports Show Platforms Split by Sector on Age Assurance",
     "url": "https://techpolicy.press/dsa-risk-reports-show-platforms-split-by-sector-on-age-assurance",
@@ -131,19 +105,6 @@
     "summary": "Index CEO Andrew Casale reflects on the past year and how harnessing the industry’s collective intelligence will change the future of the open internet."
   },
   {
-    "id": "1242b52a",
-    "title": "LexBench-Web-Fetch: A Live-Web Content Acquisition Benchmark for Agent-Oriented Browsers and Web Tools",
-    "url": "https://arxiv.org/abs/2612.28703v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-12-17T13:52:23.000Z",
-    "summary": "As LLM-based agents advance in autonomous search, web browsing, and tool use, browsers and web tools have become critical infrastructure connecting agents to the open Web. To systematically evaluate their capabilities, we introduce Webstone (https://github.com/lexmount/webstone)…"
-  },
-  {
     "id": "a1ef0822",
     "title": "What 2026 Taught Us About AI And CTV",
     "url": "https://www.adexchanger.com/the-big-story/what-2026-taught-us-about-ai-and-ctv/",
@@ -167,20 +128,6 @@
     "tags": [],
     "published": "2026-12-17T13:00:17.000Z",
     "summary": "Advertisers today want to buy audiences instead of channels or properties. And whether it’s digital or linear, they expect the buying experience to be equally simple and straightforward. Those expectations are changing how media companies sell on the front end, but how they oper…"
-  },
-  {
-    "id": "05ad7642",
-    "title": "Regulation-Constrained Multi-Stage Stochastic Decision Learning for Strategic Retailers",
-    "url": "https://arxiv.org/abs/2612.28475v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [
-      "RTB",
-      "Policy"
-    ],
-    "published": "2026-12-17T12:03:54.000Z",
-    "summary": "In decentralized markets, strategic retailers arbitrage multi-stage auctions under regulatory mandates while exploiting imbalance incentives. This letter proposes E2E-MSDL, an end-to-end multi-stage stochastic decision-learning formulation that integrates multi-stage forecasting…"
   },
   {
     "id": "4f64864c",
@@ -244,30 +191,6 @@
     "summary": "Today, the Justice Department and the Federal Trade Commission released a joint policy statement addressing the reportability of “reverse acquihire” transactions under the Clayton Act, as amended by the Hart-Scott-Rodino Antitrust Improvements Act (HSR Act)."
   },
   {
-    "id": "a75bcf2b",
-    "title": "ToolKV: Turning Tool Waits into Scheduling Opportunities for Programmatic Tool-Calling Agents",
-    "url": "https://arxiv.org/abs/2612.27994v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-12-17T06:13:40.000Z",
-    "summary": "LLM agents alternate model inference with tool execution, leaving reusable key-value (KV) caches competing for GPU memory during long and variable waits. Retaining these caches limits memory available to other requests, while offloading them can delay the agent's next model turn…"
-  },
-  {
-    "id": "3ca46fdc",
-    "title": "Language-Guided Manipulation Planning with Implicit and Explicit Specifications",
-    "url": "https://arxiv.org/abs/2612.27959v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [],
-    "published": "2026-12-17T05:41:52.000Z",
-    "summary": "Language-based task specifications offer an intuitive way to instruct robots in human-centric environments, yet some instructions map cleanly to verifiable goal conditions while others carry unspoken preferences that are hard to formalize programmatically and hence require expen…"
-  },
-  {
     "id": "9eb657e4",
     "title": "Do You Know An fCMO?; Agencies Get Mixed Reviews",
     "url": "https://www.adexchanger.com/daily-news-roundup/thursday-17122026/",
@@ -292,17 +215,6 @@
     "summary": "WideOrbit’s Karl Moore and Brian Thoman on the hidden cost of new revenue and why AI agents in media workflows require system-level guardrails. The post The Hidden Cost of New Revenue: WideOrbit on Agentic Media Workflows appeared first on AdExchanger."
   },
   {
-    "id": "d0aff4b1",
-    "title": "Scaling Unattended Evolution of Robot-Use Agents in the Real World",
-    "url": "https://arxiv.org/abs/2612.27471v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [],
-    "published": "2026-12-16T19:53:04.000Z",
-    "summary": "Robot-use agents (RUAs) control robots by building and refining programmatic tools and distilling skills from experience, offering a path to continual self-improvement without retraining. In the real world, however, self-evolution faces four bottlenecks: manual scene resets, a s…"
-  },
-  {
     "id": "e0fcc4c2",
     "title": "What Happens When Creator Marketing Goes Programmatic?",
     "url": "https://www.adexchanger.com/marketers/what-happens-when-creator-marketing-goes-programmatic/",
@@ -325,17 +237,6 @@
     ],
     "published": "2026-12-16T12:00:00.000Z",
     "summary": "Brussels, 16 December – During its latest plenary, the EDPB has adopted an Opinion on Art.10 GDPR following an Art. 64(2) GDPR request to the Board by the Swedish Data Protection Authority (DPA). Art. 64(2) GDPR provides that any DPA can ask the Board to issue an opinion on matt…"
-  },
-  {
-    "id": "b0a3effd",
-    "title": "OpenMAPP Analysis Summary: a unified overview of analysis coverage in LHC reinterpretation tools",
-    "url": "https://arxiv.org/abs/2612.26379v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [],
-    "published": "2026-12-16T11:16:08.000Z",
-    "summary": "We present the OpenMAPP Analysis Summary, a tool for identifying the experimental analyses implemented in particle-physics reinterpretation frameworks. It aggregates the analysis lists published by the individual frameworks into a common database, supplemented with bibliographic…"
   },
   {
     "id": "5f6cd248",
@@ -388,17 +289,6 @@
     "summary": ""
   },
   {
-    "id": "63f2a64f",
-    "title": "RuleZero: Rule-First Self-Play for Visual Reasoning",
-    "url": "https://arxiv.org/abs/2612.23921v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [],
-    "published": "2026-12-15T07:29:33.000Z",
-    "summary": "Self-play has emerged as a key paradigm for large language models to achieve recursive self-improvement through self-generated reasoning tasks. However, existing self-play methods for vision-language models rely on external image collections or pseudo-labels. The reliance on pre…"
-  },
-  {
     "id": "882e9e01",
     "title": "Programmatic’s supply chain falls short of buyers’ demands as agencies seek to tighten control",
     "url": "https://digiday.com/media-buying/programmatics-supply-chain-falls-short-of-buyers-demands-as-agencies-seek-to-tighten-control/",
@@ -408,43 +298,6 @@
     "tags": [],
     "published": "2026-12-15T05:01:00.000Z",
     "summary": "New research from Jounce Media exposes the delta between buyers’ programmatic preferences and reality, as agencies reassess their reliance on third parties, prepare for agentic buying."
-  },
-  {
-    "id": "a824d272",
-    "title": "TradingTeam: Programmatic Multi-Agent Orchestration for Financial Decision Making",
-    "url": "https://arxiv.org/abs/2612.23566v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-12-15T01:56:22.000Z",
-    "summary": "Autonomous financial trading aims to make market-informed decisions that generate returns, imposing two competing requirements on large language model (LLM)-based agents: adapting to the external market dynamism of each trading day while preserving internal logic fidelity in how…"
-  },
-  {
-    "id": "456d747a",
-    "title": "An Interactive Simulation Benchmark for Sequential Diagnosis of Engineered Systems",
-    "url": "https://arxiv.org/abs/2612.22815v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-12-14T18:01:33.000Z",
-    "summary": "Diagnosis has a long and challenging history in AI. It is also of critical importance in the context of maintenance of equipment failures, where sequential diagnosis, identifying root causes through iterative probing of the failed system, is especially difficult as each test cha…"
-  },
-  {
-    "id": "04cef6bd",
-    "title": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle",
-    "url": "https://arxiv.org/abs/2612.22634v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [],
-    "published": "2026-12-14T16:34:10.000Z",
-    "summary": "Agentic systems make numerous local decisions throughout execution, such as skill selection, memory relevance, rubric grading, response verification, and safety checks. The rise of System-One decision models opens new opportunities for agents in both efficiency and effectiveness…"
   },
   {
     "id": "c5e97c58",
@@ -462,83 +315,6 @@
     "summary": ""
   },
   {
-    "id": "be020c48",
-    "title": "CogSpace: Unleashing Spatial Intelligence in MLLMs via Decoupled Cognitive Agent",
-    "url": "https://arxiv.org/abs/2612.20859v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-12-13T15:13:36.000Z",
-    "summary": "Building upon Multimodal Large Language Models (MLLMs), visual agents have attracted much attention in the 3D spatial intelligence research community. However, existing works typically expose low-level computer vision APIs and complex geometric calculations directly to MLLMs, re…"
-  },
-  {
-    "id": "241b0c49",
-    "title": "Debate, Distill, Deploy: LLM-Generated Product Titles in Web-Scale E-Commerce Advertising",
-    "url": "https://arxiv.org/abs/2612.19625v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [
-      "RTB",
-      "AI"
-    ],
-    "published": "2026-12-12T04:09:54.000Z",
-    "summary": "Large language models (LLMs) can tailor Product Listing Ad (PLA) titles to surface catalog attributes relevant to a shopper's query, yet running an LLM inside a live ad auction violates strict latency and compute budgets. We present AI Retail Ads (AIRA), a deployed system that g…"
-  },
-  {
-    "id": "c3de5a7a",
-    "title": "Martelo-1: A Small Decision Model for Brazilian Portuguese",
-    "url": "https://arxiv.org/abs/2612.19516v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-12-12T00:41:50.000Z",
-    "summary": "Decision models provide an alternative to generative language models for tasks whose answers come from a fixed set of options. Their ability to perform new tasks without task-specific fine-tuning makes them particularly appealing for languages such as Brazilian Portuguese, where…"
-  },
-  {
-    "id": "ba1ee093",
-    "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
-    "url": "https://arxiv.org/abs/2612.18501v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-12-11T13:36:29.000Z",
-    "summary": "Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhysics-Bench, a benchmark of 50 research tasks across seven subdomains of physics…"
-  },
-  {
-    "id": "596c0f32",
-    "title": "GenByCode: Can Coding Agents Do the Job of Image Generation Models?",
-    "url": "https://arxiv.org/abs/2612.18142v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [],
-    "published": "2026-12-11T08:22:32.000Z",
-    "summary": "Recent work has explored the potential of coding agents for programmatic image generation with an inspectable creation process. However, prior benchmarks for programmatic drawing focus on structured graphics (e.g., icons, diagrams, charts, and 3D scenes) and assess them with for…"
-  },
-  {
-    "id": "fd598252",
-    "title": "Owl-AuraID 2.0: An Intelligent System for Scientific Understanding and Closed-Loop Instrumentation",
-    "url": "https://arxiv.org/abs/2612.17965v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [
-      "Measurement"
-    ],
-    "published": "2026-12-11T04:27:55.000Z",
-    "summary": "Scientific characterization relies heavily on expert operators to interpret intermediate measurements, adjust acquisition parameters, and coordinate complex instrument workflows. Although recent advances in multimodal foundation models and computer-use agents have enabled automa…"
-  },
-  {
     "id": "b59d9bc5",
     "title": "U.S. and Plaintiff States v. Cal-Maine Foods, Inc., et al.",
     "url": "https://www.justice.gov/atr/case/us-and-plaintiff-states-v-cal-maine-foods-inc-et-al",
@@ -552,44 +328,6 @@
     "summary": "Documents filed on December 10, 2026 Response of United States to Public Comments on the Proposed Final Judgment Exhibit A - Compilation of Substantially Similar Individual Comments Exhibit B - Comment from Food & Water Watch Exhibit C - Comment from Farm Action Exhibit D - Comm…"
   },
   {
-    "id": "1b70ba99",
-    "title": "DIET-PATE: PATE without Public In-Distribution Data for Centralized and Distributed Private Learning",
-    "url": "https://arxiv.org/abs/2612.17707v2",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [],
-    "published": "2026-12-10T21:49:47.000Z",
-    "summary": "PATE (Private Aggregation of Teacher Ensembles) is a canonical framework for differentially private learning, but it depends on unlabeled public data from the same distribution as the private training data. This requirement is often unrealistic in sensitive domains and limits th…"
-  },
-  {
-    "id": "593e0bdd",
-    "title": "Physics First Exam: Can Frontier Agents Complete Foundational Physics Experiments?",
-    "url": "https://arxiv.org/abs/2612.17605v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [
-      "AI",
-      "Policy"
-    ],
-    "published": "2026-12-10T19:51:49.000Z",
-    "summary": "Physics advances through two complementary pillars: theory and experiment. Existing efforts to evaluate large language model (LLM) agents for physical law discovery largely focus on the theoretical pillar, where agents solve textbook problems or infer governing equations from pr…"
-  },
-  {
-    "id": "525f204f",
-    "title": "From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking",
-    "url": "https://arxiv.org/abs/2612.17179v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-12-10T17:41:48.000Z",
-    "summary": "Design verification is central to hardware development, where creating sufficient tests and closing design coverage remain key challenges. Existing post-training methods for LLM-based design verification pose testbench generation primarily as a stimulus-generation task optimizin…"
-  },
-  {
     "id": "a7c2de62",
     "title": "Beyond Traffic: How Publishers Can Grow Audience Value in 2027",
     "url": "https://www.indexexchange.com/2026/12/10/beyond-traffic-how-publishers-can-grow-audience-value-2027/",
@@ -599,53 +337,6 @@
     "tags": [],
     "published": "2026-12-10T16:03:54.000Z",
     "summary": "As organic search traffic declines, learn how publishers can plan for a successful 2027, from first-party data strategies to sell-side decisioning."
-  },
-  {
-    "id": "0d88f5d6",
-    "title": "When the Gain Is in the Ruler: Criteria, Sampling, and Models: Quantifying Measurement Sensitivity in Post-Training and Agent Evaluation",
-    "url": "https://arxiv.org/abs/2612.16742v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [
-      "Measurement",
-      "Policy"
-    ],
-    "published": "2026-12-10T13:19:36.000Z",
-    "summary": "In industrial post-training, evaluation scores directly govern operational decisions: whether to collect data, revise a recipe, or deploy a checkpoint. We analyze four recurring measurement failure modes in a production multi-document audit agent and its post-training stack, whe…"
-  },
-  {
-    "id": "c729b0f2",
-    "title": "AutoMind-DCAD: Precise Geometric Question Answering on Engineering Drawings with DXF-Native Geometric Understanding",
-    "url": "https://arxiv.org/abs/2612.16158v2",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [],
-    "published": "2026-12-10T05:44:55.000Z",
-    "summary": "Vision-language models struggle to recover precise geometry from rasterized engineering drawings. We introduce AutoMind-DCAD, which combines rendered drawings with their native Drawing Exchange Format (DXF) representations for geometric question answering. DXF entities are seria…"
-  },
-  {
-    "id": "55f9da44",
-    "title": "Finding Your Mastery Frontier: Prerequisite Graphs for Shorter Cold-Start Placement on Generated Course Ontologies",
-    "url": "https://arxiv.org/abs/2612.15994v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [],
-    "published": "2026-12-10T02:00:49.000Z",
-    "summary": "Adaptive learning systems need to place learners at useful starting points without making them repeat material they already know or advancing them beyond unmet prerequisites. We study cold-start placement on generated prerequisite graphs, where the goal is to identify the set of…"
-  },
-  {
-    "id": "bb8bcaad",
-    "title": "Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider Study of Code Mode",
-    "url": "https://arxiv.org/abs/2612.15434v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [],
-    "published": "2026-12-09T18:33:26.000Z",
-    "summary": "Agent benchmarks now report dollars beside accuracy, but cost is usually estimated from token counts and one provider's price list, on one task suite, in one run and one execution order. We compared code mode (programmatic tool calling) against native tool calling across six mod…"
   },
   {
     "id": "cb433a3c",
