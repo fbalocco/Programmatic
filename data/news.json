@@ -1,5 +1,42 @@
 [
   {
+    "id": "caa4199e",
+    "title": "Building The ‘Fully Realized’ Ad Stack",
+    "url": "https://www.adexchanger.com/adexchanger-talks/building-the-fully-realized-ad-stack/",
+    "source": "AdExchanger",
+    "sourceId": "adexchanger",
+    "category": "Industry",
+    "tags": [
+      "Policy"
+    ],
+    "published": "2026-12-22T06:15:23.000Z",
+    "summary": "The ad industry’s oldest and still unsolved complaint – that half the money spent on advertising is wasted, we just don’t know which half – is widely credited to department store magnate John Wanamaker, who has presumably been tossing in his grave for the past century. Rob Emric…"
+  },
+  {
+    "id": "c1032eef",
+    "title": "Googlers Caught Accidentally Being Honest; What’s Behind YouTube’s Shrinking CPMs",
+    "url": "https://www.adexchanger.com/daily-news-roundup/tuesday-22122026/",
+    "source": "AdExchanger",
+    "sourceId": "adexchanger",
+    "category": "Industry",
+    "tags": [
+      "AI"
+    ],
+    "published": "2026-12-22T05:03:55.000Z",
+    "summary": "Google's now-deleted blog post on AI search; how much views really matter in creator marketing; and Muse's new feature for personalized ads on Meta. The post Googlers Caught Accidentally Being Honest; What’s Behind YouTube’s Shrinking CPMs appeared first on AdExchanger."
+  },
+  {
+    "id": "98021c36",
+    "title": "Ad Tech Briefing: As AppLovin prepares to buy Criteo, will it want to sell off some of its assets?",
+    "url": "https://digiday.com/media-buying/ad-tech-briefing-as-applovin-prepares-to-buy-criteo-will-it-want-to-sell-off-some-of-its-assets/",
+    "source": "Digiday",
+    "sourceId": "digiday",
+    "category": "Industry",
+    "tags": [],
+    "published": "2026-12-22T05:01:00.000Z",
+    "summary": "AppLovin’s $1.5 billion offer for Criteo raises questions about the future of its IPONWEB assets, previously linked to a Comcast-owned FreeWheel."
+  },
+  {
     "id": "ae61917e",
     "title": "Advertisers are shifting from what consumers did to what households are likely to do next",
     "url": "https://digiday.com/sponsored/advertisers-are-shifting-from-what-consumers-did-to-what-households-are-likely-to-do-next/",
@@ -64,6 +101,50 @@
     "summary": "How brands and agencies are reshaping the programmatic supply chain."
   },
   {
+    "id": "8fe29451",
+    "title": "ThreadAtlas: A Provenance-Preserving Knowledge Graph Framework for Retrieval-Augmented Generation",
+    "url": "https://arxiv.org/abs/2612.33760v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [],
+    "published": "2026-12-21T00:01:46.000Z",
+    "summary": "Language model constructed knowledge graphs increasingly power retrieval-augmented generation (RAG), yet fact extraction, entity merging, and summarization frequently sever claims from their supporting evidence, obstructing model and human verification. We present ThreadAtlas, a…"
+  },
+  {
+    "id": "66b11240",
+    "title": "W3B: Recreating Legacy Enterprise Software to Benchmark Web Agents",
+    "url": "https://arxiv.org/abs/2612.33378v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [],
+    "published": "2026-12-20T15:17:07.000Z",
+    "summary": "Many organizations continue to rely on legacy enterprise software, and it is unclear how well current web agents can navigate these systems. Their limited availability in public data is a major complication. While it is possible to recreate legacy applications using human expert…"
+  },
+  {
+    "id": "d11f8838",
+    "title": "DuplexCUA-Bench: Benchmarking Full-Duplex Voice Agents for Computer Use",
+    "url": "https://arxiv.org/abs/2612.32416v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [],
+    "published": "2026-12-19T17:17:49.000Z",
+    "summary": "Recent advances in full-duplex speech models and computer-use agents have opened up new possibilities for continuous human-agent interaction. Through speech, users can guide, correct, or redirect agents while they perform computer tasks. However, existing benchmarks provide limi…"
+  },
+  {
+    "id": "ee44f356",
+    "title": "Skill2Env: Reinforcing Agents with Collective Skills",
+    "url": "https://arxiv.org/abs/2612.31936v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [],
+    "published": "2026-12-19T04:24:23.000Z",
+    "summary": "We introduce Skill2Env, a human-aligned and scalable data recipe for modern agentic RL. The path to safe superintelligence requires behavioral alignment with collective human values and expertise. Public Agent Skills provide a promising source of this supervision---they represen…"
+  },
+  {
     "id": "9ccc1700",
     "title": "U.S. and Plaintiff States v. Google LLC [2020]",
     "url": "https://www.justice.gov/atr/case/us-and-plaintiff-states-v-google-llc",
@@ -75,6 +156,17 @@
     ],
     "published": "2026-12-19T03:18:01.000Z",
     "summary": "Documents filed on December 15, 2026 Joint Status Report Attachment 1 [Template] Qualified Competitor Web Search Index and User-Side Data Sharing Agreement Exhibit 5 Plaintiffs' Joint Updated Recommendation for Template Search and Search Text Ads Syndication License Agreement [R…"
+  },
+  {
+    "id": "7da81324",
+    "title": "From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift",
+    "url": "https://arxiv.org/abs/2612.31817v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [],
+    "published": "2026-12-19T01:12:38.000Z",
+    "summary": "LoRA fine-tuning rapidly adapts open-weight language models to new domains, but often harms general reasoning, instruction following, and safety alignment. Recent weight-space programming agents perform gradient-free weight updates based on internal activations to correct small…"
   },
   {
     "id": "06cf644e",
@@ -234,31 +326,6 @@
     "summary": "As LLM-based agents advance in autonomous search, web browsing, and tool use, browsers and web tools have become critical infrastructure connecting agents to the open Web. To systematically evaluate their capabilities, we introduce Webstone (https://github.com/lexmount/webstone)…"
   },
   {
-    "id": "a1ef0822",
-    "title": "What 2026 Taught Us About AI And CTV",
-    "url": "https://www.adexchanger.com/the-big-story/what-2026-taught-us-about-ai-and-ctv/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [
-      "CTV",
-      "AI"
-    ],
-    "published": "2026-12-17T13:00:22.000Z",
-    "summary": "In a year chock-full of news about AI and CTV, how did it all fit together? For our final new Big Story episode of the year, we help our listeners make sense of 2026 and understand what to pay attention to as we enter 2027. First up, AI has been the trend of the year. […] The po…"
-  },
-  {
-    "id": "6251dc3e",
-    "title": "The Unfinished Business Of Media Convergence",
-    "url": "https://www.adexchanger.com/content-studio/the-unfinished-business-of-media-convergence/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [],
-    "published": "2026-12-17T13:00:17.000Z",
-    "summary": "Advertisers today want to buy audiences instead of channels or properties. And whether it’s digital or linear, they expect the buying experience to be equally simple and straightforward. Those expectations are changing how media companies sell on the front end, but how they oper…"
-  },
-  {
     "id": "05ad7642",
     "title": "Regulation-Constrained Multi-Stage Stochastic Decision Learning for Strategic Retailers",
     "url": "https://arxiv.org/abs/2612.28475v1",
@@ -406,17 +473,6 @@
     "summary": "Explore the latest Chrome Web Store updates, including API v2 expansion, Editors' choice, dark mode, privacy changes, and expanded country support."
   },
   {
-    "id": "b009284e",
-    "title": "Why Dentsu’s iProspect sees PMPs taking 70% of programmatic spend for some clients",
-    "url": "https://digiday.com/media-buying/why-dentsus-iprospect-sees-pmps-taking-70-of-programmatic-spend-for-some-clients/",
-    "source": "Digiday",
-    "sourceId": "digiday",
-    "category": "Industry",
-    "tags": [],
-    "published": "2026-12-16T05:01:00.000Z",
-    "summary": "Sell-side decisioning is starting to speed things up and Dentsu’s iProspect plans to go a lot further on it next year,"
-  },
-  {
     "id": "e0d38c3a",
     "title": "Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request",
     "url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en",
@@ -519,6 +575,19 @@
     "summary": "Building upon Multimodal Large Language Models (MLLMs), visual agents have attracted much attention in the 3D spatial intelligence research community. However, existing works typically expose low-level computer vision APIs and complex geometric calculations directly to MLLMs, re…"
   },
   {
+    "id": "6c0135ac",
+    "title": "Look Before You Code: Visual Priors for Agentic Image Generation",
+    "url": "https://arxiv.org/abs/2612.32791v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [
+      "AI"
+    ],
+    "published": "2026-12-13T07:21:53.000Z",
+    "summary": "Code-driven image generation seeks to combine programmatic control with generative visual richness. However, text-only programs can impose simplistic layouts, while image-based rendering can inherit schematic appearance or alter the intended structure. We present VisCode, a fram…"
+  },
+  {
     "id": "241b0c49",
     "title": "Debate, Distill, Deploy: LLM-Generated Product Titles in Web-Scale E-Commerce Advertising",
     "url": "https://arxiv.org/abs/2612.19625v1",
@@ -570,19 +639,6 @@
     "summary": "Recent work has explored the potential of coding agents for programmatic image generation with an inspectable creation process. However, prior benchmarks for programmatic drawing focus on structured graphics (e.g., icons, diagrams, charts, and 3D scenes) and assess them with for…"
   },
   {
-    "id": "fd598252",
-    "title": "Owl-AuraID 2.0: An Intelligent System for Scientific Understanding and Closed-Loop Instrumentation",
-    "url": "https://arxiv.org/abs/2612.17965v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [
-      "Measurement"
-    ],
-    "published": "2026-12-11T04:27:55.000Z",
-    "summary": "Scientific characterization relies heavily on expert operators to interpret intermediate measurements, adjust acquisition parameters, and coordinate complex instrument workflows. Although recent advances in multimodal foundation models and computer-use agents have enabled automa…"
-  },
-  {
     "id": "b59d9bc5",
     "title": "U.S. and Plaintiff States v. Cal-Maine Foods, Inc., et al.",
     "url": "https://www.justice.gov/atr/case/us-and-plaintiff-states-v-cal-maine-foods-inc-et-al",
@@ -596,44 +652,6 @@
     "summary": "Documents filed on December 10, 2026 Response of United States to Public Comments on the Proposed Final Judgment Exhibit A - Compilation of Substantially Similar Individual Comments Exhibit B - Comment from Food & Water Watch Exhibit C - Comment from Farm Action Exhibit D - Comm…"
   },
   {
-    "id": "1b70ba99",
-    "title": "DIET-PATE: PATE without Public In-Distribution Data for Centralized and Distributed Private Learning",
-    "url": "https://arxiv.org/abs/2612.17707v2",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [],
-    "published": "2026-12-10T21:49:47.000Z",
-    "summary": "PATE (Private Aggregation of Teacher Ensembles) is a canonical framework for differentially private learning, but it depends on unlabeled public data from the same distribution as the private training data. This requirement is often unrealistic in sensitive domains and limits th…"
-  },
-  {
-    "id": "593e0bdd",
-    "title": "Physics First Exam: Can Frontier Agents Complete Foundational Physics Experiments?",
-    "url": "https://arxiv.org/abs/2612.17605v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [
-      "AI",
-      "Policy"
-    ],
-    "published": "2026-12-10T19:51:49.000Z",
-    "summary": "Physics advances through two complementary pillars: theory and experiment. Existing efforts to evaluate large language model (LLM) agents for physical law discovery largely focus on the theoretical pillar, where agents solve textbook problems or infer governing equations from pr…"
-  },
-  {
-    "id": "525f204f",
-    "title": "From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking",
-    "url": "https://arxiv.org/abs/2612.17179v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-12-10T17:41:48.000Z",
-    "summary": "Design verification is central to hardware development, where creating sufficient tests and closing design coverage remain key challenges. Existing post-training methods for LLM-based design verification pose testbench generation primarily as a stimulus-generation task optimizin…"
-  },
-  {
     "id": "a7c2de62",
     "title": "Beyond Traffic: How Publishers Can Grow Audience Value in 2027",
     "url": "https://www.indexexchange.com/2026/12/10/beyond-traffic-how-publishers-can-grow-audience-value-2027/",
@@ -643,31 +661,6 @@
     "tags": [],
     "published": "2026-12-10T16:03:54.000Z",
     "summary": "As organic search traffic declines, learn how publishers can plan for a successful 2027, from first-party data strategies to sell-side decisioning."
-  },
-  {
-    "id": "0d88f5d6",
-    "title": "When the Gain Is in the Ruler: Criteria, Sampling, and Models: Quantifying Measurement Sensitivity in Post-Training and Agent Evaluation",
-    "url": "https://arxiv.org/abs/2612.16742v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [
-      "Measurement",
-      "Policy"
-    ],
-    "published": "2026-12-10T13:19:36.000Z",
-    "summary": "In industrial post-training, evaluation scores directly govern operational decisions: whether to collect data, revise a recipe, or deploy a checkpoint. We analyze four recurring measurement failure modes in a production multi-document audit agent and its post-training stack, whe…"
-  },
-  {
-    "id": "c729b0f2",
-    "title": "AutoMind-DCAD: Precise Geometric Question Answering on Engineering Drawings with DXF-Native Geometric Understanding",
-    "url": "https://arxiv.org/abs/2612.16158v2",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [],
-    "published": "2026-12-10T05:44:55.000Z",
-    "summary": "Vision-language models struggle to recover precise geometry from rasterized engineering drawings. We introduce AutoMind-DCAD, which combines rendered drawings with their native Drawing Exchange Format (DXF) representations for geometric question answering. DXF entities are seria…"
   },
   {
     "id": "cb433a3c",
