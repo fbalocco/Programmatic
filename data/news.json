@@ -1,5 +1,18 @@
 [
   {
+    "id": "982fc97e",
+    "title": "How The Business Of Streaming TV Will Transform In 2027",
+    "url": "https://www.adexchanger.com/content-studio/how-the-business-of-streaming-tv-will-transform-in-2027/",
+    "source": "AdExchanger",
+    "sourceId": "adexchanger",
+    "category": "Industry",
+    "tags": [
+      "CTV"
+    ],
+    "published": "2026-12-22T13:00:28.000Z",
+    "summary": "2026 was a big year for streaming TV, with continued audience growth, major live sports moments and advances in advertising. As the industry matures, the focus is shifting toward getting value out of that growth, from improving monetization and advertising effectiveness to build…"
+  },
+  {
     "id": "caa4199e",
     "title": "Building The ‘Fully Realized’ Ad Stack",
     "url": "https://www.adexchanger.com/adexchanger-talks/building-the-fully-realized-ad-stack/",
@@ -49,6 +62,56 @@
     ],
     "published": "2026-12-21T18:51:02.000Z",
     "summary": "Evan Rutchik, president and Chief Strategy Officer, Viamedia.ai Digital advertising treats intent as something a consumer leaves behind: a click, a search, a product page viewed for a few seconds. Those traces are collected, attached to a cookie or an ID and labeled an in-market…"
+  },
+  {
+    "id": "f56797aa",
+    "title": "CloudOpsBench: Evaluating AI Agents on Real-World Cloud Operations Tasks",
+    "url": "https://arxiv.org/abs/2612.35297v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [
+      "AI"
+    ],
+    "published": "2026-12-21T17:32:37.000Z",
+    "summary": "AI agents excel at programming tasks, but whether they can perform DevOps engineering, a coding-adjacent task, remains unclear. We present CloudOpsBench, a benchmark of 45 cloud operations tasks ranging from decommissioning projects, securing access, migrating services, configur…"
+  },
+  {
+    "id": "40763c6e",
+    "title": "Synthetic-to-real machine learning enables retrieval of forest leaf area index from UAV LiDAR",
+    "url": "https://arxiv.org/abs/2612.35271v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [
+      "AI"
+    ],
+    "published": "2026-12-21T17:21:53.000Z",
+    "summary": "Leaf area index (LAI) is a key input for modeling radiative transfer through forest canopies and ecosystem processes such as photosynthesis and transpiration. However, LAI and its vertical profile cannot be measured directly in the field at stand scale. With advances in procedur…"
+  },
+  {
+    "id": "8e18cf5d",
+    "title": "aviary: A Modular Framework for ML Inference on Geospatial Data",
+    "url": "https://arxiv.org/abs/2612.35014v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [
+      "AI"
+    ],
+    "published": "2026-12-21T15:26:58.000Z",
+    "summary": "Geospatial data has become increasingly available, while advances in Machine Learning (ML) have substantially improved the ability to derive meaningful insights from such data. However, the operationalization of geospatial ML models remains inefficient and fragmented. It often r…"
+  },
+  {
+    "id": "dde48836",
+    "title": "DroidForge: An Agentic Framework to Generate GUI Interaction Trajectories for Task Automation",
+    "url": "https://arxiv.org/abs/2612.34342v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [],
+    "published": "2026-12-21T09:06:12.000Z",
+    "summary": "GUI agents powered by vision-language models offer a promising approach to automating tasks through graphical interfaces. Training these agents requires interaction trajectories, collected through either distillation or discovery. Yet before any trajectory can be generated, a ta…"
   },
   {
     "id": "aa780988",
@@ -291,17 +354,6 @@
     "summary": ""
   },
   {
-    "id": "1fe7afe0",
-    "title": "It’s Official: The Trade Desk Sunsets Solimar",
-    "url": "https://www.adexchanger.com/programmatic/its-official-the-trade-desk-sunsets-solimar/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [],
-    "published": "2026-12-17T14:00:42.000Z",
-    "summary": "So long, Solimar! We hardly knew ye. The Trade Desk announced Thursday that it’s discontinuing Solimar, the user interface introduced to great fanfare in 2021. The DSP is now pushing all accounts over to its Kokai interface, which was launched in 2023 and was slower to be embrac…"
-  },
-  {
     "id": "bd185896",
     "title": "2026 and the Rise of Collective Intelligence",
     "url": "https://www.indexexchange.com/2026/12/17/2026-and-the-rise-of-collective-intelligence/",
@@ -425,9 +477,9 @@
     "summary": "Language-based task specifications offer an intuitive way to instruct robots in human-centric environments, yet some instructions map cleanly to verifiable goal conditions while others carry unspoken preferences that are hard to formalize programmatically and hence require expen…"
   },
   {
-    "id": "d0aff4b1",
+    "id": "cdafeff8",
     "title": "Scaling Unattended Evolution of Robot-Use Agents in the Real World",
-    "url": "https://arxiv.org/abs/2612.27471v1",
+    "url": "https://arxiv.org/abs/2612.27471v2",
     "source": "arXiv (ad auctions / RTB / programmatic)",
     "sourceId": "arxiv-ad-auctions",
     "category": "Research",
@@ -586,57 +638,6 @@
     ],
     "published": "2026-12-13T07:21:53.000Z",
     "summary": "Code-driven image generation seeks to combine programmatic control with generative visual richness. However, text-only programs can impose simplistic layouts, while image-based rendering can inherit schematic appearance or alter the intended structure. We present VisCode, a fram…"
-  },
-  {
-    "id": "241b0c49",
-    "title": "Debate, Distill, Deploy: LLM-Generated Product Titles in Web-Scale E-Commerce Advertising",
-    "url": "https://arxiv.org/abs/2612.19625v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [
-      "RTB",
-      "AI"
-    ],
-    "published": "2026-12-12T04:09:54.000Z",
-    "summary": "Large language models (LLMs) can tailor Product Listing Ad (PLA) titles to surface catalog attributes relevant to a shopper's query, yet running an LLM inside a live ad auction violates strict latency and compute budgets. We present AI Retail Ads (AIRA), a deployed system that g…"
-  },
-  {
-    "id": "c3de5a7a",
-    "title": "Martelo-1: A Small Decision Model for Brazilian Portuguese",
-    "url": "https://arxiv.org/abs/2612.19516v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-12-12T00:41:50.000Z",
-    "summary": "Decision models provide an alternative to generative language models for tasks whose answers come from a fixed set of options. Their ability to perform new tasks without task-specific fine-tuning makes them particularly appealing for languages such as Brazilian Portuguese, where…"
-  },
-  {
-    "id": "ba1ee093",
-    "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
-    "url": "https://arxiv.org/abs/2612.18501v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-12-11T13:36:29.000Z",
-    "summary": "Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhysics-Bench, a benchmark of 50 research tasks across seven subdomains of physics…"
-  },
-  {
-    "id": "596c0f32",
-    "title": "GenByCode: Can Coding Agents Do the Job of Image Generation Models?",
-    "url": "https://arxiv.org/abs/2612.18142v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [],
-    "published": "2026-12-11T08:22:32.000Z",
-    "summary": "Recent work has explored the potential of coding agents for programmatic image generation with an inspectable creation process. However, prior benchmarks for programmatic drawing focus on structured graphics (e.g., icons, diagrams, charts, and 3D scenes) and assess them with for…"
   },
   {
     "id": "b59d9bc5",
