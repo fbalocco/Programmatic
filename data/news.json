@@ -1,16 +1,27 @@
 [
   {
-    "id": "982fc97e",
-    "title": "How The Business Of Streaming TV Will Transform In 2027",
-    "url": "https://www.adexchanger.com/content-studio/how-the-business-of-streaming-tv-will-transform-in-2027/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
+    "id": "0f3df5e9",
+    "title": "Digiday’s holiday menu: If the platforms were cocktails",
+    "url": "https://digiday.com/marketing/digidays-holiday-menu-if-the-platforms-were-cocktails/",
+    "source": "Digiday",
+    "sourceId": "digiday",
     "category": "Industry",
+    "tags": [],
+    "published": "2026-12-23T05:01:00.000Z",
+    "summary": "Shaken, stirred and served with a garnish of ad tech drama"
+  },
+  {
+    "id": "642c5dbc",
+    "title": "HikmaProf: Design and Evaluation of an Integrated Generative AI Framework for Automated Multimodal Educational Content Generation",
+    "url": "https://arxiv.org/abs/2612.36904v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
     "tags": [
-      "CTV"
+      "AI"
     ],
-    "published": "2026-12-22T13:00:28.000Z",
-    "summary": "2026 was a big year for streaming TV, with continued audience growth, major live sports moments and advances in advertising. As the industry matures, the focus is shifting toward getting value out of that growth, from improving monetization and advertising effectiveness to build…"
+    "published": "2026-12-22T12:20:03.000Z",
+    "summary": "Transforming academic documents into classroom-ready materials remains a labor-intensive process that limits the scalability of personalized education. Existing AI-powered tools address isolated stages of this pipeline, slide design, narration, or assessment generation, but none…"
   },
   {
     "id": "ebd14164",
@@ -27,30 +38,26 @@
     "summary": "Today, the Justice Department filed a statement of interest in Latham Quality, Inc. v. Bayer AG, et al., pending in the U.S. District Court for the Eastern District of Missouri. The statement of interest calls for an interpretation of antitrust law that protects competition in t…"
   },
   {
-    "id": "caa4199e",
-    "title": "Building The ‘Fully Realized’ Ad Stack",
-    "url": "https://www.adexchanger.com/adexchanger-talks/building-the-fully-realized-ad-stack/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [
-      "Policy"
-    ],
-    "published": "2026-12-22T06:15:23.000Z",
-    "summary": "The ad industry’s oldest and still unsolved complaint – that half the money spent on advertising is wasted, we just don’t know which half – is widely credited to department store magnate John Wanamaker, who has presumably been tossing in his grave for the past century. Rob Emric…"
+    "id": "80c5dac4",
+    "title": "TempoPlan: Programmatic Task Planning with Online Scene Adaptation for Laboratory Robotics",
+    "url": "https://arxiv.org/abs/2612.36513v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [],
+    "published": "2026-12-22T08:11:05.000Z",
+    "summary": "Robotic manipulation in biomedical laboratories must accommodate changes in object and equipment layouts while completing tasks within platform-defined deadlines. Demonstration-trained policies often require task-specific trajectories and fine-tuning to extend task coverage. Cod…"
   },
   {
-    "id": "c1032eef",
-    "title": "Googlers Caught Accidentally Being Honest; What’s Behind YouTube’s Shrinking CPMs",
-    "url": "https://www.adexchanger.com/daily-news-roundup/tuesday-22122026/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-12-22T05:03:55.000Z",
-    "summary": "Google's now-deleted blog post on AI search; how much views really matter in creator marketing; and Muse's new feature for personalized ads on Meta. The post Googlers Caught Accidentally Being Honest; What’s Behind YouTube’s Shrinking CPMs appeared first on AdExchanger."
+    "id": "94ee848f",
+    "title": "CloudDBOpsBench: Fine-Grained Process Evaluation of Agents for Cloud Database Operations",
+    "url": "https://arxiv.org/abs/2612.36383v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [],
+    "published": "2026-12-22T06:29:35.000Z",
+    "summary": "Evaluating agents for cloud database operations requires both realistic cloud-service tasks and fine-grained assessment of their execution processes. However, existing interactive benchmarks primarily focus on DBMS-level operations and end-to-end outcomes, leaving cloud-specific…"
   },
   {
     "id": "98021c36",
@@ -62,6 +69,30 @@
     "tags": [],
     "published": "2026-12-22T05:01:00.000Z",
     "summary": "AppLovin’s $1.5 billion offer for Criteo raises questions about the future of its IPONWEB assets, previously linked to a Comcast-owned FreeWheel."
+  },
+  {
+    "id": "2477ba8e",
+    "title": "Scaling by Structure: The Champion Solution to the 2026 BEHAVIOR Challenge",
+    "url": "https://arxiv.org/abs/2612.35965v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [
+      "AI"
+    ],
+    "published": "2026-12-21T22:45:30.000Z",
+    "summary": "What forms can scaling take in embodied intelligence? Modern discussions of scaling have largely centered on increasing training data, neural network size, and computation. Yet an earlier tradition in symbolic AI pursued a complementary route: expanding the knowledge, rules, and…"
+  },
+  {
+    "id": "78b43984",
+    "title": "Think in Language, Act in Code: Searching Programmatic Policies via Natural Language",
+    "url": "https://arxiv.org/abs/2612.35844v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [],
+    "published": "2026-12-21T20:56:14.000Z",
+    "summary": "Programmatic policies offer an appealing representation for reinforcement learning because they can translate the general knowledge encoded in foundation models into functions that issue low-level actions in the environment. However, synthesizing effective programs through inter…"
   },
   {
     "id": "ae61917e",
@@ -126,43 +157,6 @@
     "tags": [],
     "published": "2026-12-21T09:06:12.000Z",
     "summary": "GUI agents powered by vision-language models offer a promising approach to automating tasks through graphical interfaces. Training these agents requires interaction trajectories, collected through either distillation or discovery. Yet before any trajectory can be generated, a ta…"
-  },
-  {
-    "id": "aa780988",
-    "title": "Top 10 Stories of 2026: Agentic Buys, Acquisitions And Apple’s Blocklist",
-    "url": "https://www.adexchanger.com/platforms/top-10-stories-of-2026-agentic-buys-acquisitions-and-apples-blocklist/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [],
-    "published": "2026-12-21T06:00:13.000Z",
-    "summary": "When platforms make changes, everyone in the industry pays attention.This year, Apple quietly implemented a blocklist that turned heads and upended the industry. Beyond Apple, acquisition articles reigned supreme. The post Top 10 Stories of 2026: Agentic Buys, Acquisitions And A…"
-  },
-  {
-    "id": "b6c5e8a4",
-    "title": "Social Media-Esque Performance Optimization Helped The Irish Times Grow New Advertiser Spend By Double Digits",
-    "url": "https://www.adexchanger.com/publishers/social-media-esque-performance-optimization-helped-the-irish-times-grow-new-advertiser-spend-by-double-digits/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-12-21T05:35:12.000Z",
-    "summary": "Digital publishers have a new philosophy for competing with social media over ad revenue: If you can’t beat ’em, copy ’em. For years, AI-powered performance algorithms have helped social platforms gobble up a bigger share of the ad budgets that used to flow to the open web. But…"
-  },
-  {
-    "id": "6782aff1",
-    "title": "Google Is The Doctor Doom Of The MCP; The People Behind OpenAI Ads",
-    "url": "https://www.adexchanger.com/daily-news-roundup/monday-21122026/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [
-      "Policy"
-    ],
-    "published": "2026-12-21T05:03:16.000Z",
-    "summary": "Google loses a battle to SERP; OpenAI is hiring for more ads experts; and ChatGPT is courting marketers for customers, too. The post Google Is The Doctor Doom Of The MCP; The People Behind OpenAI Ads appeared first on AdExchanger."
   },
   {
     "id": "c34645aa",
@@ -235,9 +229,9 @@
     "summary": "Documents filed on December 15, 2026 Joint Status Report Attachment 1 [Template] Qualified Competitor Web Search Index and User-Side Data Sharing Agreement Exhibit 5 Plaintiffs' Joint Updated Recommendation for Template Search and Search Text Ads Syndication License Agreement [R…"
   },
   {
-    "id": "7da81324",
+    "id": "80a817dd",
     "title": "From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift",
-    "url": "https://arxiv.org/abs/2612.31817v1",
+    "url": "https://arxiv.org/abs/2612.31817v2",
     "source": "arXiv (ad auctions / RTB / programmatic)",
     "sourceId": "arxiv-ad-auctions",
     "category": "Research",
@@ -268,52 +262,6 @@
     "tags": [],
     "published": "2026-12-18T12:00:00.000Z",
     "summary": "When I look back on the year that has just gone by, the first thing that comes to mind is how the interplay between digital innovation and fundamental rights has grown ever more critical. The rapid evolution of technology, coupled with geopolitical changes, underscores the need…"
-  },
-  {
-    "id": "8a2bfe90",
-    "title": "Brand Sponsors In My Microdrama? It’s More Likely Than You Think",
-    "url": "https://www.adexchanger.com/streamlined/brand-sponsors-in-my-microdrama-its-more-likely-than-you-think/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [],
-    "published": "2026-12-18T06:00:24.000Z",
-    "summary": "Hollywood seems particularly enamored with microdramas and other forms of vertical content right now. But increasingly, so are brands and advertisers, who have started experimenting with their own content production as a way to promote themselves and their products on social med…"
-  },
-  {
-    "id": "5d5939fb",
-    "title": "Comic: Santa Claude Is Coming To Town",
-    "url": "https://www.adexchanger.com/comic-strip/comic-santa-claude-is-coming-to-town/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [],
-    "published": "2026-12-18T05:15:20.000Z",
-    "summary": "Enjoy this weekly comic strip from AdExchanger.com that highlights the digital advertising ecosystem … and happy holidays! The post Comic: Santa Claude Is Coming To Town appeared first on AdExchanger."
-  },
-  {
-    "id": "859d30c2",
-    "title": "The Hunt For Copyrighted Treasure; Sales And Marketing, Part Of A Balanced Breakfast",
-    "url": "https://www.adexchanger.com/daily-news-roundup/friday-18122026/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-12-18T05:03:01.000Z",
-    "summary": "How do AI companies keep getting away with copyright infringement? Plus: General Mills unifies its sales and marketing. The post The Hunt For Copyrighted Treasure; Sales And Marketing, Part Of A Balanced Breakfast appeared first on AdExchanger."
-  },
-  {
-    "id": "7a00ea4b",
-    "title": "AppLovin And Criteo Have A Deal, But Can They Make It Happen?",
-    "url": "https://www.adexchanger.com/mobile/applovin-and-criteo-have-a-deal-but-can-they-make-it-happen/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [],
-    "published": "2026-12-17T20:52:23.000Z",
-    "summary": "AppLovin gave a major end-of-year shake-up to the ecommerce advertising world yesterday when it announced it had a deal to acquire the French-founded ad tech company Criteo. The “contemplated acquisition,” as AppLovin is calling it, would value Criteo at about $1.5 billion. The…"
   },
   {
     "id": "8defae87",
@@ -576,43 +524,6 @@
     "summary": "Self-play has emerged as a key paradigm for large language models to achieve recursive self-improvement through self-generated reasoning tasks. However, existing self-play methods for vision-language models rely on external image collections or pseudo-labels. The reliance on pre…"
   },
   {
-    "id": "a824d272",
-    "title": "TradingTeam: Programmatic Multi-Agent Orchestration for Financial Decision Making",
-    "url": "https://arxiv.org/abs/2612.23566v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-12-15T01:56:22.000Z",
-    "summary": "Autonomous financial trading aims to make market-informed decisions that generate returns, imposing two competing requirements on large language model (LLM)-based agents: adapting to the external market dynamism of each trading day while preserving internal logic fidelity in how…"
-  },
-  {
-    "id": "456d747a",
-    "title": "An Interactive Simulation Benchmark for Sequential Diagnosis of Engineered Systems",
-    "url": "https://arxiv.org/abs/2612.22815v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-12-14T18:01:33.000Z",
-    "summary": "Diagnosis has a long and challenging history in AI. It is also of critical importance in the context of maintenance of equipment failures, where sequential diagnosis, identifying root causes through iterative probing of the failed system, is especially difficult as each test cha…"
-  },
-  {
-    "id": "04cef6bd",
-    "title": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle",
-    "url": "https://arxiv.org/abs/2612.22634v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [],
-    "published": "2026-12-14T16:34:10.000Z",
-    "summary": "Agentic systems make numerous local decisions throughout execution, such as skill selection, memory relevance, rubric grading, response verification, and safety checks. The rise of System-One decision models opens new opportunities for agents in both efficiency and effectiveness…"
-  },
-  {
     "id": "c5e97c58",
     "title": "Is EU Privacy Law Ready for Physical AI?",
     "url": "https://techpolicy.press/is-eu-privacy-law-ready-for-physical-ai",
@@ -626,32 +537,6 @@
     ],
     "published": "2026-12-14T09:29:00.000Z",
     "summary": ""
-  },
-  {
-    "id": "be020c48",
-    "title": "CogSpace: Unleashing Spatial Intelligence in MLLMs via Decoupled Cognitive Agent",
-    "url": "https://arxiv.org/abs/2612.20859v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-12-13T15:13:36.000Z",
-    "summary": "Building upon Multimodal Large Language Models (MLLMs), visual agents have attracted much attention in the 3D spatial intelligence research community. However, existing works typically expose low-level computer vision APIs and complex geometric calculations directly to MLLMs, re…"
-  },
-  {
-    "id": "6c0135ac",
-    "title": "Look Before You Code: Visual Priors for Agentic Image Generation",
-    "url": "https://arxiv.org/abs/2612.32791v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-12-13T07:21:53.000Z",
-    "summary": "Code-driven image generation seeks to combine programmatic control with generative visual richness. However, text-only programs can impose simplistic layouts, while image-based rendering can inherit schematic appearance or alter the intended structure. We present VisCode, a fram…"
   },
   {
     "id": "b59d9bc5",
