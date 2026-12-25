@@ -1,5 +1,40 @@
 [
   {
+    "id": "6ff8876d",
+    "title": "As Amazon towers over retail media, Walmart is closing in with a bigger ad tech arsenal for 2027",
+    "url": "https://digiday.com/marketing/as-amazon-towers-over-retail-media-walmart-is-closing-in-with-a-bigger-ad-tech-arsenal-for-2027/",
+    "source": "Digiday",
+    "sourceId": "digiday",
+    "category": "Industry",
+    "tags": [
+      "Measurement"
+    ],
+    "published": "2026-12-25T05:01:00.000Z",
+    "summary": "Walmart’s ad business surges with Vizio, Vibe.co and new DSP ties, but Amazon still dominates and measurement gaps persist."
+  },
+  {
+    "id": "4a9d7e9d",
+    "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+    "url": "https://arxiv.org/abs/2612.41332v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [],
+    "published": "2026-12-24T17:55:10.000Z",
+    "summary": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts. We study this question t…"
+  },
+  {
+    "id": "d3cebb78",
+    "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+    "url": "https://arxiv.org/abs/2612.40783v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [],
+    "published": "2026-12-24T11:10:34.000Z",
+    "summary": "Reusing execution experience is valuable in embodied manipulation because it lets agents improve across episodes without exploring from scratch. However, existing agentic methods mostly summarize past trajectories as text while keeping sensing and control primitives fixed, leavi…"
+  },
+  {
     "id": "e1c1c848",
     "title": "All I Want For Christmas Is Parental Control Over Streaming Ads",
     "url": "https://www.adexchanger.com/on-tv-and-video/all-i-want-for-christmas-is-parental-control-over-streaming-ads/",
@@ -28,9 +63,9 @@
     "summary": "Google blocks agentic tools on certain platforms; AI isn't replacing agencies; and the sameness of AI marketing. The post Is Google Shutting Out AI Agents Or Not?; Agencies Stay Winning Against Agentic appeared first on AdExchanger."
   },
   {
-    "id": "af7f4c82",
+    "id": "ae7f4aef",
     "title": "Counting Deleted Prebid.js Plugins as Gone Misreads Their Survival",
-    "url": "https://arxiv.org/abs/2612.39680v1",
+    "url": "https://arxiv.org/abs/2612.39680v2",
     "source": "arXiv (ad auctions / RTB / programmatic)",
     "sourceId": "arxiv-ad-auctions",
     "category": "Research",
@@ -195,20 +230,6 @@
     "tags": [],
     "published": "2026-12-21T20:56:14.000Z",
     "summary": "Programmatic policies offer an appealing representation for reinforcement learning because they can translate the general knowledge encoded in foundation models into functions that issue low-level actions in the environment. However, synthesizing effective programs through inter…"
-  },
-  {
-    "id": "ae61917e",
-    "title": "Advertisers are shifting from what consumers did to what households are likely to do next",
-    "url": "https://digiday.com/sponsored/advertisers-are-shifting-from-what-consumers-did-to-what-households-are-likely-to-do-next/",
-    "source": "Digiday",
-    "sourceId": "digiday",
-    "category": "Industry",
-    "tags": [
-      "Privacy",
-      "AI"
-    ],
-    "published": "2026-12-21T18:51:02.000Z",
-    "summary": "Evan Rutchik, president and Chief Strategy Officer, Viamedia.ai Digital advertising treats intent as something a consumer leaves behind: a click, a search, a product page viewed for a few seconds. Those traces are collected, attached to a cookie or an ID and labeled an in-market…"
   },
   {
     "id": "f56797aa",
@@ -565,17 +586,6 @@
     "summary": "Language-based task specifications offer an intuitive way to instruct robots in human-centric environments, yet some instructions map cleanly to verifiable goal conditions while others carry unspoken preferences that are hard to formalize programmatically and hence require expen…"
   },
   {
-    "id": "cdafeff8",
-    "title": "Scaling Unattended Evolution of Robot-Use Agents in the Real World",
-    "url": "https://arxiv.org/abs/2612.27471v2",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [],
-    "published": "2026-12-16T19:53:04.000Z",
-    "summary": "Robot-use agents (RUAs) control robots by building and refining programmatic tools and distilling skills from experience, offering a path to continual self-improvement without retraining. In the real world, however, self-evolution faces four bottlenecks: manual scene resets, a s…"
-  },
-  {
     "id": "5600de13",
     "title": "EDPB adopts opinion on processing of personal data about criminal offences and approves French DPA “GDPR processor” certification criteria as European data protection seal",
     "url": "https://www.edpb.europa.eu/news/edpb-adopts-opinion-on-processing-of-personal-data-about-criminal-offences-and-approves-french_en",
@@ -587,17 +597,6 @@
     ],
     "published": "2026-12-16T12:00:00.000Z",
     "summary": "Brussels, 16 December – During its latest plenary, the EDPB has adopted an Opinion on Art.10 GDPR following an Art. 64(2) GDPR request to the Board by the Swedish Data Protection Authority (DPA). Art. 64(2) GDPR provides that any DPA can ask the Board to issue an opinion on matt…"
-  },
-  {
-    "id": "b0a3effd",
-    "title": "OpenMAPP Analysis Summary: a unified overview of analysis coverage in LHC reinterpretation tools",
-    "url": "https://arxiv.org/abs/2612.26379v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [],
-    "published": "2026-12-16T11:16:08.000Z",
-    "summary": "We present the OpenMAPP Analysis Summary, a tool for identifying the experimental analyses implemented in particle-physics reinterpretation frameworks. It aggregates the analysis lists published by the individual frameworks into a common database, supplemented with bibliographic…"
   },
   {
     "id": "5f6cd248",
