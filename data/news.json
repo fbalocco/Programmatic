@@ -35,34 +35,6 @@
     "summary": "Reusing execution experience is valuable in embodied manipulation because it lets agents improve across episodes without exploring from scratch. However, existing agentic methods mostly summarize past trajectories as text while keeping sensing and control primitives fixed, leavi…"
   },
   {
-    "id": "e1c1c848",
-    "title": "All I Want For Christmas Is Parental Control Over Streaming Ads",
-    "url": "https://www.adexchanger.com/on-tv-and-video/all-i-want-for-christmas-is-parental-control-over-streaming-ads/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [
-      "Privacy",
-      "Measurement",
-      "CTV"
-    ],
-    "published": "2026-12-24T05:35:11.000Z",
-    "summary": "For those of us who’ve spent our careers working in digital advertising, media and streaming, there’s plenty to wish for this Christmas: Greater transparency in programmatic. Better measurement standards. A more unified approach to consumer privacy. While I would happily welcome…"
-  },
-  {
-    "id": "b3662196",
-    "title": "Is Google Shutting Out AI Agents Or Not?; Agencies Stay Winning Against Agentic",
-    "url": "https://www.adexchanger.com/daily-news-roundup/thursday-24122026/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-12-24T05:03:28.000Z",
-    "summary": "Google blocks agentic tools on certain platforms; AI isn't replacing agencies; and the sameness of AI marketing. The post Is Google Shutting Out AI Agents Or Not?; Agencies Stay Winning Against Agentic appeared first on AdExchanger."
-  },
-  {
     "id": "ae7f4aef",
     "title": "Counting Deleted Prebid.js Plugins as Gone Misreads Their Survival",
     "url": "https://arxiv.org/abs/2612.39680v2",
@@ -74,30 +46,6 @@
     "summary": "A survival curve that ends a component's life at its first removal treats deleted as gone. I tested that reading on the git histories of 17 projects that keep modules in their own repository. In 16 of them it is safe. Of 1,625 removals, 35 (2%) were followed by a return, and at…"
   },
   {
-    "id": "2a9a1bbc",
-    "title": "What This Sports Media Startup Learned From Another’s Failure",
-    "url": "https://www.adexchanger.com/tv/what-this-sports-media-startup-learned-from-anothers-failure/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [],
-    "published": "2026-12-23T10:00:20.000Z",
-    "summary": "Meet Hooligan Sports, an Austin-based sports entertainment startup and creator network that is expanding its soccer content footprint while keeping in mind a cautionary tale about succeeding in the field. The post What This Sports Media Startup Learned From Another’s Failure app…"
-  },
-  {
-    "id": "4d2b549d",
-    "title": "OpenAI’s Ad Growth Stalls; Safari On The Global Privacy Control Bandwagon",
-    "url": "https://www.adexchanger.com/daily-news-roundup/wednesday-23122026/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [
-      "Privacy"
-    ],
-    "published": "2026-12-23T05:03:04.000Z",
-    "summary": "Bigger ≠ Better Despite the pomp and circumstance surrounding ChatGPT Ads, OpenAI’s key new revenue line is still scrabbling. Since launching in March, ChatGPT Ads has grown from 602 advertisers to more than 185,000, per research from Similarweb. To be fair, that’s a lot of new…"
-  },
-  {
     "id": "0f3df5e9",
     "title": "Digiday’s holiday menu: If the platforms were cocktails",
     "url": "https://digiday.com/marketing/digidays-holiday-menu-if-the-platforms-were-cocktails/",
@@ -107,19 +55,6 @@
     "tags": [],
     "published": "2026-12-23T05:01:00.000Z",
     "summary": "Shaken, stirred and served with a garnish of ad tech drama"
-  },
-  {
-    "id": "982fc97e",
-    "title": "How The Business Of Streaming TV Will Transform In 2027",
-    "url": "https://www.adexchanger.com/content-studio/how-the-business-of-streaming-tv-will-transform-in-2027/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [
-      "CTV"
-    ],
-    "published": "2026-12-22T13:00:28.000Z",
-    "summary": "2026 was a big year for streaming TV, with continued audience growth, major live sports moments and advances in advertising. As the industry matures, the focus is shifting toward getting value out of that growth, from improving monetization and advertising effectiveness to build…"
   },
   {
     "id": "642c5dbc",
@@ -169,32 +104,6 @@
     "tags": [],
     "published": "2026-12-22T06:29:35.000Z",
     "summary": "Evaluating agents for cloud database operations requires both realistic cloud-service tasks and fine-grained assessment of their execution processes. However, existing interactive benchmarks primarily focus on DBMS-level operations and end-to-end outcomes, leaving cloud-specific…"
-  },
-  {
-    "id": "caa4199e",
-    "title": "Building The ‘Fully Realized’ Ad Stack",
-    "url": "https://www.adexchanger.com/adexchanger-talks/building-the-fully-realized-ad-stack/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [
-      "Policy"
-    ],
-    "published": "2026-12-22T06:15:23.000Z",
-    "summary": "The ad industry’s oldest and still unsolved complaint – that half the money spent on advertising is wasted, we just don’t know which half – is widely credited to department store magnate John Wanamaker, who has presumably been tossing in his grave for the past century. Rob Emric…"
-  },
-  {
-    "id": "c1032eef",
-    "title": "Googlers Caught Accidentally Being Honest; What’s Behind YouTube’s Shrinking CPMs",
-    "url": "https://www.adexchanger.com/daily-news-roundup/tuesday-22122026/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-12-22T05:03:55.000Z",
-    "summary": "Google's now-deleted blog post on AI search; how much views really matter in creator marketing; and Muse's new feature for personalized ads on Meta. The post Googlers Caught Accidentally Being Honest; What’s Behind YouTube’s Shrinking CPMs appeared first on AdExchanger."
   },
   {
     "id": "98021c36",
@@ -280,43 +189,6 @@
     "tags": [],
     "published": "2026-12-21T09:06:12.000Z",
     "summary": "GUI agents powered by vision-language models offer a promising approach to automating tasks through graphical interfaces. Training these agents requires interaction trajectories, collected through either distillation or discovery. Yet before any trajectory can be generated, a ta…"
-  },
-  {
-    "id": "aa780988",
-    "title": "Top 10 Stories of 2026: Agentic Buys, Acquisitions And Apple’s Blocklist",
-    "url": "https://www.adexchanger.com/platforms/top-10-stories-of-2026-agentic-buys-acquisitions-and-apples-blocklist/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [],
-    "published": "2026-12-21T06:00:13.000Z",
-    "summary": "When platforms make changes, everyone in the industry pays attention.This year, Apple quietly implemented a blocklist that turned heads and upended the industry. Beyond Apple, acquisition articles reigned supreme. The post Top 10 Stories of 2026: Agentic Buys, Acquisitions And A…"
-  },
-  {
-    "id": "b6c5e8a4",
-    "title": "Social Media-Esque Performance Optimization Helped The Irish Times Grow New Advertiser Spend By Double Digits",
-    "url": "https://www.adexchanger.com/publishers/social-media-esque-performance-optimization-helped-the-irish-times-grow-new-advertiser-spend-by-double-digits/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-12-21T05:35:12.000Z",
-    "summary": "Digital publishers have a new philosophy for competing with social media over ad revenue: If you can’t beat ’em, copy ’em. For years, AI-powered performance algorithms have helped social platforms gobble up a bigger share of the ad budgets that used to flow to the open web. But…"
-  },
-  {
-    "id": "6782aff1",
-    "title": "Google Is The Doctor Doom Of The MCP; The People Behind OpenAI Ads",
-    "url": "https://www.adexchanger.com/daily-news-roundup/monday-21122026/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [
-      "Policy"
-    ],
-    "published": "2026-12-21T05:03:16.000Z",
-    "summary": "Google loses a battle to SERP; OpenAI is hiring for more ads experts; and ChatGPT is courting marketers for customers, too. The post Google Is The Doctor Doom Of The MCP; The People Behind OpenAI Ads appeared first on AdExchanger."
   },
   {
     "id": "8fe29451",
