@@ -1,5 +1,27 @@
 [
   {
+    "id": "7ac4a0ad",
+    "title": "Classic Episode: AdExchanger Talks #500 With AdTech Therapy’s Jana Meron And Scott Messer",
+    "url": "https://www.adexchanger.com/adexchanger-talks/classic-episode-adexchanger-talks-500-with-adtech-therapys-jana-meron-and-scott-messer/",
+    "source": "AdExchanger",
+    "sourceId": "adexchanger",
+    "category": "Industry",
+    "tags": [],
+    "published": "2026-12-30T05:45:44.000Z",
+    "summary": "The holidays offer a much-needed break from the stress of working in ad tech and publisher ad ops. Know what’s another great way to destress? By making an appointment for a little AdTech Therapy. The AdTech Therapy podcast’s Jana Meron and Scott Messer joined AdExchanger Talks f…"
+  },
+  {
+    "id": "d9c96c82",
+    "title": "Code-Guided Policy Learning",
+    "url": "https://arxiv.org/abs/2612.46251v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [],
+    "published": "2026-12-29T09:08:30.000Z",
+    "summary": "Recent advances in coding agents have demonstrated remarkable capabilities in solving complex robotic manipulation tasks by generating and iteratively refining executable programs. However, current methods either rely on agents for direct robot control, incurring high latency an…"
+  },
+  {
     "id": "20c174cd",
     "title": "2026 Was Ad Tech’s ‘Everything Must Go’ Year For Deals",
     "url": "https://www.adexchanger.com/investment/2026-was-ad-techs-everything-must-go-year-for-deals/",
@@ -361,19 +383,6 @@
     "summary": "Advertisers shouldn’t need a patchwork of vendors to find out whether their ads worked, says Rob Emrich, founder and executive chairman of Infillion. His answer is to own all of the pieces under one roof. The post Building The ‘Fully Realized’ Ad Stack appeared first on AdExchan…"
   },
   {
-    "id": "c1032eef",
-    "title": "Googlers Caught Accidentally Being Honest; What’s Behind YouTube’s Shrinking CPMs",
-    "url": "https://www.adexchanger.com/daily-news-roundup/tuesday-22122026/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-12-22T05:03:55.000Z",
-    "summary": "Google's now-deleted blog post on AI search; how much views really matter in creator marketing; and Muse's new feature for personalized ads on Meta. The post Googlers Caught Accidentally Being Honest; What’s Behind YouTube’s Shrinking CPMs appeared first on AdExchanger."
-  },
-  {
     "id": "2477ba8e",
     "title": "Scaling by Structure: The Champion Solution to the 2026 BEHAVIOR Challenge",
     "url": "https://arxiv.org/abs/2612.35965v1",
@@ -446,17 +455,6 @@
     "tags": [],
     "published": "2026-12-21T09:06:12.000Z",
     "summary": "GUI agents powered by vision-language models offer a promising approach to automating tasks through graphical interfaces. Training these agents requires interaction trajectories, collected through either distillation or discovery. Yet before any trajectory can be generated, a ta…"
-  },
-  {
-    "id": "8fe29451",
-    "title": "ThreadAtlas: A Provenance-Preserving Knowledge Graph Framework for Retrieval-Augmented Generation",
-    "url": "https://arxiv.org/abs/2612.33760v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [],
-    "published": "2026-12-21T00:01:46.000Z",
-    "summary": "Language model constructed knowledge graphs increasingly power retrieval-augmented generation (RAG), yet fact extraction, entity merging, and summarization frequently sever claims from their supporting evidence, obstructing model and human verification. We present ThreadAtlas, a…"
   },
   {
     "id": "9ccc1700",
