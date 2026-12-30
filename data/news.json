@@ -11,17 +11,6 @@
     "summary": "The holidays offer a much-needed break from the stress of working in ad tech and publisher ad ops. Know what’s another great way to destress? By making an appointment for a little AdTech Therapy. The AdTech Therapy podcast’s Jana Meron and Scott Messer joined AdExchanger Talks f…"
   },
   {
-    "id": "d9c96c82",
-    "title": "Code-Guided Policy Learning",
-    "url": "https://arxiv.org/abs/2612.46251v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [],
-    "published": "2026-12-29T09:08:30.000Z",
-    "summary": "Recent advances in coding agents have demonstrated remarkable capabilities in solving complex robotic manipulation tasks by generating and iteratively refining executable programs. However, current methods either rely on agents for direct robot control, incurring high latency an…"
-  },
-  {
     "id": "20c174cd",
     "title": "2026 Was Ad Tech’s ‘Everything Must Go’ Year For Deals",
     "url": "https://www.adexchanger.com/investment/2026-was-ad-techs-everything-must-go-year-for-deals/",
@@ -46,28 +35,6 @@
     "summary": "The advertising industry has invested heavily in identity resolution and addressability. But as advertisers rely on identity data to inform their programmatic media investments, two questions go largely unasked: What is the extent of the financial exposure and who ultimately bea…"
   },
   {
-    "id": "bde0b527",
-    "title": "SABER: Hierarchical Macro-to-Micro 2D Sprite Animation via Programmatic Block Editing and Palette-Aligned Pixel Refinement",
-    "url": "https://arxiv.org/abs/2612.44427v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [],
-    "published": "2026-12-28T07:51:59.000Z",
-    "summary": "2D pixel-art sprite animation is essential to 2D game development, yet frame-by-frame hand-drawing scales poorly for growing indie teams. To improve indie art production, we train models to animate an artist-approved initial frame from a text motion prompt. Existing methods face…"
-  },
-  {
-    "id": "7c2ca5e0",
-    "title": "CineCodeBench: A Fine-Grained, Checklist-Grounded Benchmark for Programmatic Video Recreation and Controlled Adaptation",
-    "url": "https://arxiv.org/abs/2612.44383v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [],
-    "published": "2026-12-28T07:14:50.000Z",
-    "summary": "Coding agents can now write code to render playable videos, yet do they master dynamic visual direction or merely assemble animated slideshows? We introduce CineCodeBench, built from 137 clips, 411 aligned tasks, and 16,923 verifiable checks. Across prompt-guided recreation, pur…"
-  },
-  {
     "id": "26df9fb0",
     "title": "AdExchanger’s Top 10 Guest Columns Of 2026: The Year Of Agentic AI Hot Takes",
     "url": "https://www.adexchanger.com/opinion/adexchangers-top-10-guest-columns-of-2026-the-year-of-agentic-ai-hot-takes/",
@@ -81,102 +48,6 @@
     "summary": "Everybody wanted to talk about agentic advertising in 2026. It should come as no surprise, then, that agentic AI discussion dominated AdExchanger’s most popular guest opinion columns this year. But, as ever with AdExchanger’s audience, the industry experts who shared their opini…"
   },
   {
-    "id": "04cb7c40",
-    "title": "mdx-MaaS: A Scalable AI Inference Service on the Academic Cloud mdx",
-    "url": "https://arxiv.org/abs/2612.44181v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-12-28T03:28:46.000Z",
-    "summary": "Universities and national computing centers increasingly run their own large language model (LLM) inference services so that research data stays on premises and open, locally developed models are available to every researcher. We present mdx-MaaS, a model-as-a-service platform f…"
-  },
-  {
-    "id": "70bcbe9a",
-    "title": "Programmatic Reasoning with Structural Schema: A Unified Framework for Multi-Table Inference",
-    "url": "https://arxiv.org/abs/2612.44086v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-12-28T01:24:36.000Z",
-    "summary": "Large language models (LLMs) have shown strong performance in single-table reasoning but struggle to generalize to multi-table scenarios due to schema heterogeneity, long input contexts, and the lack of structural awareness. We introduce StrucTab-R1, a schema-centric reasoning f…"
-  },
-  {
-    "id": "96964c05",
-    "title": "SAGE-PhyRUA: Physical Self-Improvement for Precision Manipulation and Force Control",
-    "url": "https://arxiv.org/abs/2612.43622v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [],
-    "published": "2026-12-27T14:16:06.000Z",
-    "summary": "Robot-use agents (RUAs) enable foundation models to acquire and refine manipulation skills by writing executable code and iteratively improving it through physical interaction. However, it remains unclear whether such self-improvement can enable RUAs to perform tasks that requir…"
-  },
-  {
-    "id": "8147d3e7",
-    "title": "FreeInference: Serving Agents, with Agents, for Free",
-    "url": "https://arxiv.org/abs/2612.43282v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-12-27T06:35:08.000Z",
-    "summary": "Broadening access to AI benefits users while generating production workloads valuable for research on efficient large language model (LLM) serving. Open-weight models alone are insufficient: self-hosting requires computing resources and expertise, while commercial APIs incur rec…"
-  },
-  {
-    "id": "ec65053c",
-    "title": "POINSOT: A Five-Point View of Simulation-Only Training for Humanoid Loco-Manipulation",
-    "url": "https://arxiv.org/abs/2612.42774v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [],
-    "published": "2026-12-26T12:31:25.000Z",
-    "summary": "Climbing stairs to retrieve an object requires a humanoid to coordinate foot placement with a precise reach. Such demonstrations are difficult to collect through whole-body teleoperation, particularly when the terrain or object placement changes. We present POINSOT, a Five-POINt…"
-  },
-  {
-    "id": "84fb0b51",
-    "title": "Beyond Code or Pixels: Spatiotemporal Orchestration for Controllable Long-Form Video Generation",
-    "url": "https://arxiv.org/abs/2612.42579v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [],
-    "published": "2026-12-26T06:53:02.000Z",
-    "summary": "Long-form video production is inherently iterative. As creators develop, revise and extend a video, they need to control individual scene elements precisely, maintain consistency across distant moments and preserve visual fidelity throughout successive revisions. A central chall…"
-  },
-  {
-    "id": "c696ff16",
-    "title": "PMA: Tool-Augmented Programmatic Music Production with a General-Purpose LLM Agent",
-    "url": "https://arxiv.org/abs/2612.41971v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-12-25T09:05:33.000Z",
-    "summary": "Can a general-purpose large language model (LLM) agent, without music-specific fine-tuning or rendered-audio feedback, turn a short text brief into a mixed instrumental track and an editable music project? We present the Programmatic Music Agent (PMA), which couples an off-the-s…"
-  },
-  {
-    "id": "8689e278",
-    "title": "CADre: Agentic CAD Reverse Engineering via Programmatic Geometry Inspection",
-    "url": "https://arxiv.org/abs/2612.41858v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [],
-    "published": "2026-12-25T07:04:00.000Z",
-    "summary": "Reverse engineering 3D Computer-Aided Design (CAD) shapes is a fundamental challenge in modern engineering workflows, which aims to recover editable construction sequences from static geometry. Large language models are a natural fit for this task because they can synthesize pro…"
-  },
-  {
     "id": "6ff8876d",
     "title": "As Amazon towers over retail media, Walmart is closing in with a bigger ad tech arsenal for 2027",
     "url": "https://digiday.com/marketing/as-amazon-towers-over-retail-media-walmart-is-closing-in-with-a-bigger-ad-tech-arsenal-for-2027/",
@@ -188,39 +59,6 @@
     ],
     "published": "2026-12-25T05:01:00.000Z",
     "summary": "Walmart’s ad business surges with Vizio, Vibe.co and new DSP ties, but Amazon still dominates and measurement gaps persist."
-  },
-  {
-    "id": "1627eb4c",
-    "title": "3DProgramWorld: Learning Programmatic World Models for Dense 3D Dynamics",
-    "url": "https://arxiv.org/abs/2612.41623v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [],
-    "published": "2026-12-25T00:52:42.000Z",
-    "summary": "Predicting 3D point motion under robot actions is essential for anticipating and planning physical interactions. Neural world models learn these dynamics implicitly from large-scale interaction data, including physical and geometric relationships that are already known. We inste…"
-  },
-  {
-    "id": "4a9d7e9d",
-    "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
-    "url": "https://arxiv.org/abs/2612.41332v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [],
-    "published": "2026-12-24T17:55:10.000Z",
-    "summary": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts. We study this question t…"
-  },
-  {
-    "id": "d3cebb78",
-    "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
-    "url": "https://arxiv.org/abs/2612.40783v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [],
-    "published": "2026-12-24T11:10:34.000Z",
-    "summary": "Reusing execution experience is valuable in embodied manipulation because it lets agents improve across episodes without exploring from scratch. However, existing agentic methods mostly summarize past trajectories as text while keeping sensing and control primitives fixed, leavi…"
   },
   {
     "id": "e1c1c848",
@@ -249,17 +87,6 @@
     ],
     "published": "2026-12-24T05:03:28.000Z",
     "summary": "Google blocks agentic tools on certain platforms; AI isn't replacing agencies; and the sameness of AI marketing. The post Is Google Shutting Out AI Agents Or Not?; Agencies Stay Winning Against Agentic appeared first on AdExchanger."
-  },
-  {
-    "id": "ae7f4aef",
-    "title": "Counting Deleted Prebid.js Plugins as Gone Misreads Their Survival",
-    "url": "https://arxiv.org/abs/2612.39680v2",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [],
-    "published": "2026-12-23T18:27:14.000Z",
-    "summary": "A survival curve that ends a component's life at its first removal treats deleted as gone. I tested that reading on the git histories of 17 projects that keep modules in their own repository. In 16 of them it is safe. Of 1,625 removals, 35 (2%) were followed by a return, and at…"
   },
   {
     "id": "2a9a1bbc",
@@ -297,19 +124,6 @@
     "summary": "Shaken, stirred and served with a garnish of ad tech drama"
   },
   {
-    "id": "28b2f4b1",
-    "title": "MoMoBench: Benchmarking Agentic 3D Modeling and Motion",
-    "url": "https://arxiv.org/abs/2612.43194v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-12-22T18:48:48.000Z",
-    "summary": "We introduce MoMoBench, a benchmark comprised of end-to-end tasks for evaluating LLMs' capability to build animated 3D Blender projects from natural-language briefs. Beyond static 3D modeling, MoMoBench evaluates diverse animation and physical motion---including rigging, articul…"
-  },
-  {
     "id": "982fc97e",
     "title": "How The Business Of Streaming TV Will Transform In 2027",
     "url": "https://www.adexchanger.com/content-studio/how-the-business-of-streaming-tv-will-transform-in-2027/",
@@ -321,19 +135,6 @@
     ],
     "published": "2026-12-22T13:00:28.000Z",
     "summary": "2026 was a big year for streaming TV, with continued audience growth, major live sports moments and advances in advertising. As the industry matures, the focus is shifting toward getting value out of that growth, from improving monetization and advertising effectiveness to build…"
-  },
-  {
-    "id": "642c5dbc",
-    "title": "HikmaProf: Design and Evaluation of an Integrated Generative AI Framework for Automated Multimodal Educational Content Generation",
-    "url": "https://arxiv.org/abs/2612.36904v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-12-22T12:20:03.000Z",
-    "summary": "Transforming academic documents into classroom-ready materials remains a labor-intensive process that limits the scalability of personalized education. Existing AI-powered tools address isolated stages of this pipeline, slide design, narration, or assessment generation, but none…"
   },
   {
     "id": "ebd14164",
@@ -350,28 +151,6 @@
     "summary": "Today, the Justice Department filed a statement of interest in Latham Quality, Inc. v. Bayer AG, et al., pending in the U.S. District Court for the Eastern District of Missouri. The statement of interest calls for an interpretation of antitrust law that protects competition in t…"
   },
   {
-    "id": "80c5dac4",
-    "title": "TempoPlan: Programmatic Task Planning with Online Scene Adaptation for Laboratory Robotics",
-    "url": "https://arxiv.org/abs/2612.36513v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [],
-    "published": "2026-12-22T08:11:05.000Z",
-    "summary": "Robotic manipulation in biomedical laboratories must accommodate changes in object and equipment layouts while completing tasks within platform-defined deadlines. Demonstration-trained policies often require task-specific trajectories and fine-tuning to extend task coverage. Cod…"
-  },
-  {
-    "id": "94ee848f",
-    "title": "CloudDBOpsBench: Fine-Grained Process Evaluation of Agents for Cloud Database Operations",
-    "url": "https://arxiv.org/abs/2612.36383v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [],
-    "published": "2026-12-22T06:29:35.000Z",
-    "summary": "Evaluating agents for cloud database operations requires both realistic cloud-service tasks and fine-grained assessment of their execution processes. However, existing interactive benchmarks primarily focus on DBMS-level operations and end-to-end outcomes, leaving cloud-specific…"
-  },
-  {
     "id": "caa4199e",
     "title": "Building The ‘Fully Realized’ Ad Stack",
     "url": "https://www.adexchanger.com/adexchanger-talks/building-the-fully-realized-ad-stack/",
@@ -381,80 +160,6 @@
     "tags": [],
     "published": "2026-12-22T06:15:23.000Z",
     "summary": "Advertisers shouldn’t need a patchwork of vendors to find out whether their ads worked, says Rob Emrich, founder and executive chairman of Infillion. His answer is to own all of the pieces under one roof. The post Building The ‘Fully Realized’ Ad Stack appeared first on AdExchan…"
-  },
-  {
-    "id": "2477ba8e",
-    "title": "Scaling by Structure: The Champion Solution to the 2026 BEHAVIOR Challenge",
-    "url": "https://arxiv.org/abs/2612.35965v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-12-21T22:45:30.000Z",
-    "summary": "What forms can scaling take in embodied intelligence? Modern discussions of scaling have largely centered on increasing training data, neural network size, and computation. Yet an earlier tradition in symbolic AI pursued a complementary route: expanding the knowledge, rules, and…"
-  },
-  {
-    "id": "78b43984",
-    "title": "Think in Language, Act in Code: Searching Programmatic Policies via Natural Language",
-    "url": "https://arxiv.org/abs/2612.35844v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [],
-    "published": "2026-12-21T20:56:14.000Z",
-    "summary": "Programmatic policies offer an appealing representation for reinforcement learning because they can translate the general knowledge encoded in foundation models into functions that issue low-level actions in the environment. However, synthesizing effective programs through inter…"
-  },
-  {
-    "id": "f56797aa",
-    "title": "CloudOpsBench: Evaluating AI Agents on Real-World Cloud Operations Tasks",
-    "url": "https://arxiv.org/abs/2612.35297v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-12-21T17:32:37.000Z",
-    "summary": "AI agents excel at programming tasks, but whether they can perform DevOps engineering, a coding-adjacent task, remains unclear. We present CloudOpsBench, a benchmark of 45 cloud operations tasks ranging from decommissioning projects, securing access, migrating services, configur…"
-  },
-  {
-    "id": "40763c6e",
-    "title": "Synthetic-to-real machine learning enables retrieval of forest leaf area index from UAV LiDAR",
-    "url": "https://arxiv.org/abs/2612.35271v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-12-21T17:21:53.000Z",
-    "summary": "Leaf area index (LAI) is a key input for modeling radiative transfer through forest canopies and ecosystem processes such as photosynthesis and transpiration. However, LAI and its vertical profile cannot be measured directly in the field at stand scale. With advances in procedur…"
-  },
-  {
-    "id": "8e18cf5d",
-    "title": "aviary: A Modular Framework for ML Inference on Geospatial Data",
-    "url": "https://arxiv.org/abs/2612.35014v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-12-21T15:26:58.000Z",
-    "summary": "Geospatial data has become increasingly available, while advances in Machine Learning (ML) have substantially improved the ability to derive meaningful insights from such data. However, the operationalization of geospatial ML models remains inefficient and fragmented. It often r…"
-  },
-  {
-    "id": "dde48836",
-    "title": "DroidForge: An Agentic Framework to Generate GUI Interaction Trajectories for Task Automation",
-    "url": "https://arxiv.org/abs/2612.34342v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [],
-    "published": "2026-12-21T09:06:12.000Z",
-    "summary": "GUI agents powered by vision-language models offer a promising approach to automating tasks through graphical interfaces. Training these agents requires interaction trajectories, collected through either distillation or discovery. Yet before any trajectory can be generated, a ta…"
   },
   {
     "id": "9ccc1700",
@@ -975,20 +680,6 @@
     "summary": "Starting December 4, 2026, image extraction (GENERATE_IMAGE_EXTRACTION) will be enabled by default (OPTED_IN) for newly created Performance Max campaigns across Google Ads interfaces, including the the Google Ads API, Google Ads UI, and Google Ads Editor. Crucially, this new cam…"
   },
   {
-    "id": "b1497ba0",
-    "title": "Deputy Assistant Attorney General Stephanie A. Greco Delivers Remarks at the 2026 Antitrust Tech Summit",
-    "url": "https://www.justice.gov/opa/speech/deputy-assistant-attorney-general-stephanie-greco-delivers-remarks-2026-antitrust-tech",
-    "source": "DOJ Antitrust Division Press Releases",
-    "sourceId": "doj-atr-press",
-    "category": "Court & Enforcement",
-    "tags": [
-      "Antitrust",
-      "Policy"
-    ],
-    "published": "2026-10-15T12:00:00.000Z",
-    "summary": "Remarks as Prepared for Delivery, “Will We See You in Court? Antitrust Enforcement in the Trump Administration”Thank you. It is a pleasure to be in the Bay Area today — the heart of so much of the innovation that has made America the leader in technological innovation. The Bay A…"
-  },
-  {
     "id": "c82d87ed",
     "title": "Announcing v26 of the Google Ads API",
     "url": "http://ads-developers.googleblog.com/2026/10/announcing-v26-of-google-ads-api.html",
@@ -1161,33 +852,6 @@
     ],
     "published": "2026-09-23T12:00:00.000Z",
     "summary": "The Justice Department issued the following statements regarding the U.S. District Court for the Western District of Michigan’s decision in People of the State of Michigan vs. BP, P.L.C., et al., which was an antitrust lawsuit brought by the state against energy companies. The J…"
-  },
-  {
-    "id": "c3aa078c",
-    "title": "Deputy Assistant Attorney General Daniel Glad Delivers Remarks at the 2026 Women’s White Collar Defense Association Conference",
-    "url": "https://www.justice.gov/opa/speech/deputy-assistant-attorney-general-daniel-glad-delivers-remarks-2026-womens-white-collar",
-    "source": "DOJ Antitrust Division Press Releases",
-    "sourceId": "doj-atr-press",
-    "category": "Court & Enforcement",
-    "tags": [
-      "Antitrust"
-    ],
-    "published": "2026-09-22T12:00:00.000Z",
-    "summary": "Remarks as Prepared for DeliveryIt is always good for me to be back in Chicago. This is home. I grew up here. I started my career here. I worked in city government and I prosecuted cases here. The Antitrust Division has an office here, just a few blocks away, where I got my star…"
-  },
-  {
-    "id": "627a1b7a",
-    "title": "Associate Attorney General Stanley E. Woodward Jr. Delivers Remarks at the 53rd Annual Conference on International Antitrust Law and Policy, and Antitrust Economics Workshop at Fordham Law School",
-    "url": "https://www.justice.gov/opa/speech/associate-attorney-general-stanley-e-woodward-jr-delivers-remarks-53rd-annual-conference",
-    "source": "DOJ Antitrust Division Press Releases",
-    "sourceId": "doj-atr-press",
-    "category": "Court & Enforcement",
-    "tags": [
-      "Antitrust",
-      "Policy"
-    ],
-    "published": "2026-09-17T12:00:00.000Z",
-    "summary": "Remarks as Prepared for Delivery, “Antitrust Federalism”Thank you, Maureen. I am grateful to Fordham Law School and the Competition Law Institute for the invitation to be here today."
   },
   {
     "id": "afc8a01b",
@@ -1432,6 +1096,19 @@
     "summary": "The Justice Department’s Antitrust Division, joined by the Attorney General of Tennessee, announced today that they will require CRH and its subsidiary APAC-Tennessee to divest two hot-mix asphalt plants as part of its acquisition of Standard Construction to address antitrust co…"
   },
   {
+    "id": "53f0cae4",
+    "title": "Justice Department Withdraws Business Review Letter Issued to Proxy Advisory Firm",
+    "url": "https://www.justice.gov/opa/pr/justice-department-withdraws-business-review-letter-issued-proxy-advisory-firm",
+    "source": "DOJ Antitrust Division Press Releases",
+    "sourceId": "doj-atr-press",
+    "category": "Court & Enforcement",
+    "tags": [
+      "Antitrust"
+    ],
+    "published": "2026-08-05T12:00:00.000Z",
+    "summary": "Today, the Justice Department’s Antitrust Division (“Antitrust Division”) is withdrawing a 1987 Business Review Letter (the “1987 BRL” or the “Letter”) issued to Institutional Shareholder Services (“ISS”). ISS is a foreign-owned proxy advisory firm that advises its clients on ho…"
+  },
+  {
     "id": "42b5d1d3",
     "title": "Google Ads API pilot: Secure API Access to your Manager Accounts",
     "url": "http://ads-developers.googleblog.com/2026/08/google-ads-api-pilot-secure-api-access.html",
@@ -1489,6 +1166,19 @@
     "tags": [],
     "published": "2026-07-27T15:59:03.183Z",
     "summary": "As part of improving security for Google Ads accounts, the Google Ads API will start requiring passkeys for Google Ads API users. This is part of a broader change in Google Ads that requires passkeys to authorize sensitive actions in your Google Ads account. These important secu…"
+  },
+  {
+    "id": "663e7075",
+    "title": "Justice Department Resumes Targeted HSR Merger Review Process",
+    "url": "https://www.justice.gov/opa/pr/justice-department-resumes-targeted-hsr-merger-review-process",
+    "source": "DOJ Antitrust Division Press Releases",
+    "sourceId": "doj-atr-press",
+    "category": "Court & Enforcement",
+    "tags": [
+      "Antitrust"
+    ],
+    "published": "2026-07-23T12:00:00.000Z",
+    "summary": "The Justice Department’s Antitrust Division announced today that it has returned to implementing targeted Second Request investigations to expedite merger review. The Division is also publishing a model timing agreement in connection with this release."
   },
   {
     "id": "57eaf726",
