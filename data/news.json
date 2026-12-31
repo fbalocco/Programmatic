@@ -1,5 +1,51 @@
 [
   {
+    "id": "d6ee034e",
+    "title": "AdExchanger’s Top 10 Comics Of 2026",
+    "url": "https://www.adexchanger.com/comic-strip/adexchangers-top-10-comics-of-2026/",
+    "source": "AdExchanger",
+    "sourceId": "adexchanger",
+    "category": "Industry",
+    "tags": [
+      "AI"
+    ],
+    "published": "2026-12-31T06:00:56.000Z",
+    "summary": "You’ll sense a theme among many of AdExchanger’s comics over the past year. You guessed it: AI. Over the course of 2026, AI worked its way into nearly every corner of advertising. Ad tech companies continued slapping “agentic” on everything. Marketers swapped SEO for GEO and AEO…"
+  },
+  {
+    "id": "b1860054",
+    "title": "How AppLovin graduated from ad tech talisman to a would-be Madison Avenue hegemon",
+    "url": "https://digiday.com/media/how-applovin-graduated-from-ad-tech-talisman-to-a-would-be-madison-avenue-hegemon/",
+    "source": "Digiday",
+    "sourceId": "digiday",
+    "category": "Industry",
+    "tags": [],
+    "published": "2026-12-31T05:01:00.000Z",
+    "summary": "2026 was a year of multibillion dollar takeovers, legal clashes and continued government probes."
+  },
+  {
+    "id": "752b562f",
+    "title": "CoTs as Probabilistic Programs: A Programmatic View of Thinking Step-by-Step in Language Models",
+    "url": "https://arxiv.org/abs/2612.48746v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [],
+    "published": "2026-12-30T16:10:28.000Z",
+    "summary": "Chain-of-thought (CoT) prompting has fundamentally changed how language models are used, evaluated, and developed. CoT now touches many areas of contemporary research beyond prompting, from advanced test-time inference and model tuning to interpretability, yet much of this work…"
+  },
+  {
+    "id": "b4d12138",
+    "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+    "url": "https://arxiv.org/abs/2612.48314v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [],
+    "published": "2026-12-30T12:02:36.000Z",
+    "summary": "Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content across arbitrary combinations of modalities. This requires understanding and generation to work in synergy, so that content inferred from the inputs carries over in…"
+  },
+  {
     "id": "7ac4a0ad",
     "title": "Classic Episode: AdExchanger Talks #500 With AdTech Therapy’s Jana Meron And Scott Messer",
     "url": "https://www.adexchanger.com/adexchanger-talks/classic-episode-adexchanger-talks-500-with-adtech-therapys-jana-meron-and-scott-messer/",
@@ -9,6 +55,19 @@
     "tags": [],
     "published": "2026-12-30T05:45:44.000Z",
     "summary": "The holidays offer a much-needed break from the stress of working in ad tech and publisher ad ops. Know what’s another great way to destress? By making an appointment for a little AdTech Therapy. The AdTech Therapy podcast’s Jana Meron and Scott Messer joined AdExchanger Talks f…"
+  },
+  {
+    "id": "d3bec09b",
+    "title": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
+    "url": "https://arxiv.org/abs/2612.47277v1",
+    "source": "arXiv (ad auctions / RTB / programmatic)",
+    "sourceId": "arxiv-ad-auctions",
+    "category": "Research",
+    "tags": [
+      "AI"
+    ],
+    "published": "2026-12-29T19:31:19.000Z",
+    "summary": "Language Models have demonstrated capabilities in ontology engineering and related tasks, including ontology exploration, editing, and alignment. In this work, we present Semantic-Agent, an open-source framework that enables language model agents to work with ontologies within a…"
   },
   {
     "id": "d9c96c82",
@@ -286,17 +345,6 @@
     "summary": "Bigger ≠ Better Despite the pomp and circumstance surrounding ChatGPT Ads, OpenAI’s key new revenue line is still scrabbling. Since launching in March, ChatGPT Ads has grown from 602 advertisers to more than 185,000, per research from Similarweb. To be fair, that’s a lot of new…"
   },
   {
-    "id": "0f3df5e9",
-    "title": "Digiday’s holiday menu: If the platforms were cocktails",
-    "url": "https://digiday.com/marketing/digidays-holiday-menu-if-the-platforms-were-cocktails/",
-    "source": "Digiday",
-    "sourceId": "digiday",
-    "category": "Industry",
-    "tags": [],
-    "published": "2026-12-23T05:01:00.000Z",
-    "summary": "Shaken, stirred and served with a garnish of ad tech drama"
-  },
-  {
     "id": "28b2f4b1",
     "title": "MoMoBench: Benchmarking Agentic 3D Modeling and Motion",
     "url": "https://arxiv.org/abs/2612.43194v1",
@@ -372,17 +420,6 @@
     "summary": "Evaluating agents for cloud database operations requires both realistic cloud-service tasks and fine-grained assessment of their execution processes. However, existing interactive benchmarks primarily focus on DBMS-level operations and end-to-end outcomes, leaving cloud-specific…"
   },
   {
-    "id": "caa4199e",
-    "title": "Building The ‘Fully Realized’ Ad Stack",
-    "url": "https://www.adexchanger.com/adexchanger-talks/building-the-fully-realized-ad-stack/",
-    "source": "AdExchanger",
-    "sourceId": "adexchanger",
-    "category": "Industry",
-    "tags": [],
-    "published": "2026-12-22T06:15:23.000Z",
-    "summary": "Advertisers shouldn’t need a patchwork of vendors to find out whether their ads worked, says Rob Emrich, founder and executive chairman of Infillion. His answer is to own all of the pieces under one roof. The post Building The ‘Fully Realized’ Ad Stack appeared first on AdExchan…"
-  },
-  {
     "id": "2477ba8e",
     "title": "Scaling by Structure: The Champion Solution to the 2026 BEHAVIOR Challenge",
     "url": "https://arxiv.org/abs/2612.35965v1",
@@ -418,43 +455,6 @@
     ],
     "published": "2026-12-21T17:32:37.000Z",
     "summary": "AI agents excel at programming tasks, but whether they can perform DevOps engineering, a coding-adjacent task, remains unclear. We present CloudOpsBench, a benchmark of 45 cloud operations tasks ranging from decommissioning projects, securing access, migrating services, configur…"
-  },
-  {
-    "id": "40763c6e",
-    "title": "Synthetic-to-real machine learning enables retrieval of forest leaf area index from UAV LiDAR",
-    "url": "https://arxiv.org/abs/2612.35271v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-12-21T17:21:53.000Z",
-    "summary": "Leaf area index (LAI) is a key input for modeling radiative transfer through forest canopies and ecosystem processes such as photosynthesis and transpiration. However, LAI and its vertical profile cannot be measured directly in the field at stand scale. With advances in procedur…"
-  },
-  {
-    "id": "8e18cf5d",
-    "title": "aviary: A Modular Framework for ML Inference on Geospatial Data",
-    "url": "https://arxiv.org/abs/2612.35014v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [
-      "AI"
-    ],
-    "published": "2026-12-21T15:26:58.000Z",
-    "summary": "Geospatial data has become increasingly available, while advances in Machine Learning (ML) have substantially improved the ability to derive meaningful insights from such data. However, the operationalization of geospatial ML models remains inefficient and fragmented. It often r…"
-  },
-  {
-    "id": "dde48836",
-    "title": "DroidForge: An Agentic Framework to Generate GUI Interaction Trajectories for Task Automation",
-    "url": "https://arxiv.org/abs/2612.34342v1",
-    "source": "arXiv (ad auctions / RTB / programmatic)",
-    "sourceId": "arxiv-ad-auctions",
-    "category": "Research",
-    "tags": [],
-    "published": "2026-12-21T09:06:12.000Z",
-    "summary": "GUI agents powered by vision-language models offer a promising approach to automating tasks through graphical interfaces. Training these agents requires interaction trajectories, collected through either distillation or discovery. Yet before any trajectory can be generated, a ta…"
   },
   {
     "id": "9ccc1700",
